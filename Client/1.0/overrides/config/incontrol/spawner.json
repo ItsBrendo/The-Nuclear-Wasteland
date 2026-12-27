@@ -5,6 +5,54 @@
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
+      "minimum": 2,
+      "maximum": 4
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 75,
+      "minheight": 60,
+      "maxthis": 8
+    }
+  },
+  {
+    "phase": "after_day_2",
+    "mob": "minecraft:husk",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 4,
+      "maximum": 8
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 75,
+      "minheight": 60,
+      "maxthis": 15
+    }
+  },
+  {
+    "phase": "after_day_4",
+    "mob": "minecraft:husk",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 8,
+      "maximum": 16
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 75,
+      "minheight": 60,
+      "maxthis": 30
+    }
+  },
+  {
+    "phase": "after_day_7",
+    "mob": "minecraft:husk",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
       "minimum": 12,
       "maximum": 24
     },
@@ -16,7 +64,23 @@
     }
   },
   {
-    "phase": "after_day_1",
+    "phase": "after_day_4",
+    "mob": "monsterplus:glow_skeleton",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 4,
+      "maximum": 8
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 75,
+      "minheight": 60,
+      "maxthis": 20
+    }
+  },
+  {
+    "phase": "after_day_7",
     "mob": "monsterplus:glow_skeleton",
     "persecond": 0.5,
     "attempts": 20,
@@ -32,7 +96,23 @@
     }
   },
   {
-    "phase": "after_day_1",
+    "phase": "after_day_4",
+    "mob": "minecraft:cave_spider",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 4,
+      "maximum": 8
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 75,
+      "minheight": 60,
+      "maxthis": 20
+    }
+  },
+  {
+    "phase": "after_day_7",
     "mob": "minecraft:cave_spider",
     "persecond": 0.5,
     "attempts": 20,
@@ -48,7 +128,7 @@
     }
   },
   {
-    "phase": "after_day_1",
+    "phase": "after_day_4",
     "mob": "mutantmonsters:spider_pig",
     "persecond": 0.5,
     "attempts": 20,
@@ -64,7 +144,7 @@
     }
   },
   {
-    "phase": "after_day_1",
+    "phase": "after_day_7",
     "mob": "mutantmonsters:mutant_skeleton",
     "persecond": 0.5,
     "attempts": 20,
@@ -80,7 +160,7 @@
     }
   },
   {
-    "phase": "after_day_1",
+    "phase": "after_day_7",
     "mob": "mutantmonsters:mutant_enderman",
     "persecond": 0.5,
     "attempts": 20,
@@ -96,7 +176,23 @@
     }
   },
   {
-    "phase": "after_day_1",
+    "phase": "after_day_4",
+    "mob": "minecraft:stray",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 4,
+      "maximum": 8
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 75,
+      "minheight": 60,
+      "maxthis": 20
+    }
+  },
+  {
+    "phase": "after_day_7",
     "mob": "minecraft:stray",
     "persecond": 0.5,
     "attempts": 20,
@@ -117,6 +213,54 @@
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
+      "minimum": 2,
+      "maximum": 4
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 75,
+      "minheight": 60,
+      "maxthis": 6
+    }
+  },
+  {
+    "phase": "after_day_2",
+    "mob": "minecraft:zombie_villager",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 4,
+      "maximum": 8
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 75,
+      "minheight": 60,
+      "maxthis": 15
+    }
+  },
+  {
+    "phase": "after_day_4",
+    "mob": "minecraft:zombie_villager",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 8,
+      "maximum": 16
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 75,
+      "minheight": 60,
+      "maxthis": 30
+    }
+  },
+  {
+    "phase": "after_day_7",
+    "mob": "minecraft:zombie_villager",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
       "minimum": 12,
       "maximum": 24
     },
@@ -128,8 +272,10 @@
     }
   },
   {
-    "phase": "after_day_1",
-    "mob": ["monsterplus:opalescent_eye"],
+    "phase": "after_day_4",
+    "mob": [
+      "monsterplus:opalescent_eye"
+    ],
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
@@ -178,12 +324,28 @@
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
+      "minimum": 1,
+      "maximum": 2
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxthis": 6,
+      "mindist": 24
+    }
+  },
+  {
+    "phase": "after_day_2",
+    "mob": "minecraft:slime",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
       "minimum": 2,
       "maximum": 4
     },
     "conditions": {
       "dimension": "minecraft:overworld",
-      "maxthis": 25
+      "maxthis": 25,
+      "mindist": 24
     }
   },
   {
@@ -216,7 +378,10 @@
     }
   },
   {
-    "mob": ["minecraft:glow_squid", "minecraft:tadpole"],
+    "mob": [
+      "minecraft:glow_squid",
+      "minecraft:tadpole"
+    ],
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
@@ -224,13 +389,17 @@
       "maximum": 48
     },
     "conditions": {
-      "dimension": "minecraft:overworld", 
+      "dimension": "minecraft:overworld",
       "inwater": true,
       "mindist": 0
     }
   },
   {
-    "mob": ["monsterplus:glow_skeleton", "minecraft:stray", "minecraft:cave_spider"],
+    "mob": [
+      "monsterplus:glow_skeleton",
+      "minecraft:stray",
+      "minecraft:cave_spider"
+    ],
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
@@ -246,7 +415,9 @@
     }
   },
   {
-    "mob": ["minecraft:enderman"],
+    "mob": [
+      "minecraft:enderman"
+    ],
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
@@ -260,7 +431,12 @@
     }
   },
   {
-    "mob": ["minecraft:blaze", "minecraft:magma_cube", "minecraft:piglin", "minecraft:wither_skeleton"],
+    "mob": [
+      "minecraft:blaze",
+      "minecraft:magma_cube",
+      "minecraft:piglin",
+      "minecraft:wither_skeleton"
+    ],
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
@@ -274,7 +450,9 @@
     }
   },
   {
-    "mob": ["minecraft:hoglin"],
+    "mob": [
+      "minecraft:hoglin"
+    ],
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
@@ -288,7 +466,10 @@
     }
   },
   {
-    "mob": ["deeperdarker:shattered", "deeperdarker:sculk_snapper"],
+    "mob": [
+      "deeperdarker:shattered",
+      "deeperdarker:sculk_snapper"
+    ],
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
@@ -302,7 +483,7 @@
     }
   },
   {
-    "phase": "after_day_1",
+    "phase": "after_day_4",
     "mob": "quark:forgotten",
     "persecond": 0.5,
     "attempts": 20,
