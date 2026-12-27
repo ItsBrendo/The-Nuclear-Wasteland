@@ -27,7 +27,7 @@
 				{
 					count: 8
 					id: "1EB80C3307D3D841"
-					item: "nuclearcraft:uranium_ingot"
+					item: "mekanism:ingot_uranium"
 					type: "item"
 				}
 				{
@@ -95,7 +95,7 @@
 				{
 					count: 16
 					id: "46A52F1505744842"
-					item: "nuclearcraft:uranium_ingot"
+					item: "mekanism:ingot_uranium"
 					type: "item"
 				}
 				{
