@@ -6,7 +6,7 @@ const SIEGE_RANGE = 64
 const SIEGE_LEASH = 44          // how far siege mobs may get from the siren
 const SIEGE_BREAK = 10          // seconds between waves
 const SIEGE_WAVE_LIMIT = 180    // seconds before the next wave comes anyway
-const SIEGE_LAST_LIMIT = 300    // seconds to clear the last wave
+const SIEGE_LAST_LIMIT = 420    // seconds to clear the last wave
 const SIEGE_GRACE = 15          // seconds without a living player before it is lost
 const SIEGE_MEDALS = { 1: 'kubejs:siege_medal_1', 5: 'kubejs:siege_medal_5', 10: 'kubejs:siege_medal_10' }
 
@@ -87,7 +87,8 @@ function siegeSpawn(siege, id) {
     mob.tags.add('tnw_siege')
     mob.setPersistenceRequired()
     mob.setAttributeBaseValue('minecraft:generic.follow_range', 64)
-    const health = mob.maxHealth * (1 + (siege.rank - 1) * 0.05)
+    // The two mutants of the last wave are tough enough as they are.
+    const health = mob.maxHealth * (id.startsWith('mutantmonsters:mutant') ? 1 : 1 + (siege.rank - 1) * 0.05)
     mob.setAttributeBaseValue('minecraft:generic.max_health', health)
     mob.health = health
     if (id == 'minecraft:stray') mob.setItemSlot('mainhand', 'minecraft:bow')

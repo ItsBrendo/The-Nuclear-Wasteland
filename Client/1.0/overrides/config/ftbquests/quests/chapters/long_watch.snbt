@@ -163,6 +163,7 @@
 				"You can do this again every 20 minutes."
 			]
 			icon: "minecraft:rotten_flesh"
+			hide_dependency_lines: true
 			id: "53070F759BB36EFF"
 			optional: true
 			repeat_cooldown: 1200
@@ -200,6 +201,7 @@
 				"You can do this again every 20 minutes."
 			]
 			icon: "minecraft:spider_eye"
+			hide_dependency_lines: true
 			id: "7F3029B6FCC6EC5C"
 			optional: true
 			repeat_cooldown: 1200
@@ -237,6 +239,7 @@
 				"You can do this again every 20 minutes."
 			]
 			icon: "minecraft:bone"
+			hide_dependency_lines: true
 			id: "72A7A3181C449EBD"
 			optional: true
 			repeat_cooldown: 1200
@@ -274,6 +277,7 @@
 				"You can do this again every 20 minutes."
 			]
 			icon: "minecraft:ender_eye"
+			hide_dependency_lines: true
 			id: "77B82C115800FA87"
 			optional: true
 			repeat_cooldown: 1200
@@ -311,6 +315,7 @@
 				"You can do this again every 20 minutes."
 			]
 			icon: "minecraft:porkchop"
+			hide_dependency_lines: true
 			id: "60C2B0D706995362"
 			optional: true
 			repeat_cooldown: 1200
@@ -348,6 +353,7 @@
 				"You can do this again every 20 minutes."
 			]
 			icon: "mutantmonsters:mutant_skeleton_skull"
+			hide_dependency_lines: true
 			id: "291BA934C028E681"
 			optional: true
 			repeat_cooldown: 1200
@@ -385,6 +391,7 @@
 				"You can do this again every 20 minutes."
 			]
 			icon: "minecraft:bread"
+			hide_dependency_lines: true
 			id: "2E246EDEEEAB31BC"
 			optional: true
 			repeat_cooldown: 1200
@@ -423,6 +430,7 @@
 				"You can do this again every 20 minutes."
 			]
 			icon: "pamhc2foodcore:freshwateritem"
+			hide_dependency_lines: true
 			id: "40C5DD8BAD56D8F6"
 			optional: true
 			repeat_cooldown: 1200
@@ -461,6 +469,7 @@
 				"You can do this again every 20 minutes."
 			]
 			icon: "nuclearcraft:radaway"
+			hide_dependency_lines: true
 			id: "16785231EFD588D4"
 			optional: true
 			repeat_cooldown: 1200
@@ -499,6 +508,7 @@
 				"You can do this again every 20 minutes."
 			]
 			icon: "mekanism:ingot_steel"
+			hide_dependency_lines: true
 			id: "580F4759F5814916"
 			optional: true
 			repeat_cooldown: 1200
@@ -537,6 +547,7 @@
 				"You can do this again every 20 minutes."
 			]
 			icon: "iceandfire:dragonbone"
+			hide_dependency_lines: true
 			id: "561D7C68D017EA8F"
 			optional: true
 			repeat_cooldown: 1200
@@ -575,6 +586,7 @@
 				"You can do this again every 20 minutes."
 			]
 			icon: "mysticalagriculture:supremium_essence"
+			hide_dependency_lines: true
 			id: "42DD8FD7A5586579"
 			optional: true
 			repeat_cooldown: 1200
@@ -611,6 +623,7 @@
 				"You can buy it as often as you like."
 			]
 			icon: "nuclearcraft:radaway"
+			hide_dependency_lines: true
 			id: "4BCC2B4F0BB1DDA2"
 			optional: true
 			rewards: [{
@@ -640,6 +653,7 @@
 				"You can buy it as often as you like."
 			]
 			icon: "minecraft:golden_apple"
+			hide_dependency_lines: true
 			id: "2A5812BE482DEDBA"
 			optional: true
 			rewards: [{
@@ -669,6 +683,7 @@
 				"You can buy it as often as you like."
 			]
 			icon: "minecraft:experience_bottle"
+			hide_dependency_lines: true
 			id: "3BA1EA7DFF3815E3"
 			optional: true
 			rewards: [{
@@ -698,6 +713,7 @@
 				"You can buy it as often as you like."
 			]
 			icon: "minecraft:totem_of_undying"
+			hide_dependency_lines: true
 			id: "16AA20403F54D053"
 			optional: true
 			rewards: [{
@@ -726,6 +742,7 @@
 				"You can buy it as often as you like."
 			]
 			icon: "minecraft:enchanted_book"
+			hide_dependency_lines: true
 			id: "5A6772517921D5E3"
 			optional: true
 			rewards: [{
@@ -763,6 +780,7 @@
 				"You can buy it as often as you like."
 			]
 			icon: "minecraft:netherite_ingot"
+			hide_dependency_lines: true
 			id: "188113A0C6A882EE"
 			optional: true
 			rewards: [{
@@ -791,6 +809,7 @@
 				"You can buy it as often as you like."
 			]
 			icon: "minecraft:enchanted_golden_apple"
+			hide_dependency_lines: true
 			id: "21FE00D3AAF6F8F1"
 			optional: true
 			rewards: [{
