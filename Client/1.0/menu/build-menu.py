@@ -155,13 +155,13 @@ tip = [text("tip heading", centered("SURVIVAL NOTES"), "bottom-centered", -170, 
 layout("loading_layout.txt", "%fancymenu:universal_layout%", [still("still_calm.jpg"), scene(True),
     image("loading logo", "logo.png", "top-centered", -38, 5, 76, 60), *tip], index=-9, whitelist=LOADING)
 layout("level_loading_layout.txt", "level_loading_screen", [still("still_calm.jpg"), scene(True),
-    image("loading logo", "logo.png", "mid-centered", -70, -100, 140, 110),
-    text("loading heading", centered("ENTERING THE WASTELAND"), "mid-centered", -130, 16, 260, 18, color="#FFD60A"),
-    element("progress_bar", "loading bar", "mid-centered", -110, 34, 220, 12, props=[
+    image("loading logo", "logo.png", "mid-centered", -70, -114, 140, 110),
+    text("loading heading", centered("ENTERING THE WASTELAND"), "mid-centered", -130, 1, 260, 18, color="#FFD60A"),
+    element("progress_bar", "loading bar", "mid-centered", -110, 18, 220, 12, props=[
         ("bar_texture", ASSET + "bar_fill.png"), ("background_texture", ASSET + "bar_back.png"), ("background_nine_slice", "true"),
         ("bar_nine_slice", "false"), ("direction", "right"), ("value_mode", "percentage"), ("smooth_filling_animation", "true"),
         ("progress_source", '{"placeholder":"world_load_progress"}')]),
-    text("loading percent", centered('{"placeholder":"world_load_progress"}%'), "mid-centered", -40, 48, 80, 18), *tip,
+    text("loading percent", centered('{"placeholder":"world_load_progress"}%'), "mid-centered", -40, 31, 80, 18), *tip,
     hide("chunks"), hide("percentage")])
 
 # ---- Pause and death

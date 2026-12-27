@@ -168,7 +168,10 @@ void mainImage(out vec4 color, in vec2 frag) {
     c = mix(vec3(dot(c, vec3(.3, .55, .15))), c, .80) * vec3(.46, .43, .36);
 #endif
 
+#if CALM == 0
+    // Fade in. Not on the loading screens, which can freeze on their first frame.
     c *= smoothstep(-.05, .9, t) * .75 + .25;
+#endif
     // Fine grain hides colour banding in the fog.
     c += (hash(frag + fract(t) * 61.) - .5) * .014;
     color = vec4(clamp(c, 0., 1.), 1.);
