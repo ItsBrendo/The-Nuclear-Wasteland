@@ -91,7 +91,7 @@
 		}
 		{
 			dependencies: ["232F2990085A4016"]
-			description: ["Follow the map to the mast. A concrete hut, a red and white tower and a door that someone chose not to lock."]
+			description: ["Follow the map to the mast. A concrete hut, a red and white tower and a door that someone chose not to lock. If the mast stands in the water, go by boat, because the water is poisoned."]
 			icon: "minecraft:lightning_rod"
 			id: "5FF95B93E348F6D4"
 			rewards: [

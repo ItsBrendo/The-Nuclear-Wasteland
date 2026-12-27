@@ -218,7 +218,7 @@
 				""
 				"Use the Launch Key on the Launch Console and he will come. He hits very hard, his ghouls come with him and everything he touches burns with radiation. Bring friends if you have any. If you die, he will still be there when you climb back down."
 			]
-			icon: "nuclearcraft:feral_ghoul_boss_spawn_egg"
+			icon: "minecraft:wither_skeleton_skull"
 			id: "6744F8CD6D127926"
 			rewards: [
 				{

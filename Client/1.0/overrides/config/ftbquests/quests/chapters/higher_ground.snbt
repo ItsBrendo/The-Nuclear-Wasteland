@@ -192,19 +192,11 @@
 			]
 			shape: "octagon"
 			size: 1.25d
-			tasks: [
-				{
-					entity: "aether:slider"
-					id: "24C21A1F78E31E85"
-					type: "kill"
-					value: 1L
-				}
-				{
-					id: "7C809E4A50D22A23"
-					item: "aether:bronze_dungeon_key"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "24C21A1F78E31E85"
+				item: "aether:bronze_dungeon_key"
+				type: "item"
+			}]
 			title: "The Slider"
 			x: 8.0d
 			y: -2.5d
@@ -237,10 +229,9 @@
 					type: "item"
 				}
 				{
-					entity: "aether:valkyrie_queen"
 					id: "231FC07924E2ED62"
-					type: "kill"
-					value: 1L
+					item: "aether:silver_dungeon_key"
+					type: "item"
 				}
 			]
 			title: "The Valkyrie Queen"
@@ -275,10 +266,9 @@
 			shape: "octagon"
 			size: 1.5d
 			tasks: [{
-				entity: "aether:sun_spirit"
 				id: "5C15CD18B8F409D8"
-				type: "kill"
-				value: 1L
+				item: "aether:gold_dungeon_key"
+				type: "item"
 			}]
 			title: "The Sun Spirit"
 			x: 12.0d
