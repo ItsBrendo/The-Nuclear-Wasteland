@@ -5,13 +5,13 @@
     // Type: Integer
     "oxygenBarX": 5,
     // Type: Integer
-    "oxygenBarY": 25,
+    "oxygenBarY": 115,
     // Type: Float
     "oxygenBarScale": 1.0,
     // Type: Integer
-    "energyBarX": 11,
+    "energyBarX": 75,
     // Type: Integer
-    "energyBarY": 95,
+    "energyBarY": 115,
     // Type: Float
     "energyBarScale": 1.0,
     "spaceMuffler": true,
