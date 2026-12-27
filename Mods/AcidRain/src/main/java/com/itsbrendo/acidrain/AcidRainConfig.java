@@ -204,7 +204,7 @@ public final class AcidRainConfig {
         SPLASHES = b.comment("Coloured splashes where the rain lands.").define("acidSplashes", true);
         FUMES = b.comment("Small fumes rising from the ground.").define("fumes", true);
         TINT_FOG = b.comment("Tint the fog and horizon while acid rain falls.").define("tintFog", true);
-        TINT_STRENGTH = b.comment("How strong the fog tint is.").defineInRange("fogTintStrength", 0.45, 0.0, 1.0);
+        TINT_STRENGTH = b.comment("How strong the fog tint is.").defineInRange("fogTintStrength", 0.3, 0.0, 1.0);
         SIZZLE_VOLUME = b.comment("Volume of the sizzling sound. 0 turns it off.").defineInRange("sizzleVolume", 0.35, 0.0, 1.0);
         b.pop();
         CLIENT_SPEC = b.build();
