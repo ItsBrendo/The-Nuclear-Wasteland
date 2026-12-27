@@ -19,7 +19,7 @@
             {
               "function": "minecraft:set_name",
               "name": {
-                "text": "Map to Relay 4",
+                "text": "Map to the Radio Mast",
                 "italic": false,
                 "color": "gold"
               }

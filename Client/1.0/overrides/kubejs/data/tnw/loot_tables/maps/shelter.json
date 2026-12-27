@@ -19,7 +19,7 @@
             {
               "function": "minecraft:set_name",
               "name": {
-                "text": "Map to Shelter 9",
+                "text": "Map to the Shelter",
                 "italic": false,
                 "color": "gold"
               }

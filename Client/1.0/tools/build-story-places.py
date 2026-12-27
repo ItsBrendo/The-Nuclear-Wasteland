@@ -1,5 +1,5 @@
-"""Build the 1.1 story places (radio relay, Shelter 9, missile silo, Kestrel
-Station on the Moon, Kestrel Camp on Glacio) as normal Minecraft structures.
+"""Build the 1.1 story places (radio mast, shelter, missile silo, Wren's
+station on the Moon and camp on Glacio) as normal Minecraft structures.
 
 Usage: pip install nbtlib, then python tools/build-story-places.py
 Writes to overrides/kubejs/data/tnw/.
@@ -141,11 +141,9 @@ def relay():
     b.set(3, 1, 11, "kubejs:tape_deck_1")
     b.set(4, 1, 11, "ad_astra:radio[facing=north]")
     b.set(5, 1, 11, "minecraft:smooth_stone")
-    b.book(6, 1, 11, "north", "Relay 4 Logbook", "Wren", [
-        "RELAY 4\nKestrel network\n\nDay 1\nEvery screen went white at 04:10. Then the ground moved. The mast is still up. I don't know how.",
-        "Day 3\nThe other relays have gone quiet one at a time. 1, 2, then 6. I read their call signs out every hour anyway.",
-        "Day 9\nShelter 9 answered! The Overseer says they have four hundred people and the doors are holding.\n\nHe asked me not to broadcast their position. He asked twice.",
-        "Day 11\nThey sent a lander for me. One seat. I left the repeater running and the door unlocked.\n\nIf you can read this, take the tape. Then call me. I'll be listening.\n\n- Wren"])
+    b.book(6, 1, 11, "north", "Mast Logbook", "Wren", [
+        "Every screen went white at ten past four. No warning.\n\nThe other masts have gone quiet. I call them anyway.",
+        "A shelter answered! Four hundred people, all alive. They have one seat left on a rocket, and they gave it to me.\n\nPlay the tape. Then call me.\n\n- Wren"])
     b.chest(7, 1, 11, "north", "relay")
     b.set(3, 1, 8, "minecraft:white_bed[facing=south,part=foot]")
     b.set(3, 1, 9, "minecraft:white_bed[facing=south,part=head]")
@@ -202,8 +200,7 @@ def shelter():
     b.ghouls(5, f + 1, 4)
     b.chest(2, f + 1, 10, "north", "supplies")
     b.book(11, f + 1, 10, "north", "Letter Home", "Bunk 14", [
-        "Mum,\n\nThey say nobody attacked us. A man from the mine said it at dinner, loudly, and in the morning his bunk was empty.",
-        "The water tastes like coins. My gums bleed. The Overseer goes from bed to bed and tells us it's nerves.\n\nHe has stopped eating with us. I heard him coughing behind the office door. It didn't sound like a cough."])
+        "Mum,\n\nA man from the mine said nobody attacked us. In the morning his bunk was empty.\n\nHale has stopped eating with us. I heard him coughing. It didn't sound like a cough."])
     # mess hall
     for x in (21, 24, 27):
         for z in (4, 5, 6, 7):
@@ -242,11 +239,9 @@ def shelter():
     b.chest(20, f + 1, 36, "north", "overseer")
     b.fill(18, f + 1, 36, 19, f + 3, 36, "minecraft:bookshelf")
     b.fill(12, f + 1, 30, 12, f + 1, 32, "minecraft:red_carpet")
-    b.book(14, f + 1, 36, "north", "Overseer's Notes", "Hale", [
-        "They call it an attack upstairs. Let them. A man can forgive an enemy.\n\nThe order was ours. Protocol Ash. Our own warheads, on our own soil, to burn shut what Meridian dug open.",
-        "I turned the key at 04:10. I have written that sentence forty times and it still looks like someone else's hand.",
-        "The dose has done something to the ones who got the most of it. They don't die. They don't sleep.\n\nI got the most of it.",
-        "I am going back to the silo. If I change, I want it to be there, with a locked door above me.\n\nThe spare key is in my chest. Nobody should ever turn it again."])
+    b.book(14, f + 1, 36, "north", "Hale's Notes", "Hale", [
+        "I turned the key. They think it was an enemy. Let them.",
+        "The radiation won't let us die. I am going back to the silo, where there is a locked door above me.\n\nNobody should ever turn the second key."])
     b.set(16, f + 4, 32, "minecraft:soul_lantern[hanging=true]")
     # corridor dressing
     for x in range(3, 31, 7):
@@ -332,10 +327,9 @@ def silo():
     b.set(c + r + 10, y0 + 1, c + 3, "kubejs:tape_deck_4")
     b.fill(c + r + 10, y0 + 2, c - 2, c + r + 10, y0 + 3, c + 2, "minecraft:redstone_lamp[lit=false]")
     b.chest(c + r + 1, y0 + 1, c + 4, "north", "silo")
-    b.book(c + r + 5, y0 + 1, c + 4, "north", "Launch Card 17", "Protocol Ash", [
-        "PROTOCOL ASH\n\nTarget: Meridian Shaft 17 and everything within 900 km.\n\nReason: BREACH.\n\nAuthorised at 03:52.",
-        "TWO KEYS.\n\nKey A: Overseer Hale.\nKey B: Shift foreman, Shaft 17.\n\nKey B did not report. Override accepted.",
-        "Under it, in pencil:\n\nTHE FOREMAN WAS STILL DOWN THERE.\nTHEY KNEW."])
+    b.book(c + r + 5, y0 + 1, c + 4, "north", "Order to Fire", "Unsigned", [
+        "TARGET: the mine.\nREASON: the door is open.\n\nTWO KEYS.\nFirst key: Hale.\nSecond key: the mine's foreman. Did not report.",
+        "Under it, in pencil:\n\nTHE FOREMAN WAS STILL DOWN THERE."])
     for x in (c + r + 3, c + r + 7):
         b.set(x, y0 + 4, c, "minecraft:soul_lantern[hanging=true]")
     b.ghouls(c + 6, 28, c + 5, 2, 4)
@@ -389,11 +383,10 @@ def station():
     b.set(3, 1, 8, "minecraft:light_blue_bed[facing=north,part=head]")
     b.set(3, 1, 9, "minecraft:light_blue_bed[facing=north,part=foot]")
     b.set(13, 1, 8, "minecraft:potted_dead_bush")
-    b.book(5, 1, 12, "north", "Kestrel Station Log", "Wren", [
-        "Day 12\nSo this is where the one seat went. Six bunks, one of me.\n\nI can see the whole wasteland from the window. It looks like a bruise.",
-        "Day 130\nI still read the call signs. Relay 1. Relay 2. It isn't for them any more. It's so I remember how to talk.",
-        "Day 902\nRelay 4 clicked today. A switch. Somebody's HAND.\n\nI have practised what to say for two and a half years and all I managed was hello.",
-        "Last entry\nThe air here won't last two people. There's snow on Glacio, and clean water, and I have one lander left.\n\nI'll go first and light the fire. Follow me when you can.\n\n- Wren"])
+    b.book(5, 1, 12, "north", "Station Log", "Wren", [
+        "Six bunks, one of me. I can see the whole wasteland from the window.",
+        "Day 902\nA switch clicked today. Somebody's HAND.",
+        "The air won't last two people. I'll go to Glacio and light a fire. Follow me.\n\n- Wren"])
     b.set(8, 6, 8, "minecraft:sea_lantern")
     b.set(8, 7, 8, "minecraft:white_concrete")
     return b
@@ -457,10 +450,10 @@ GLACIO = ["ad_astra:glacio_snowy_barrens", "ad_astra:glacio_ice_peaks"]
 
 # name: (builder, biomes, spacing, separation, salt, terrain adaptation, map title)
 PLACES = {
-    "relay": (relay, OVERWORLD, 26, 10, 751104101, "beard_thin", "Map to Relay 4"),
-    "shelter": (shelter, OVERWORLD, 32, 12, 751104102, "none", "Map to Shelter 9"),
+    "relay": (relay, OVERWORLD, 26, 10, 751104101, "beard_thin", "Map to the Radio Mast"),
+    "shelter": (shelter, OVERWORLD, 32, 12, 751104102, "none", "Map to the Shelter"),
     "silo": (silo, OVERWORLD, 38, 16, 751104103, "none", "Map to the Silo"),
-    "station": (station, MOON, 22, 8, 751104104, "beard_thin", "Map to Kestrel Station"),
+    "station": (station, MOON, 22, 8, 751104104, "beard_thin", "Map to Wren's Station"),
     "camp": (camp, GLACIO, 22, 8, 751104105, "beard_thin", "Map to Wren's Fire"),
 }
 # ground level inside each build, so that it sits level with the terrain

@@ -14,7 +14,11 @@
 				"4A51F0E49897D904"
 				"21C7443421E3B67C"
 			]
-			description: ["A silo that has been fired is still dangerous. A Geiger Counter reads the ground, where a Dosimeter only reads you."]
+			description: [
+				"&eBuild a Geiger Counter.&r"
+				""
+				"The silo is still radioactive. This shows how bad the ground is."
+			]
 			id: "21FA1D2F54107C97"
 			rewards: [
 				{
@@ -45,7 +49,11 @@
 		}
 		{
 			dependencies: ["21FA1D2F54107C97"]
-			description: ["Meridian's miners sent up boxes of these the week before the end. Hold an Echo Shard to your ear. It is not the sea."]
+			description: [
+				"&eFind 3 Echo Shards.&r"
+				""
+				"The mine was digging these up the week before the bombs."
+			]
 			id: "143BB4E5AA068662"
 			optional: true
 			rewards: [
@@ -73,7 +81,11 @@
 		}
 		{
 			dependencies: ["21FA1D2F54107C97"]
-			description: ["Diamond at the very least. A bow you trust. Something golden to eat when it goes wrong. Go down there with less and you will be one more thing with a name badge."]
+			description: [
+				"&eGet diamond armour, golden apples and arrows.&r"
+				""
+				"You get the map to the silo when you are ready."
+			]
 			id: "31BCAFFF147706D4"
 			rewards: [
 				{
@@ -122,7 +134,7 @@
 		}
 		{
 			dependencies: ["31BCAFFF147706D4"]
-			description: ["The blast doors never closed. Take the ladder, get off at the lowest walkway and find the control room."]
+			description: ["&eClimb down to the lowest walkway. Find the control room.&r"]
 			icon: "minecraft:iron_trapdoor"
 			id: "67EF074AC1A12890"
 			rewards: [
@@ -147,16 +159,20 @@
 			tasks: [{
 				id: "378DC06FC0780C47"
 				structure: "tnw:story/silo"
-				title: "Reach the Silo"
+				title: "Reach the silo"
 				type: "structure"
 			}]
-			title: "Silo 17"
+			title: "The Silo"
 			x: 4.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["67EF074AC1A12890"]
-			description: ["One Tape Deck at each end of the control desk. The left one is the order as it came over the wire."]
+			description: [
+				"&ePlay the tape on the left of the desk.&r"
+				""
+				"It is the order to fire."
+			]
 			icon: "kubejs:tape_3"
 			id: "17EE35F6DBA4CE9C"
 			rewards: [
@@ -177,13 +193,17 @@
 				item: "kubejs:tape_3"
 				type: "item"
 			}]
-			title: "Tape Three: Protocol Ash"
+			title: "Tape Three: The Order"
 			x: 6.0d
 			y: -1.0d
 		}
 		{
 			dependencies: ["67EF074AC1A12890"]
-			description: ["The other one is a personnel recording. Meridian, Shaft 17, night shift."]
+			description: [
+				"&ePlay the tape on the right of the desk.&r"
+				""
+				"It was recorded in the mine."
+			]
 			icon: "kubejs:tape_4"
 			id: "22BAF84FE08EF632"
 			rewards: [
@@ -204,7 +224,7 @@
 				item: "kubejs:tape_4"
 				type: "item"
 			}]
-			title: "Tape Four: Key B"
+			title: "Tape Four: The Mine"
 			x: 6.0d
 			y: 1.0d
 		}
@@ -214,9 +234,9 @@
 				"22BAF84FE08EF632"
 			]
 			description: [
-				"Hale is still at his post, down on the blast deck. He has been waiting for someone to relieve him."
+				"&eUse the Launch Key on the Launch Console. Kill Hale.&r"
 				""
-				"Use the Launch Key on the Launch Console and he will come. He hits very hard, his ghouls come with him and everything he touches burns with radiation. Bring friends if you have any. If you die, he will still be there when you climb back down."
+				"He hits very hard, brings ghouls and gives you radiation. If you die, he will still be there."
 			]
 			icon: "minecraft:wither_skeleton_skull"
 			id: "6744F8CD6D127926"
@@ -249,7 +269,7 @@
 			tasks: [{
 				entity: "nuclearcraft:feral_ghoul_boss"
 				id: "4F46D49C326336BC"
-				title: "Relieve Overseer Hale"
+				title: "Kill Hale"
 				type: "kill"
 				value: 1L
 			}]
@@ -260,9 +280,9 @@
 		{
 			dependencies: ["6744F8CD6D127926"]
 			description: [
-				"Hale was carrying a Meridian personnel file. Shift foreman, Shaft 17. Last one seen underground. Key holder B."
+				"&eRead the file Hale was carrying.&r"
 				""
-				"The photograph is you."
+				"You ran the night shift in the mine. You said stop. They kept digging."
 			]
 			icon: "kubejs:personnel_file"
 			id: "37E1BED0FE472D6E"
@@ -287,14 +307,14 @@
 				item: "kubejs:personnel_file"
 				type: "item"
 			}]
-			title: "The Night Shift"
+			title: "Hale's File"
 			x: 10.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["37E1BED0FE472D6E"]
 			description: [
-				"Read the whole file on the open channel. Your name included."
+				"&eTell everyone we did this to ourselves.&r"
 				""
 				"You can only choose one of these two."
 			]
@@ -332,7 +352,7 @@
 		{
 			dependencies: ["37E1BED0FE472D6E"]
 			description: [
-				"People can survive almost anything if they think it was done to them. Put the file on the fire."
+				"&eBurn the file. Let people believe in an enemy.&r"
 				""
 				"You can only choose one of these two."
 			]
@@ -374,9 +394,9 @@
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"The breach under the ancient city is still open, and the fog is still coming out of it. This planet is finished."
+				"&eGet ready to leave Earth.&r"
 				""
-				"But Meridian's directors did not wait for the bombs. They built rockets, and they left the workbench behind."
+				"The door under the ancient city is still open, and the fog keeps coming. Build a rocket."
 			]
 			id: "19C58D219020C9AE"
 			rewards: [
@@ -400,7 +420,7 @@
 			]
 			shape: "hexagon"
 			size: 1.5d
-			subtitle: "Next: Exodus Protocol, then Kestrel"
+			subtitle: "Next: Exodus Protocol, then Wren"
 			tasks: [{
 				id: "28CC21CC3C8EEB44"
 				title: "Look up"
@@ -412,5 +432,5 @@
 		}
 	]
 	subtitle: ["Act Two"]
-	title: "Protocol Ash"
+	title: "The Silo"
 }

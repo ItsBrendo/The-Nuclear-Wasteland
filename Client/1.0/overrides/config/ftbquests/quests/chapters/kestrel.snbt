@@ -15,9 +15,9 @@
 				"5B47548382DC17BB"
 			]
 			description: [
-				"Kestrel was never a mast. It is a station, and Wren has been alone in it since day twelve."
+				"&eStand on the Moon, then claim this map.&r"
 				""
-				"&eClaim this map while you are standing on the Moon.&r It can only find places in the world you are in."
+				"Wren has been alone up here since the bombs. The map only works if you claim it on the Moon."
 			]
 			icon: "ad_astra:moon_globe"
 			id: "35941D4FEED93CA0"
@@ -28,7 +28,7 @@
 					icon: "minecraft:filled_map"
 					id: "2FE4DBA24D891955"
 					silent: true
-					title: "Map to Kestrel Station"
+					title: "Map to Wren's Station"
 					type: "command"
 				}
 				{
@@ -50,7 +50,7 @@
 		}
 		{
 			dependencies: ["35941D4FEED93CA0"]
-			description: ["A white dome, a round window and a wasteland the size of a coin hanging above it."]
+			description: ["&eFollow the map to the white dome.&r"]
 			icon: "minecraft:light_blue_stained_glass"
 			id: "161DFD7A6C4ABBA6"
 			rewards: [
@@ -69,16 +69,20 @@
 			tasks: [{
 				id: "52B5B62DDF226BE2"
 				structure: "tnw:story/station"
-				title: "Reach Kestrel Station"
+				title: "Reach the station"
 				type: "structure"
 			}]
-			title: "Kestrel Station"
+			title: "Wren's Station"
 			x: 2.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["161DFD7A6C4ABBA6"]
-			description: ["Six bunks and one of them slept in. The kettle is cold. There is a Tape Deck under the window with your name written on it."]
+			description: [
+				"&ePlay the tape under the window.&r"
+				""
+				"The kettle is cold. Wren is not here."
+			]
 			icon: "kubejs:tape_5"
 			id: "6A26847741816166"
 			rewards: [
@@ -99,13 +103,17 @@
 				item: "kubejs:tape_5"
 				type: "item"
 			}]
-			title: "Tape Five: One Lander Left"
+			title: "Tape Five: Wren"
 			x: 4.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["6A26847741816166"]
-			description: ["Somebody else may need this place one day. Leave it with power and air: a Solar Panel, an Oxygen Distributor and a flag, so they know it was not abandoned."]
+			description: [
+				"&eLeave a Solar Panel, an Oxygen Distributor and a flag.&r"
+				""
+				"Somebody else may need this place one day."
+			]
 			id: "217352BE5E1DD3B5"
 			optional: true
 			rewards: [
@@ -138,13 +146,17 @@
 					type: "item"
 				}
 			]
-			title: "Keep Her Breathing"
+			title: "Leave the Lights On"
 			x: 6.0d
 			y: -1.5d
 		}
 		{
 			dependencies: ["6A26847741816166"]
-			description: ["You are not going to another star empty-handed. Pack what the wasteland nearly killed: seeds, saplings, soil and clean water."]
+			description: [
+				"&ePack seeds, saplings, dirt and clean water.&r"
+				""
+				"You are going to grow things again."
+			]
 			id: "29EFF715A2325762"
 			rewards: [
 				{
@@ -195,9 +207,9 @@
 				"19BCE2E002B7EAEA"
 			]
 			description: [
-				"Clean snow, no fog and one thin line of smoke."
+				"&eStand on Glacio, then claim this map.&r"
 				""
-				"&eClaim this map while you are standing on Glacio.&r"
+				"Clean snow, no fog and one thin line of smoke."
 			]
 			icon: "ad_astra:glacio_globe"
 			id: "4F4F1946A96FC420"
@@ -230,7 +242,11 @@
 		}
 		{
 			dependencies: ["19BCE2E002B7EAEA"]
-			description: ["A cabin, a field of wheat and two seats by the fire. One of them has been empty for a while."]
+			description: [
+				"&eFollow the map to the campfire.&r"
+				""
+				"There are two seats. One has been empty for a while."
+			]
 			icon: "minecraft:campfire"
 			id: "26AC9E43740953FB"
 			rewards: [
@@ -257,7 +273,11 @@
 		}
 		{
 			dependencies: ["26AC9E43740953FB"]
-			description: ["You know the voice. You have never seen the face. Say hello."]
+			description: [
+				"&eRight-click Wren.&r"
+				""
+				"Say hello."
+			]
 			icon: "kubejs:wren_photo"
 			id: "480284E57835729B"
 			rewards: [
@@ -285,7 +305,11 @@
 		}
 		{
 			dependencies: ["480284E57835729B"]
-			description: ["Everything on Earth had to be fought for. Here you just have to plant it and wait."]
+			description: [
+				"&eHarvest wheat. Bake bread and a cake.&r"
+				""
+				"Here you just plant it and wait."
+			]
 			id: "1E19E558F267AAD2"
 			optional: true
 			rewards: [
@@ -332,9 +356,9 @@
 		{
 			dependencies: ["480284E57835729B"]
 			description: [
-				"Relay one. Relay two. Relay four."
+				"&eTake the microphone.&r"
 				""
-				"Wren reads the call signs one more time, out loud, at ten past four. Then hands you the microphone."
+				"It is ten past four."
 			]
 			icon: "kubejs:field_radio"
 			id: "24E3BE8A6272DA8F"
@@ -366,14 +390,14 @@
 			size: 2.0d
 			tasks: [{
 				id: "26BA8CEF0C6D13AE"
-				title: "This is Kestrel, signing off"
+				title: "Take the microphone"
 				type: "checkmark"
 			}]
-			title: "End of Broadcast"
+			title: "Last Call"
 			x: 14.0d
 			y: 0.0d
 		}
 	]
 	subtitle: ["Act Three"]
-	title: "Kestrel"
+	title: "Wren"
 }

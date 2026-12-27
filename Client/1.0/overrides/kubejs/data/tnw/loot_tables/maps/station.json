@@ -19,7 +19,7 @@
             {
               "function": "minecraft:set_name",
               "name": {
-                "text": "Map to Kestrel Station",
+                "text": "Map to Wren's Station",
                 "italic": false,
                 "color": "gold"
               }
