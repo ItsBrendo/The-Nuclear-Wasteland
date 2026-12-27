@@ -1,4 +1,4 @@
-// The 1.1 story: Wren's radio, the tapes, Hale and Wren.
+// The story: Wren's radio, the tapes, Hale and Wren.
 // Wren's lines for each quest are in story_lines.js.
 // Every tape has one big line, shown on the screen after the chat lines. A player
 // who reads nothing else should still get the story from those lines.

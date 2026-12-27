@@ -1,0 +1,132 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = death_screen
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 1798408800000
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  [loading_requirement_container_meta:3a8e70f5-3df9-5c4f-a437-81c0b6989fc5] = [groups:][instances:]
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+scroll_list_customization {
+  preserve_scroll_list_header_footer_aspect_ratio = true
+  render_scroll_list_header_shadow = true
+  render_scroll_list_footer_shadow = true
+  show_screen_background_overlay_on_custom_background = false
+  apply_vanilla_background_blur = false
+}
+
+element {
+  element_type = image
+  instance_identifier = dbaf597e-37d9-51e4-a001-4fda50c941a4
+  custom_element_layer_name = death shade
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 100
+  height = 100
+  stretch_x = true
+  stretch_y = true
+  stay_on_screen = false
+  base_opacity = 1.0
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  element_loading_requirement_container_identifier = 26c64104-bca5-5926-88e2-3540aae456b2
+  [loading_requirement_container_meta:26c64104-bca5-5926-88e2-3540aae456b2] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/death.png
+  repeat_texture = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = 414c88fe-6c52-517a-9344-ea6398ff7556
+  custom_element_layer_name = death heading
+  anchor_point = top-centered
+  x = -200
+  y = 54
+  width = 400
+  height = 26
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  base_opacity = 1.0
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  element_loading_requirement_container_identifier = d67f3071-44d1-5553-9dc9-36b0c87eabfa
+  [loading_requirement_container_meta:d67f3071-44d1-5553-9dc9-36b0c87eabfa] = [groups:][instances:]
+  source = ^^^%%!serialized_property_newline!%%THE WASTELAND CLAIMED YOU%%!serialized_property_newline!%%^^^
+  source_mode = direct
+  base_color = #FF7A2A
+  scale = 2.0
+  shadow = true
+  text_border = 2
+  line_spacing = 2
+  auto_line_wrapping = true
+  enable_scrolling = false
+  interactable = false
+  parse_markdown = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = ee24834b-30cb-561e-93e9-90e0fde3aa48
+  custom_element_layer_name = last words
+  anchor_point = bottom-centered
+  x = -170
+  y = -64
+  width = 340
+  height = 18
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  base_opacity = 1.0
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  element_loading_requirement_container_identifier = 80b93820-d4b5-5aef-af1e-873a653797e7
+  [loading_requirement_container_meta:80b93820-d4b5-5aef-af1e-873a653797e7] = [groups:][instances:]
+  source = ^^^%%!serialized_property_newline!%%{"placeholder":"randomtext","values":{"source":"/config/fancymenu/assets/death.txt","interval":"600"}}%%!serialized_property_newline!%%^^^
+  source_mode = direct
+  base_color = #E7B98A
+  scale = 1.0
+  shadow = true
+  text_border = 2
+  line_spacing = 2
+  auto_line_wrapping = true
+  enable_scrolling = false
+  interactable = false
+  parse_markdown = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = death_screen_title
+  custom_element_layer_name = death_screen_title
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 20
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  base_opacity = 1.0
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  element_loading_requirement_container_identifier = c99d0301-3af2-579a-9485-26bc736247b8
+  [loading_requirement_container_meta:c99d0301-3af2-579a-9485-26bc736247b8] = [groups:][instances:]
+  is_hidden = true
+}

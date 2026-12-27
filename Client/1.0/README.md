@@ -18,6 +18,7 @@ Minecraft 1.20.1, Forge 47.4.1. Mod files are not stored here. The CurseForge ap
 - `overrides/kubejs/data/tnw/`: the ruins, plus the five story places with their loot and maps. `tools/build-story-places.py` makes the story places (needs `pip install nbtlib`).
 - `mods.json`: the file name of every mod, and whether the server needs it
 - `overrides/config/bhmenu-client.toml`: the BisectHosting entry on the multiplayer screen. `pack_id` is the pack's number at BisectHosting, and `partner_id` is the partner number that orders are credited to.
+- `menu/`: what the FancyMenu menus are made from, with its own readme
 - `server/`: start files and readme for the server pack
 - `overrides/customadvancements/`: an earlier copy of the quests as advancements. That mod is not in the pack, so `build-pack.py` leaves the folder out of the zip.
 

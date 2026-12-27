@@ -54,7 +54,7 @@
 				{
 					count: 8
 					id: "39E4CBE470CC5393"
-					item: "iceandfire:silver_ingot"
+					item: "thermal:silver_ingot"
 					type: "item"
 				}
 				{
@@ -66,7 +66,7 @@
 			tasks: [{
 				count: 16L
 				id: "18AB5161C6585EE1"
-				item: { Count: 16, id: "iceandfire:silver_ingot" }
+				item: { Count: 16, id: "thermal:silver_ingot" }
 				type: "item"
 			}]
 			title: "Silver Lining"
