@@ -27,6 +27,15 @@ function siegeBest(server, player) {
   return server.persistentData.getInt('tnw_siege_' + player.uuid)
 }
 
+function siegeRemember(siege, running) {
+  const data = siege.server.persistentData
+  const saved = data.getCompound('tnw_siege_bars')
+  const name = siege.bar.substring(4) // without "tnw:"
+  if (running) saved.putBoolean(name, true)
+  else saved.remove(name)
+  data.put('tnw_siege_bars', saved)
+}
+
 function siegePlayers(siege) {
   return siege.level.getPlayers().filter(p => {
     if (!p.isAlive() || p.isSpectator()) return false
@@ -120,6 +129,7 @@ function siegeWave(siege) {
 function siegeEnd(siege, won) {
   delete siegesRunning[siege.key]
   siege.server.runCommandSilent('bossbar remove ' + siege.bar)
+  siegeRemember(siege, false)
   siege.mobs.forEach(m => { if (m.isAlive()) m.discard() })
   if (!won) {
     siege.level.getPlayers().forEach(p => {
@@ -218,6 +228,7 @@ BlockEvents.rightClicked('kubejs:siren', event => {
     empty: 0, total: 0, mobs: [], shown: []
   }
   siegesRunning[key] = siege
+  siegeRemember(siege, true)
   server.runCommandSilent('bossbar add ' + siege.bar + ' "Siege"')
   server.runCommandSilent('bossbar set ' + siege.bar + ' color red')
   siegeTell(siege, '§cThe Siren wails. Level ' + rank + ', ' + siegeWaves(rank) + ' waves. Stay close to it.')
@@ -234,6 +245,14 @@ BlockEvents.broken('kubejs:siren', event => {
 // If the server stopped during a siege, its mobs load again with no siege. Remove them.
 EntityEvents.spawned(event => {
   if (event.entity.tags.contains('tnw_siege') && Object.keys(siegesRunning).length == 0) event.cancel()
+})
+
+// The bar at the top is saved with the world, so remove any that were left over.
+// Sieges in progress are remembered in the world by the name of their bar.
+ServerEvents.loaded(event => {
+  const saved = event.server.persistentData.getCompound('tnw_siege_bars')
+  saved.allKeys.forEach(bar => event.server.runCommandSilent('bossbar remove tnw:' + bar))
+  event.server.persistentData.remove('tnw_siege_bars')
 })
 
 // Siege mobs drop nothing, so a Siren cannot be used as a mob farm.
