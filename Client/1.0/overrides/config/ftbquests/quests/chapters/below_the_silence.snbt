@@ -12,6 +12,19 @@
 		{
 			description: ["Near the depths of the wasteland, dark seams of strange ore cling to the stone. Resistant to time and decay, these fragments—Ancient Debris—can be refined into scrap. Combine it with gold to forge an ingot worthy of legends."]
 			id: "799ECA59655E3539"
+			rewards: [
+				{
+					count: 2
+					id: "140D5E034248385A"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "3B2D2DBD9531E202"
+					type: "xp"
+					xp: 100
+				}
+			]
 			tasks: [{
 				id: "66DB2476A8149A4B"
 				item: "minecraft:netherite_ingot"
@@ -25,6 +38,19 @@
 			dependencies: ["799ECA59655E3539"]
 			description: ["With this equipment, you’re ready for the dark beneath. The echoes from below grow louder—an ancient city waits, and with it, something that was never meant to wake. Steel yourself; the real fight begins soon."]
 			id: "5115D6F2C46B302C"
+			rewards: [
+				{
+					count: 4
+					id: "318563A3FD3351EF"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "12DE456323863D22"
+					type: "xp"
+					xp: 200
+				}
+			]
 			tasks: [
 				{
 					id: "5810DCE0D20C0BFF"
@@ -90,6 +116,19 @@
 			dependencies: ["5115D6F2C46B302C"]
 			description: ["Beneath the world lies a city of silence and darkness. A relic of what came before... or something worse? You've found it. What now?"]
 			id: "5028AF3BD9751637"
+			rewards: [
+				{
+					count: 8
+					id: "52C641A55CDF161E"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "519445AA30DA159C"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [{
 				id: "46856B897E639F95"
 				structure: "minecraft:ancient_city"
@@ -104,6 +143,18 @@
 			dependencies: ["5028AF3BD9751637"]
 			description: ["In the depths of the ancient city, a monstrous guardian stirs—drawn to sound, relentless in silence. Defeating it is no small feat, but those who prevail may uncover its blackened heart, a relic pulsing with forgotten power. This... is only the beginning."]
 			id: "0F2B4CA965EB848C"
+			rewards: [
+				{
+					id: "112AF657433E2CFC"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "585639F7EA6A27B9"
+					type: "xp"
+					xp: 250
+				}
+			]
 			tasks: [{
 				id: "7C9156AD266D0DC7"
 				item: "deeperdarker:heart_of_the_deep"
@@ -120,6 +171,19 @@
 				"Find a Portal Frame in the Ancient City (it's massive and near the centre) and activate it by right clicking with the Heart of the Deep... Make sure to clear any sculk that has spread on the frame... The portal will then light up. HINT: The Nether and The End are replaced with this dimension."
 			]
 			id: "5F9FD9D630F62045"
+			rewards: [
+				{
+					count: 4
+					id: "3E0A4392ADCCF1CD"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "79EE8AAD384DCADE"
+					type: "xp"
+					xp: 200
+				}
+			]
 			subtitle: "Stuck? Goto next page for the guide."
 			tasks: [{
 				dimension: "deeperdarker:otherside"
@@ -134,6 +198,19 @@
 		{
 			dependencies: ["5F9FD9D630F62045"]
 			id: "29AD362EE02FC65D"
+			rewards: [
+				{
+					count: 8
+					id: "772B551EA4ECDE84"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "1747114536505AB8"
+					type: "xp"
+					xp: 75
+				}
+			]
 			tasks: [{
 				count: 64L
 				id: "33F0139E0A40F526"
@@ -150,6 +227,18 @@
 			]
 			description: ["You have completed all currently available quests for this chapter. It is recommended you start the \"&oForging The Future&r\" chapter next."]
 			id: "14F5C4012AE7E7E5"
+			rewards: [
+				{
+					id: "586DCA0052B772EE"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "72F8DC11AC7484A1"
+					type: "xp"
+					xp: 300
+				}
+			]
 			subtitle: "More quests being added each update!"
 			tasks: [{
 				id: "71EED0CE17DDC6B7"

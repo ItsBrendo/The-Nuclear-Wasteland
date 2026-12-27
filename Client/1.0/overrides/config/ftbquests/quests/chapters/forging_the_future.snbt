@@ -17,6 +17,19 @@
 			]
 			description: ["This isn’t just a machine—it’s the core of everything to come. The Metallurgic Infuser will open paths to refined alloys, circuits, and a future beyond fire and stone. Without it, your progress ends here."]
 			id: "681850369FCAEEFE"
+			rewards: [
+				{
+					count: 16
+					id: "13D6DCD2E24C301A"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "31178C01A8072136"
+					type: "xp"
+					xp: 50
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "4C802A5BB8F28A15"
@@ -34,6 +47,19 @@
 			]
 			description: ["No machine functions without a brain. The Basic Control Circuit is your first. Learn it well—you’ll be crafting hundreds before you’re through."]
 			id: "6D6B9FA39EDFD14C"
+			rewards: [
+				{
+					count: 4
+					id: "3A620E38E70646D4"
+					item: "mekanism:ingot_osmium"
+					type: "item"
+				}
+				{
+					id: "3B2A64DFE722B2D5"
+					type: "xp"
+					xp: 30
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "4F5228CDD16AA1EB"
@@ -51,6 +77,19 @@
 			]
 			description: ["Infuse iron with redstone to create a stable, flexible alloy. It’s the base of everything advanced."]
 			id: "4B8F898574A09CF2"
+			rewards: [
+				{
+					count: 4
+					id: "57B36D7AD78BDE31"
+					item: "mekanism:alloy_infused"
+					type: "item"
+				}
+				{
+					id: "7A027B28C6B0DC7C"
+					type: "xp"
+					xp: 25
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "20C1993E851E3A69"
@@ -65,6 +104,19 @@
 			dependencies: ["5BC3577AB909F06C"]
 			description: ["With power comes potential—and destruction. The Crusher lets you turn gravel to sand, leaves to fuel, and metal to dust. Welcome to proper processing."]
 			id: "4AE02AC921B7C9FB"
+			rewards: [
+				{
+					count: 16
+					id: "777692EBE2F37BE6"
+					item: "minecraft:raw_iron"
+					type: "item"
+				}
+				{
+					id: "31BE5CA2C781F3D0"
+					type: "xp"
+					xp: 50
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "04A6A77952B657A5"
@@ -79,6 +131,19 @@
 			dependencies: ["6D6B9FA39EDFD14C"]
 			description: ["A flexible core of stored energy. The Energy Tablet is used in countless machines—compact, reliable, and just the beginning."]
 			id: "241D5E73B3F476F7"
+			rewards: [
+				{
+					count: 4
+					id: "532E833A00C07993"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					id: "37F6B8D10A94EE50"
+					type: "xp"
+					xp: 30
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "215F795E258B5119"
@@ -93,6 +158,19 @@
 			dependencies: ["4B8F898574A09CF2"]
 			description: ["The world may be still, but the skies still stir. The Wind Generator offers clean, quiet power—if you can build high enough."]
 			id: "109B0052B68256CB"
+			rewards: [
+				{
+					count: 8
+					id: "54C6D5955FBEF4B8"
+					item: "mekanism:basic_universal_cable"
+					type: "item"
+				}
+				{
+					id: "762AFCCC7BD9F87F"
+					type: "xp"
+					xp: 50
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "068316A34689507D"
@@ -107,6 +185,19 @@
 			dependencies: ["109B0052B68256CB"]
 			description: ["With Crusher-made sand turned into glass, it’s time to look upward. Build a Solar Generator and harness the sky itself."]
 			id: "37CEE49EA1F62019"
+			rewards: [
+				{
+					count: 8
+					id: "1DEECEEA49D42988"
+					item: "mekanism:basic_universal_cable"
+					type: "item"
+				}
+				{
+					id: "7FB06C870839E1A9"
+					type: "xp"
+					xp: 50
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "5A085D74DABB7579"
@@ -121,6 +212,19 @@
 			dependencies: ["37CEE49EA1F62019"]
 			description: ["Your old panels flickered at dusk—this one hums through the fog. The Advanced Solar Generator doesn’t just survive the wasteland—it thrives in it."]
 			id: "5307441A34C50114"
+			rewards: [
+				{
+					count: 8
+					id: "53ECEAC1865F5189"
+					item: "mekanism:alloy_infused"
+					type: "item"
+				}
+				{
+					id: "55332735AA5E2B90"
+					type: "xp"
+					xp: 100
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "5DF0CCFBDCD1DA0C"
@@ -135,6 +239,19 @@
 			dependencies: ["681850369FCAEEFE"]
 			description: ["Before you get steel, you need Enriched Iron. Infuse your raw iron and watch it evolve."]
 			id: "1F5981FB9950ED02"
+			rewards: [
+				{
+					count: 8
+					id: "15AD2F6B9C462414"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					id: "3B510F7C3B8D88B6"
+					type: "xp"
+					xp: 25
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "0F802A6756A54B1D"
@@ -149,6 +266,19 @@
 			dependencies: ["109B0052B68256CB"]
 			description: ["Power is useless if it can’t move. These basic cables carry energy where you need it—efficient, expandable, and critical to any setup."]
 			id: "76AAACF49FD45B3E"
+			rewards: [
+				{
+					count: 8
+					id: "77B98E0832649CD8"
+					item: "mekanism:basic_universal_cable"
+					type: "item"
+				}
+				{
+					id: "5909BF60288DBDD3"
+					type: "xp"
+					xp: 25
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "532F9B2BC7FEFA0D"
@@ -163,6 +293,19 @@
 			dependencies: ["02EA9AE0BA6B3AD4"]
 			description: ["It’s not enough to store—now you can move items automatically. Route drops, feed machines, and build early automation networks."]
 			id: "45A3B89B94F00340"
+			rewards: [
+				{
+					count: 8
+					id: "378EFEFE1CEFE94E"
+					item: "mekanism:basic_logistical_transporter"
+					type: "item"
+				}
+				{
+					id: "3A87B4A2B9C75328"
+					type: "xp"
+					xp: 25
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "7AEFE2FF64882C2E"
@@ -177,6 +320,19 @@
 			dependencies: ["76AAACF49FD45B3E"]
 			description: ["Fluids need just as much control as power or items. Mechanical Pipes let you automate liquid transfer—vital for fuel, water, or chemicals."]
 			id: "02EA9AE0BA6B3AD4"
+			rewards: [
+				{
+					count: 8
+					id: "530BD993F03A24E1"
+					item: "mekanism:basic_mechanical_pipe"
+					type: "item"
+				}
+				{
+					id: "3AACD0510D84ED07"
+					type: "xp"
+					xp: 25
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "527111A4C0D42378"
@@ -191,6 +347,19 @@
 			dependencies: ["1F5981FB9950ED02"]
 			description: ["Smelt Enriched Iron to produce Steel Dust, then fire it. Steel is your gateway to serious machinery."]
 			id: "2E9E279C5AB267EF"
+			rewards: [
+				{
+					count: 4
+					id: "5E4BC9ED6F0D63CB"
+					item: "mekanism:ingot_steel"
+					type: "item"
+				}
+				{
+					id: "12067CB287898F74"
+					type: "xp"
+					xp: 30
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "206C2AF31D35FD05"
@@ -205,6 +374,19 @@
 			dependencies: ["2E9E279C5AB267EF"]
 			description: ["This is the skeleton of every advanced machine. Steel, glass, and circuits—simple parts that hold powerful potential."]
 			id: "5BC3577AB909F06C"
+			rewards: [
+				{
+					count: 4
+					id: "5E6D441B76E96F91"
+					item: "mekanism:ingot_steel"
+					type: "item"
+				}
+				{
+					id: "14F33DBC7E0F071E"
+					type: "xp"
+					xp: 40
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "7AF2613C8CC02508"
@@ -219,6 +401,19 @@
 			dependencies: ["5BC3577AB909F06C"]
 			description: ["Why waste wood? The Precision Sawmill turns logs into extra planks—and sometimes even sawdust. It’s precise, efficient, and a staple of smart industry."]
 			id: "18C971D3FC6416C3"
+			rewards: [
+				{
+					count: 32
+					id: "534E75D1A3A11384"
+					item: "biomesoplenty:dead_log"
+					type: "item"
+				}
+				{
+					id: "1479AEE689E0AEC5"
+					type: "xp"
+					xp: 50
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "23A4C43859D72C0F"
@@ -233,6 +428,19 @@
 			dependencies: ["76AAACF49FD45B3E"]
 			description: ["Generation is just the start—now you need somewhere to store that energy. The Basic Energy Cube acts as a power bank for your growing grid."]
 			id: "58365B0596F4E0B7"
+			rewards: [
+				{
+					count: 16
+					id: "57BFBFFA46C60365"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "755B22D0091CCDEB"
+					type: "xp"
+					xp: 40
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "58F58CC6FADB85FC"
@@ -247,6 +455,19 @@
 			dependencies: ["5BC3577AB909F06C"]
 			description: ["It begins here. The Enrichment Chamber doubles your ores and opens the gateway to every Mekanism upgrade. No steel casing, no progress."]
 			id: "2161834C762EA74D"
+			rewards: [
+				{
+					count: 16
+					id: "1625E9034C03C400"
+					item: "minecraft:raw_copper"
+					type: "item"
+				}
+				{
+					id: "3719E9911C85408F"
+					type: "xp"
+					xp: 50
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "74D7A813CA146BB3"
@@ -261,6 +482,19 @@
 			dependencies: ["5BC3577AB909F06C"]
 			description: ["Faster, cleaner, and upgradeable. The Energized Smelter puts your old furnace to shame and fits neatly into any automation chain."]
 			id: "190B9F094049D21C"
+			rewards: [
+				{
+					count: 8
+					id: "3689701AFCCF1AF4"
+					item: "minecraft:raw_gold"
+					type: "item"
+				}
+				{
+					id: "7165F50C0AB28A71"
+					type: "xp"
+					xp: 50
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "5C181ACB836AD9FB"
@@ -274,6 +508,19 @@
 		{
 			description: ["Simple, reliable, and warm—your first generator uses heat to produce power. It won’t take you far, but it will light the path to real technology."]
 			id: "2BDDED64A551238B"
+			rewards: [
+				{
+					count: 4
+					id: "5BC14CE13546A1C2"
+					item: "minecraft:coal_block"
+					type: "item"
+				}
+				{
+					id: "5810F2368904055B"
+					type: "xp"
+					xp: 40
+				}
+			]
 			tasks: [{
 				id: "541516FBD97F5A0C"
 				item: "mekanismgenerators:heat_generator"
@@ -287,14 +534,27 @@
 			dependencies: ["2BDDED64A551238B"]
 			description: ["Your generators are running, but your power still drains quickly. Craft a Basic Energy Cube to store surplus energy and keep the lights on."]
 			id: "2A4ADDD515875240"
+			rewards: [
+				{
+					count: 8
+					id: "70AA08AB146C0693"
+					item: "mekanism:basic_universal_cable"
+					type: "item"
+				}
+				{
+					id: "339B075E799A67A7"
+					type: "xp"
+					xp: 40
+				}
+			]
 			tasks: [{
 				id: "273F6AACCDEC0465"
 				item: "mekanism:basic_energy_cube"
 				type: "item"
 			}]
 			title: "Stored Power"
-			x: -19.5d
-			y: -13.5d
+			x: -21.5d
+			y: -12.0d
 		}
 		{
 			dependencies: [
@@ -303,6 +563,25 @@
 			]
 			description: ["You have completed all currently available quests for this chapter. It is recommended you start the \"&oFragments Of Control&r\" chapter next."]
 			id: "15D7A78277A4CEEC"
+			rewards: [
+				{
+					count: 16
+					id: "3D815C9AB010EE88"
+					item: "mekanism:ingot_steel"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "52CFF4C64F463BDD"
+					item: "mekanism:basic_control_circuit"
+					type: "item"
+				}
+				{
+					id: "1C32D7CBAB88B752"
+					type: "xp"
+					xp: 200
+				}
+			]
 			subtitle: "More quests being added each update!"
 			tasks: [{
 				id: "1D40882ADA71E102"

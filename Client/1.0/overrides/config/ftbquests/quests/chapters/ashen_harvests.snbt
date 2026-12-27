@@ -12,6 +12,19 @@
 		{
 			description: ["Amid the decay, life clings on. Scattered across the wasteland; Arid, Shaded and Soggy Gardens break through the ash. Forage what you can—this is where your survival begins."]
 			id: "7C509E846E597284"
+			rewards: [
+				{
+					count: 16
+					id: "75538D26AC14B666"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "32318DB831FB48A8"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					icon: "pamhc2crops:aridgarden"
@@ -49,6 +62,19 @@
 			dependencies: ["7C509E846E597284"]
 			description: ["With fire comes food. Use a campfire to cook something edible."]
 			id: "46BE23D4EEE11FE6"
+			rewards: [
+				{
+					count: 8
+					id: "12A23A10F033E4DC"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "100AB202556A8F5B"
+					type: "xp"
+					xp: 15
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "14396BC9DF1B1AB4"
@@ -63,6 +89,19 @@
 			dependencies: ["68C1819B4F5AAB6B"]
 			description: ["Only the strongest survive. And the strongest eat Vegemite on toast. A nod to a land down under—where even the apocalypse can’t kill flavor."]
 			id: "07C1736385FD3B98"
+			rewards: [
+				{
+					count: 4
+					id: "5C2A21F045EFED3B"
+					item: "pamhc2foodextended:vegemiteontoastitem"
+					type: "item"
+				}
+				{
+					id: "3C70D89E4030B262"
+					type: "xp"
+					xp: 40
+				}
+			]
 			tasks: [{
 				id: "0723A2102998F010"
 				item: "pamhc2foodextended:vegemiteontoastitem"
@@ -75,6 +114,19 @@
 		{
 			dependencies: ["57513C2BF8C3A56B"]
 			id: "68C1819B4F5AAB6B"
+			rewards: [
+				{
+					count: 4
+					id: "7144F2EEBF8B3F44"
+					item: "pamhc2foodcore:toastitem"
+					type: "item"
+				}
+				{
+					id: "50D7CA2C69DF1737"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "5170F753BAC3CD51"
@@ -94,6 +146,19 @@
 			dependencies: ["46BE23D4EEE11FE6"]
 			description: ["With fire and clean water, you can cook more than just meat. Make basic cookware and rediscover real meals."]
 			id: "57513C2BF8C3A56B"
+			rewards: [
+				{
+					count: 8
+					id: "3CC9C9FF1BAD1620"
+					item: "pamhc2foodcore:freshwateritem"
+					type: "item"
+				}
+				{
+					id: "743C2D8F5E9C2E54"
+					type: "xp"
+					xp: 40
+				}
+			]
 			tasks: [
 				{
 					id: "25DBA3B20247DF5D"
@@ -127,31 +192,60 @@
 		}
 					{
 						dependencies: ["57513C2BF8C3A56B"]
-						description: ["With cookware and water, it's time to start a proper garden. Plant and harvest 16 of any mutation crops found in irradiated soil. Life sprouts through ash, but a taste test comes with risk."]
-						id: "A1B2C3D4E5F60718"
+						description: ["With cookware and water, it's time to start a proper garden. Gather 16 Glowing Mushrooms from the irradiated soil. Life sprouts through ash, but a taste test comes with risk."]
+						id: "7BE70C623C8B75A8"
+						rewards: [
+							{
+								count: 2
+								id: "7AE4E14FB65F9AE4"
+								item: "nuclearcraft:radaway"
+								type: "item"
+							}
+							{
+								id: "104D207292987E8B"
+								type: "xp"
+								xp: 50
+							}
+						]
 						tasks: [{
 							count: 16L
-							id: "B7C8D9E0F1A23456"
-							item: "pamhc2crops:irradiated_crop"
+							id: "5B2C98278E4A13BC"
+							item: "nuclearcraft:glowing_mushroom"
 							type: "item"
 						}]
 						title: "Garden of Ash"
-						x: -7.0d
-						y: -0.5d
+						x: -5.0d
+						y: 1.0d
 					}
 					{
 						dependencies: [
 							"3FDB63EB060A2B12"
-							"A1B2C3D4E5F60718"
+							"7BE70C623C8B75A8"
 						]
 						subtitle: "More quests being added each update!"
 						id: "1C2D3E4F5A6B7C8D"
+						rewards: [
+							{
+								count: 16
+								id: "745ADC3AD8B0C9B4"
+								item: "minecraft:golden_carrot"
+								type: "item"
+							}
+							{
+								id: "7DFA51E69AFD4379"
+								type: "xp"
+								xp: 100
+							}
+						]
 						tasks: [{
-							id: "ABC123ABC123ABCD"
+							id: "595A207383E71B5B"
 							title: "Complete Chapter"
 							type: "checkmark"
 						}]
 						title: "Chapter Complete"
-						x: -5.0d
-						y: -0.5d
+						x: -7.0d
+						y: 1.0d
 					}
+	]
+	title: "Ashen Harvests"
+}

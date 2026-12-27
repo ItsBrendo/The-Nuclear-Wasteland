@@ -10,6 +10,19 @@
 		{
 			description: ["Buried beneath the dust and wreckage lies a table of impossible design. The last tool mankind used to reach beyond the sky."]
 			id: "5502889C7558FFDE"
+			rewards: [
+				{
+					count: 16
+					id: "155722FA0B36BFE0"
+					item: "mekanism:ingot_steel"
+					type: "item"
+				}
+				{
+					id: "5FE4989CDD0469D0"
+					type: "xp"
+					xp: 100
+				}
+			]
 			tasks: [{
 				id: "0CE9D9AC582CFD6D"
 				item: "ad_astra:nasa_workbench"
@@ -23,6 +36,19 @@
 			dependencies: ["5502889C7558FFDE"]
 			description: ["To fly beyond the clouds, first you must shape the shell that will defy them."]
 			id: "170D500C23352915"
+			rewards: [
+				{
+					count: 4
+					id: "7A14826D418BEE2A"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+				{
+					id: "10417FF01487197B"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [
 				{
 					id: "2EBA6124F738E909"
@@ -61,6 +87,19 @@
 			dependencies: ["170D500C23352915"]
 			description: ["The shell is complete. Now give it fuel, and aim it at the stars."]
 			id: "19D62393A4F19924"
+			rewards: [
+				{
+					count: 16
+					id: "740D023044A6E3C0"
+					item: "ad_astra:steel_plate"
+					type: "item"
+				}
+				{
+					id: "3C88458F771CEE26"
+					type: "xp"
+					xp: 250
+				}
+			]
 			tasks: [{
 				id: "0BB37059AF2FF157"
 				item: {
@@ -72,6 +111,485 @@
 			}]
 			title: "Ignite the Sky"
 			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["19D62393A4F19924"]
+			description: ["A rocket needs solid ground beneath it, and there is little of that left. Lay nine launch pads in a three by three square, out in the open, with nothing but fog above."]
+			id: "57996403646F4F4D"
+			rewards: [
+				{
+					count: 8
+					id: "5136733D5572ECFD"
+					item: "mekanism:ingot_steel"
+					type: "item"
+				}
+				{
+					id: "1E33DB6A5F3F104A"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					count: 9L
+					id: "1B2BA285C92D9A0E"
+					item: { Count: 9, id: "ad_astra:launch_pad" }
+					type: "item"
+				}
+			]
+			title: "Somewhere to Stand"
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["19D62393A4F19924"]
+			description: ["The old world ran on oil and it burned for it. Refine what is left into something that burns hotter. Grime Balls from the Otherside can be melted down into oil."]
+			id: "764BC467280F9C2A"
+			rewards: [
+				{
+					count: 4
+					id: "76F3C82A516FD85C"
+					item: "minecraft:bucket"
+					type: "item"
+				}
+				{
+					id: "3D9CD52C52E82B73"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "5360069447229E31"
+					item: "ad_astra:fuel_refinery"
+					type: "item"
+				}
+			]
+			title: "Liquid Fire"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["19D62393A4F19924"]
+			description: ["There is no air up there, poisoned or otherwise. Build an Oxygen Loader, fill your suit before you leave, and check the seals twice."]
+			id: "7FD5ABE6D0C14FB6"
+			rewards: [
+				{
+					count: 16
+					id: "7CD0ED0339E56B0A"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "593ACC82A3671454"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "7074BCCE9617BEF4"
+					item: "ad_astra:oxygen_loader"
+					type: "item"
+				}
+				{
+					id: "5478DCD30014D9C5"
+					item: "ad_astra:space_helmet"
+					type: "item"
+				}
+				{
+					id: "5A6DBA6F7BE2DF7A"
+					item: "ad_astra:space_suit"
+					type: "item"
+				}
+				{
+					id: "7F2FC3914407FA03"
+					item: "ad_astra:space_pants"
+					type: "item"
+				}
+				{
+					id: "12391CDB870C46B3"
+					item: "ad_astra:space_boots"
+					type: "item"
+				}
+			]
+			title: "A Second Skin"
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"57996403646F4F4D"
+				"764BC467280F9C2A"
+				"7FD5ABE6D0C14FB6"
+			]
+			description: ["Below you, the wasteland shrinks to a yellow smear. For the first time since the blast, the sky is clear. Pack another launch pad and enough fuel for the trip home."]
+			id: "5B47548382DC17BB"
+			rewards: [
+				{
+					count: 4
+					id: "5169044A7B909628"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "79C9E31A8E6F5009"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					dimension: "ad_astra:moon"
+					id: "722F5DB1853E63B8"
+					title: "Land on the Moon"
+					type: "dimension"
+				}
+			]
+			title: "One Small Step"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B47548382DC17BB"]
+			description: ["The dust here hides a metal Earth never had. Mine Desh and smelt it down. It is the only thing strong enough to carry you further."]
+			id: "31BF57CCBB320A60"
+			rewards: [
+				{
+					count: 8
+					id: "1AEE81090D8ADBFD"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "7210C6F6C5A2B0E2"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "1772C059536ACD08"
+					item: { Count: 16, id: "ad_astra:desh_ingot" }
+					type: "item"
+				}
+			]
+			title: "Moon Metal"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["31BF57CCBB320A60"]
+			description: ["A sealed room, a humming machine, and a breath you did not have to carry with you. The first shelter humanity has built since the end."]
+			id: "15526E240B03E7B0"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "5631584AAA70D0EC"
+					item: "minecraft:glass"
+					type: "item"
+				}
+				{
+					id: "5E6558D910824817"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "5C9022D9BA1227B6"
+					item: "ad_astra:oxygen_distributor"
+					type: "item"
+				}
+			]
+			title: "Breathing Room"
+			x: 12.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["31BF57CCBB320A60"]
+			description: ["Your first rocket was a leap. This one is a journey. Rebuild it in Desh and point it at the red light on the horizon."]
+			id: "78060CCD4529AF10"
+			rewards: [
+				{
+					count: 4
+					id: "3D67A3B14A70D2BC"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "363F0F0E5278B377"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "31C108380586F6AE"
+					item: "ad_astra:tier_2_rocket"
+					type: "item"
+				}
+			]
+			title: "The Long Burn"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["78060CCD4529AF10"]
+			description: ["Another dead world, but this one died on its own. Nobody did this to Mars."]
+			id: "516D7E000FB5E0CE"
+			rewards: [
+				{
+					id: "351E934211E818D2"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "7183392CA870FEB2"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					dimension: "ad_astra:mars"
+					id: "79C8A278ED40AEEC"
+					title: "Land on Mars"
+					type: "dimension"
+				}
+			]
+			title: "Red Silence"
+			x: 17.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["516D7E000FB5E0CE"]
+			description: ["Ostrum runs deep under the rust. Dig for it, smelt it, and keep moving."]
+			id: "3961912137957501"
+			rewards: [
+				{
+					count: 16
+					id: "1A065CDEFC1E2D1A"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "57BD7C8146982889"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "56DA9ADCF6D43F1B"
+					item: { Count: 16, id: "ad_astra:ostrum_ingot" }
+					type: "item"
+				}
+			]
+			title: "Blood of Mars"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3961912137957501"]
+			description: ["The inner planets are closer to the fire than Earth ever was. Your third rocket has to survive what the wasteland never threw at you."]
+			id: "59A31754B49F9B94"
+			rewards: [
+				{
+					count: 8
+					id: "794CB272A2EC3022"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "52DAFAA281CF6D3D"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "1B2B3A478D589AE0"
+					item: "ad_astra:tier_3_rocket"
+					type: "item"
+				}
+			]
+			title: "Into the Furnace"
+			x: 22.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59A31754B49F9B94"]
+			description: ["No fog, no rain, no shade. Only the sun, filling half the sky."]
+			id: "388FE9A09A8EA7C1"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1A2C4220A5A5D909"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "1B88D76124D4DAFC"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					dimension: "ad_astra:mercury"
+					id: "14A9CD40709BA696"
+					title: "Land on Mercury"
+					type: "dimension"
+				}
+			]
+			title: "Scorched Messenger"
+			x: 22.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["59A31754B49F9B94"]
+			description: ["Yellow clouds. Burning rain. For a moment you wonder if you ever left home."]
+			id: "101FD0DD60EE19C6"
+			rewards: [
+				{
+					id: "17DBD5F77C42EAA5"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "3093AC42F3D07540"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					dimension: "ad_astra:venus"
+					id: "323DA1883AF4E9A1"
+					title: "Land on Venus"
+					type: "dimension"
+				}
+			]
+			title: "Acid Skies"
+			x: 25.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["101FD0DD60EE19C6"]
+			description: ["Calorite forms only where nothing should be able to last. Neither should you, yet here you are."]
+			id: "1694E85733A12F0A"
+			rewards: [
+				{
+					count: 16
+					id: "30CDC5D18951E1A5"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "3D411896A0E15997"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "755E244010822571"
+					item: { Count: 16, id: "ad_astra:calorite_ingot" }
+					type: "item"
+				}
+			]
+			title: "Heart of Venus"
+			x: 27.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1694E85733A12F0A"]
+			description: ["This is the ship that does not need to come back."]
+			id: "1D7827C7EF0AA705"
+			rewards: [
+				{
+					count: 2
+					id: "38F3AB086E203DF6"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "59E902DFCEF5BEB2"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "55567296122058E0"
+					item: "ad_astra:tier_4_rocket"
+					type: "item"
+				}
+			]
+			title: "The Last Rocket"
+			x: 30.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D7827C7EF0AA705"]
+			description: ["Another star. Snow under your boots, clean and white, with no fog above it. You were underground when the world ended. You are standing in the open as a new one starts."]
+			id: "19BCE2E002B7EAEA"
+			rewards: [
+				{
+					id: "1D28E2F0B406F5B6"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					id: "16D378485D266FAC"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					dimension: "ad_astra:glacio"
+					id: "58489EC355A099CD"
+					title: "Reach Glacio"
+					type: "dimension"
+				}
+			]
+			title: "A Place to Begin Again"
+			x: 32.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["19BCE2E002B7EAEA"]
+			id: "1CB545C415EA2ABF"
+			rewards: [
+				{
+					count: 4
+					id: "596B31B63520430A"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					id: "7EDE14654C658929"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "14C5E32D40D0B9C8"
+					title: "Complete Chapter"
+					type: "checkmark"
+				}
+			]
+			title: "Chapter Complete"
+			x: 35.0d
 			y: 0.0d
 		}
 	]

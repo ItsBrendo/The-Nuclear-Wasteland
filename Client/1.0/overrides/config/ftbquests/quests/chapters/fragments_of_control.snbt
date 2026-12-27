@@ -12,6 +12,19 @@
 			dependencies: ["0A3F2A860588CEF5"]
 			description: ["Refined from quartz, silicon is the backbone of every processor. Smelt Certus Quartz Dust or Nether Quartz to create this essential component."]
 			id: "5C921F93ECCB0B49"
+			rewards: [
+				{
+					count: 8
+					id: "1EA11FA64DBB38DC"
+					item: "ae2:silicon"
+					type: "item"
+				}
+				{
+					id: "5485BECF8A7E4695"
+					type: "xp"
+					xp: 30
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "6A266ABD9876A982"
@@ -25,6 +38,19 @@
 		{
 			description: ["Scattered across the surface, nestled in dusty patches and odd formations, lie the remains of strange crystalline growths. These fragments hum faintly with old data—perhaps there’s more to them than meets the eye."]
 			id: "0A3F2A860588CEF5"
+			rewards: [
+				{
+					count: 8
+					id: "58D62FD26A8116EF"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "3DBA954F8852ABD9"
+					type: "xp"
+					xp: 30
+				}
+			]
 			size: 1.0d
 			tasks: [
 				{
@@ -46,6 +72,19 @@
 			dependencies: ["49312BFA9BED0D7A"]
 			description: ["These pressed components are used in nearly every advanced machine you'll build. Make a stockpile—you'll need them."]
 			id: "4B7B1666A780F698"
+			rewards: [
+				{
+					count: 16
+					id: "1D7BB79A19BE69DA"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "3CEC114E8D2BD807"
+					type: "xp"
+					xp: 60
+				}
+			]
 			size: 1.0d
 			tasks: [
 				{
@@ -77,6 +116,19 @@
 			dependencies: ["495D35FEE6AA5B66"]
 			description: ["You're entering a new age—no more clunky machinery. The Inscriber is your first step into digital tech. Use it to press logic and silicon into something extraordinary."]
 			id: "49312BFA9BED0D7A"
+			rewards: [
+				{
+					count: 8
+					id: "5DCF3545EFDD0962"
+					item: "ae2:silicon"
+					type: "item"
+				}
+				{
+					id: "50AAA9B43FF3BFAC"
+					type: "xp"
+					xp: 60
+				}
+			]
 			size: 1.0d
 			tasks: [{
 				id: "232E3D87375B2AC0"
@@ -91,6 +143,19 @@
 			dependencies: ["4B7B1666A780F698"]
 			description: ["Combine your printed circuits into full processors. These tiny brains power everything from terminals to quantum bridges."]
 			id: "37D447319D732AEC"
+			rewards: [
+				{
+					count: 8
+					id: "38BC0E73B4053BFC"
+					item: "ae2:fluix_crystal"
+					type: "item"
+				}
+				{
+					id: "1F2B1C693172DFA5"
+					type: "xp"
+					xp: 75
+				}
+			]
 			size: 1.0d
 			tasks: [
 				{
@@ -117,6 +182,25 @@
 			dependencies: ["5C921F93ECCB0B49"]
 			description: ["Scattered across the wasteland, strange meteors lie half-buried in the earth. Their cores hold relics of forgotten tech—presses used to form the circuits of a lost age. Crack them open and retrieve what's inside."]
 			id: "495D35FEE6AA5B66"
+			rewards: [
+				{
+					count: 2
+					id: "3E4EDA1BA5FDBF22"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5DE496D1E8D41277"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					id: "7E3EAA85CCDA0756"
+					type: "xp"
+					xp: 75
+				}
+			]
 			size: 1.0d
 			tasks: [
 				{
@@ -151,6 +235,31 @@
 			]
 			description: ["You have completed all currently available quests for this chapter. It is recommended you start the \"&oPerimiter Protocol&r\" chapter next."]
 			id: "3B84267E95C686F8"
+			rewards: [
+				{
+					count: 2
+					id: "15B93A198086F41B"
+					item: "ae2:logic_processor"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1CCBEC0A2BF89401"
+					item: "ae2:calculation_processor"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5130FCBE55699A81"
+					item: "ae2:engineering_processor"
+					type: "item"
+				}
+				{
+					id: "5B20DF2BB362DDE9"
+					type: "xp"
+					xp: 200
+				}
+			]
 			subtitle: "More quests being added each update!"
 			tasks: [{
 				id: "03B877ABCF098889"
