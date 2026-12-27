@@ -3,6 +3,7 @@
 // for every player. This is separate from the normal night waves in In Control.
 const SIEGE_TOP = 10
 const SIEGE_RANGE = 64
+const SIEGE_LEASH = 44          // how far siege mobs may get from the siren
 const SIEGE_BREAK = 10          // seconds between waves
 const SIEGE_WAVE_LIMIT = 180    // seconds before the next wave comes anyway
 const SIEGE_LAST_LIMIT = 300    // seconds to clear the last wave
@@ -86,7 +87,7 @@ function siegeSpawn(siege, id) {
     mob.tags.add('tnw_siege')
     mob.setPersistenceRequired()
     mob.setAttributeBaseValue('minecraft:generic.follow_range', 64)
-    const health = mob.maxHealth * (1 + (siege.rank - 1) * 0.08)
+    const health = mob.maxHealth * (1 + (siege.rank - 1) * 0.05)
     mob.setAttributeBaseValue('minecraft:generic.max_health', health)
     mob.health = health
     if (id == 'minecraft:stray') mob.setItemSlot('mainhand', 'minecraft:bow')
@@ -100,7 +101,7 @@ function siegeWave(siege) {
   siege.wave++
   siege.time = 0
   const people = Math.max(1, siegePlayers(siege).length)
-  const count = Math.min(40, Math.round((4 + siege.rank * 1.5 + siege.wave) * (1 + (people - 1) * 0.5)))
+  const count = Math.min(40, Math.round((4 + siege.rank + siege.wave) * (1 + (people - 1) * 0.5)))
   for (let i = 0; i < count; i++) siegeSpawn(siege, siegePick(siege.rank))
   if (siege.wave == siegeWaves(siege.rank)) {
     if (siege.rank >= 7) siegeSpawn(siege, 'mutantmonsters:mutant_skeleton')
@@ -142,7 +143,12 @@ function siegeSecond(siege) {
   if (siege.level.getBlock(siege.x, siege.y, siege.z).id != 'kubejs:siren') return siegeEnd(siege, false)
   if (siegePlayers(siege).length == 0) {
     siege.empty++
-    if (siege.empty >= SIEGE_GRACE) siegeEnd(siege, false)
+    if (siege.empty >= SIEGE_GRACE) return siegeEnd(siege, false)
+    siege.level.getPlayers().forEach(p => {
+      if (siege.shown.indexOf(p.username) >= 0 && p.isAlive()) {
+        p.displayClientMessage(Text.of('§cGet back to the Siren! ' + (SIEGE_GRACE - siege.empty) + ' s'), true)
+      }
+    })
     return
   }
   siege.empty = 0
@@ -165,6 +171,12 @@ function siegeSecond(siege) {
   siege.mobs.forEach(m => {
     // Show where the last few are, so nobody has to search for them.
     if (left <= 3 || siege.time > 90) m.setGlowing(true)
+    // A mob that wanders or teleports away comes back, so it cannot lead players off.
+    const dx = m.x - siege.x, dz = m.z - siege.z
+    if (dx * dx + dz * dz > SIEGE_LEASH * SIEGE_LEASH) {
+      const spot = siegeSpot(siege)
+      if (spot) m.teleportTo(spot.x, spot.y, spot.z)
+    }
     if (!m.target) m.setTarget(nearest[Math.floor(Math.random() * nearest.length)])
   })
 
