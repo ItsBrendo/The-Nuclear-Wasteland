@@ -11,7 +11,7 @@
 	quests: [
 		{
 			dependencies: ["6E05D5D906175E9F"]
-			description: ["The first day is quiet. It is the last quiet one. From the second day on, the surface fills up after dark, so keep a wall behind you and a way out in front."]
+			description: ["The first night is quiet. After that, every night of the first week is worse than the last. Keep a wall behind you and a way out in front."]
 			id: "3F833B840B235364"
 			rewards: [
 				{
@@ -725,6 +725,173 @@
 			title: "Do Not Look at It"
 			x: 12.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["3F833B840B235364"]
+			description: [
+				"&eStay alive for 3 days in a row.&r"
+				""
+				"Dying starts the count again. The monsters come in bigger waves for the first week."
+			]
+			icon: "minecraft:clock"
+			id: "2FBFAF1F9A1AB2AE"
+			rewards: [
+				{
+					count: 2
+					id: "68E6E587188A198D"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "424E671486A2CA0C"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+				{
+					id: "48E78D4D28559CDD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "723925FE327AE58D"
+				stat: "minecraft:time_since_death"
+				title: "3 days without dying"
+				type: "stat"
+				value: 72000
+			}]
+			title: "Three Days"
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2FBFAF1F9A1AB2AE"]
+			description: [
+				"&eStay alive for 7 days in a row.&r"
+				""
+				"The nights stop getting worse after this. They do not get better."
+			]
+			icon: "minecraft:clock"
+			id: "519E158E35111C5F"
+			rewards: [
+				{
+					count: 4
+					id: "688225695ABE846D"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1CAB4B3472D53696"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "4860D95C435411A6"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "26B6B41EDA43CDD5"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "77BA7B7AD5D89DC3"
+				stat: "minecraft:time_since_death"
+				title: "7 days without dying"
+				type: "stat"
+				value: 168000
+			}]
+			title: "One Week"
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["519E158E35111C5F"]
+			description: [
+				"&eStay alive for 30 days in a row.&r"
+				""
+				"Ten hours of not making a single mistake."
+			]
+			icon: "minecraft:clock"
+			id: "257FD5EF159AE18E"
+			optional: true
+			rewards: [
+				{
+					id: "12EE9593E73CA62B"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "290B42136FEA0BE9"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					id: "34ABCFCE829F9741"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "71B3025058039832"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				id: "1E2FCD54CA71E888"
+				stat: "minecraft:time_since_death"
+				title: "30 days without dying"
+				type: "stat"
+				value: 720000
+			}]
+			title: "One Month"
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2FBFAF1F9A1AB2AE"]
+			description: [
+				"&eGo 3 days without sleeping in a bed.&r"
+				""
+				"Phantoms can smell it on you."
+			]
+			icon: "minecraft:phantom_membrane"
+			id: "219DA6C7F8E92CEC"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "3050EAA299C46363"
+					item: "minecraft:phantom_membrane"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "57BEC8F080722EEA"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "305650931B3CE0B7"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "636900688124B2A4"
+				stat: "minecraft:time_since_rest"
+				title: "3 days without sleep"
+				type: "stat"
+				value: 72000
+			}]
+			title: "No Rest"
+			x: 4.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["55FDE924AF041E12"]
