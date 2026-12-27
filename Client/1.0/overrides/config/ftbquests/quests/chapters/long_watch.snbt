@@ -1,0 +1,835 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "long_watch"
+	group: "6B6BD738A331FB2C"
+	hide_quest_details_until_startable: true
+	icon: "kubejs:siren"
+	id: "7AAC6931AECEDE86"
+	order_index: 17
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["24E3BE8A6272DA8F"]
+			description: [
+				"&eBuild a Siren and place it outside your base on Earth.&r"
+				""
+				"People heard the broadcast. They are coming, and the dead are coming after them. Someone has to draw the dead away."
+			]
+			id: "7171D99EA36ACC7D"
+			rewards: [
+				{
+					count: 4
+					id: "37E2C9C1D565C16F"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A0FD184EB44C67B"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "2085ED8D42812528"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "6019E4EB377FE3D4"
+				item: "kubejs:siren"
+				type: "item"
+			}]
+			title: "The Light Is On"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			description: [
+				"&eSurvive a level 1 siege.&r"
+				""
+				"Right-click the Siren at night. The waves come from every side, and the bar at the top shows how many are left. Stay within 64 blocks of it. If everyone dies or leaves, the siege is lost."
+				""
+				"Each win opens the next level. Sneak and right-click to repeat your best level."
+			]
+			id: "517BA1142A906CE7"
+			rewards: [
+				{
+					count: 3
+					id: "4F12CCEC5637E758"
+					item: "kubejs:supply_token"
+					type: "item"
+				}
+				{
+					id: "6DAFE188AA0B2CAC"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "6DEB66FD54877789"
+				item: "kubejs:siege_medal_1"
+				type: "item"
+			}]
+			title: "First Watch"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["517BA1142A906CE7"]
+			description: [
+				"&eSurvive a level 5 siege.&r"
+				""
+				"More waves, tougher bodies, and ghouls that leave radiation on you. Bring RadAway, walls and light."
+			]
+			id: "67BEE59241A3FF95"
+			rewards: [
+				{
+					count: 10
+					id: "2A91B61D4EBB2B02"
+					item: "kubejs:supply_token"
+					type: "item"
+				}
+				{
+					id: "2986BCA777425C37"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					id: "6DFFC243BDD0AEC2"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "4C325E1C77F92B81"
+				item: "kubejs:siege_medal_5"
+				type: "item"
+			}]
+			title: "Hold the Line"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["67BEE59241A3FF95"]
+			description: [
+				"&eSurvive a level 10 siege.&r"
+				""
+				"The last wave brings two mutants with it."
+			]
+			id: "1EA89F4C80323595"
+			rewards: [
+				{
+					count: 25
+					id: "68D13AF722A0D62E"
+					item: "kubejs:supply_token"
+					type: "item"
+				}
+				{
+					id: "5804983FA362A28B"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					id: "4ACC31EAE1BD0345"
+					type: "xp"
+					xp: 3000
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "2D48324901F0B655"
+				item: "kubejs:siege_medal_10"
+				type: "item"
+			}]
+			title: "The Last Watch"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			can_repeat: true
+			description: [
+				"&eKill 40 Husks.&r"
+				""
+				"Husks are blocking the road in."
+				""
+				"You can do this again every 20 minutes."
+			]
+			icon: "minecraft:rotten_flesh"
+			hide_dependency_lines: true
+			id: "53070F759BB36EFF"
+			optional: true
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					count: 3
+					id: "5FCC5FF172C7D8B2"
+					item: "kubejs:supply_token"
+					type: "item"
+				}
+				{
+					id: "1819A8A1FE6BCDDC"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				entity: "minecraft:husk"
+				id: "64D4CAF8E22C0B27"
+				type: "kill"
+				value: 40L
+			}]
+			title: "Clear the Road"
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			can_repeat: true
+			description: [
+				"&eKill 30 Cave Spiders.&r"
+				""
+				"They nest wherever people try to sleep."
+				""
+				"You can do this again every 20 minutes."
+			]
+			icon: "minecraft:spider_eye"
+			hide_dependency_lines: true
+			id: "7F3029B6FCC6EC5C"
+			optional: true
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					count: 3
+					id: "51511ABC15A60671"
+					item: "kubejs:supply_token"
+					type: "item"
+				}
+				{
+					id: "443CD5150F60BDE1"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				entity: "minecraft:cave_spider"
+				id: "704147C33B6F9340"
+				type: "kill"
+				value: 30L
+			}]
+			title: "Pest Control"
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			can_repeat: true
+			description: [
+				"&eKill 30 Strays.&r"
+				""
+				"Nobody can walk here while they are shooting."
+				""
+				"You can do this again every 20 minutes."
+			]
+			icon: "minecraft:bone"
+			hide_dependency_lines: true
+			id: "72A7A3181C449EBD"
+			optional: true
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					count: 3
+					id: "21EEA49D27F71AB9"
+					item: "kubejs:supply_token"
+					type: "item"
+				}
+				{
+					id: "5259402BAD3D6BBD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				entity: "minecraft:stray"
+				id: "1D0FA724B88CC9B4"
+				type: "kill"
+				value: 30L
+			}]
+			title: "Quiet the Archers"
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			can_repeat: true
+			description: [
+				"&eKill 5 Opalescent Eyes.&r"
+				""
+				"They drift high up after dark. Bring a bow."
+				""
+				"You can do this again every 20 minutes."
+			]
+			icon: "minecraft:ender_eye"
+			hide_dependency_lines: true
+			id: "77B82C115800FA87"
+			optional: true
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					count: 4
+					id: "11A3048C569671E6"
+					item: "kubejs:supply_token"
+					type: "item"
+				}
+				{
+					id: "2ADB1B71822A10D6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				entity: "monsterplus:opalescent_eye"
+				id: "17EAB2BA583388CC"
+				type: "kill"
+				value: 5L
+			}]
+			title: "Close Its Eyes"
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			can_repeat: true
+			description: [
+				"&eKill 2 Spider-Pigs.&r"
+				""
+				"One was seen near the camp. Then two."
+				""
+				"You can do this again every 20 minutes."
+			]
+			icon: "minecraft:porkchop"
+			hide_dependency_lines: true
+			id: "60C2B0D706995362"
+			optional: true
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					count: 4
+					id: "6E5C899B222A86EC"
+					item: "kubejs:supply_token"
+					type: "item"
+				}
+				{
+					id: "6B083DA33E1FB256"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				entity: "mutantmonsters:spider_pig"
+				id: "5EC032031D16CD80"
+				type: "kill"
+				value: 2L
+			}]
+			title: "Bad Bacon"
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			can_repeat: true
+			description: [
+				"&eKill 1 Mutant Skeleton.&r"
+				""
+				"A Mutant Skeleton is walking the road at night."
+				""
+				"You can do this again every 20 minutes."
+			]
+			icon: "mutantmonsters:mutant_skeleton_skull"
+			hide_dependency_lines: true
+			id: "291BA934C028E681"
+			optional: true
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					count: 6
+					id: "1C83E97ACDA2C092"
+					item: "kubejs:supply_token"
+					type: "item"
+				}
+				{
+					id: "6AC999FBC96ADB64"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				entity: "mutantmonsters:mutant_skeleton"
+				id: "650961001E5E04CE"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Big Bones"
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			can_repeat: true
+			description: [
+				"&eHand in 64 Bread.&r"
+				""
+				"Everyone arrives hungry."
+				""
+				"You can do this again every 20 minutes."
+			]
+			icon: "minecraft:bread"
+			hide_dependency_lines: true
+			id: "2E246EDEEEAB31BC"
+			optional: true
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					count: 3
+					id: "156E92DBCE955F8F"
+					item: "kubejs:supply_token"
+					type: "item"
+				}
+				{
+					id: "7B51BF4A657897C3"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "261F8E0DC2FAC8FD"
+				item: { Count: 64, id: "minecraft:bread" }
+				type: "item"
+			}]
+			title: "Bread for Thirty"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			can_repeat: true
+			description: [
+				"&eHand in 32 Fresh Water.&r"
+				""
+				"The rivers will still kill you."
+				""
+				"You can do this again every 20 minutes."
+			]
+			icon: "pamhc2foodcore:freshwateritem"
+			hide_dependency_lines: true
+			id: "40C5DD8BAD56D8F6"
+			optional: true
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					count: 3
+					id: "207458F15A735A77"
+					item: "kubejs:supply_token"
+					type: "item"
+				}
+				{
+					id: "2D253A36ADD1EE8C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "3F085CAD3AC1DAA1"
+				item: { Count: 32, id: "pamhc2foodcore:freshwateritem" }
+				type: "item"
+			}]
+			title: "Clean Water"
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			can_repeat: true
+			description: [
+				"&eHand in 8 RadAway.&r"
+				""
+				"They walked through the worst of it to get here."
+				""
+				"You can do this again every 20 minutes."
+			]
+			icon: "nuclearcraft:radaway"
+			hide_dependency_lines: true
+			id: "16785231EFD588D4"
+			optional: true
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					count: 4
+					id: "402C7C8F83DF89E2"
+					item: "kubejs:supply_token"
+					type: "item"
+				}
+				{
+					id: "285B633505CF25D0"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "2B58E4748A1340C4"
+				item: { Count: 8, id: "nuclearcraft:radaway" }
+				type: "item"
+			}]
+			title: "Medicine"
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			can_repeat: true
+			description: [
+				"&eHand in 64 Steel Ingots.&r"
+				""
+				"They want to build something that lasts."
+				""
+				"You can do this again every 20 minutes."
+			]
+			icon: "mekanism:ingot_steel"
+			hide_dependency_lines: true
+			id: "580F4759F5814916"
+			optional: true
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					count: 4
+					id: "337BAE8A173353CD"
+					item: "kubejs:supply_token"
+					type: "item"
+				}
+				{
+					id: "26DC5C2635D6B48E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "36A95339FF7434F4"
+				item: { Count: 64, id: "mekanism:ingot_steel" }
+				type: "item"
+			}]
+			title: "Walls"
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			can_repeat: true
+			description: [
+				"&eHand in 8 Dragonbones.&r"
+				""
+				"Somebody here says they were a blacksmith."
+				""
+				"You can do this again every 20 minutes."
+			]
+			icon: "iceandfire:dragonbone"
+			hide_dependency_lines: true
+			id: "561D7C68D017EA8F"
+			optional: true
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					count: 6
+					id: "4E7965BA526C86BB"
+					item: "kubejs:supply_token"
+					type: "item"
+				}
+				{
+					id: "6AA9921D45BF007C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "19B6B6041857E712"
+				item: { Count: 8, id: "iceandfire:dragonbone" }
+				type: "item"
+			}]
+			title: "Dragonbone Tools"
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			can_repeat: true
+			description: [
+				"&eHand in 2 Supremium Essence.&r"
+				""
+				"Enough to turn a whole valley green."
+				""
+				"You can do this again every 20 minutes."
+			]
+			icon: "mysticalagriculture:supremium_essence"
+			hide_dependency_lines: true
+			id: "42DD8FD7A5586579"
+			optional: true
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					count: 6
+					id: "211E395CCAA01EC7"
+					item: "kubejs:supply_token"
+					type: "item"
+				}
+				{
+					id: "3B830D61F16CF8CC"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 2L
+				id: "41C462F82AA93EBC"
+				item: { Count: 2, id: "mysticalagriculture:supremium_essence" }
+				type: "item"
+			}]
+			title: "Something That Grows"
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			can_repeat: true
+			description: [
+				"&eTrade 3 Supply Tokens for this.&r"
+				""
+				"You can buy it as often as you like."
+			]
+			icon: "nuclearcraft:radaway"
+			hide_dependency_lines: true
+			id: "4BCC2B4F0BB1DDA2"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "7069DD746C322D2F"
+				item: "nuclearcraft:radaway"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: true
+				count: 3L
+				id: "230917103A67B537"
+				item: { Count: 3, id: "kubejs:supply_token" }
+				type: "item"
+			}]
+			title: "RadAway"
+			x: -0.75d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			can_repeat: true
+			description: [
+				"&eTrade 3 Supply Tokens for this.&r"
+				""
+				"You can buy it as often as you like."
+			]
+			icon: "minecraft:golden_apple"
+			hide_dependency_lines: true
+			id: "2A5812BE482DEDBA"
+			optional: true
+			rewards: [{
+				count: 6
+				id: "7B26700E4A149CED"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: true
+				count: 3L
+				id: "6006E71BAC374973"
+				item: { Count: 3, id: "kubejs:supply_token" }
+				type: "item"
+			}]
+			title: "Golden Apples"
+			x: 0.75d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			can_repeat: true
+			description: [
+				"&eTrade 4 Supply Tokens for this.&r"
+				""
+				"You can buy it as often as you like."
+			]
+			icon: "minecraft:experience_bottle"
+			hide_dependency_lines: true
+			id: "3BA1EA7DFF3815E3"
+			optional: true
+			rewards: [{
+				count: 32
+				id: "6E3B73A3EA77A01C"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "5398559B9D66AE2F"
+				item: { Count: 4, id: "kubejs:supply_token" }
+				type: "item"
+			}]
+			title: "Bottled Experience"
+			x: 2.25d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			can_repeat: true
+			description: [
+				"&eTrade 6 Supply Tokens for this.&r"
+				""
+				"You can buy it as often as you like."
+			]
+			icon: "minecraft:totem_of_undying"
+			hide_dependency_lines: true
+			id: "16AA20403F54D053"
+			optional: true
+			rewards: [{
+				id: "2B489622381CD0B2"
+				item: "minecraft:totem_of_undying"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: true
+				count: 6L
+				id: "644E8CC5C15AE873"
+				item: { Count: 6, id: "kubejs:supply_token" }
+				type: "item"
+			}]
+			title: "Totem of Undying"
+			x: 3.75d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			can_repeat: true
+			description: [
+				"&eTrade 8 Supply Tokens for this.&r"
+				""
+				"You can buy it as often as you like."
+			]
+			icon: "minecraft:enchanted_book"
+			hide_dependency_lines: true
+			id: "5A6772517921D5E3"
+			optional: true
+			rewards: [{
+				id: "4BDEC108E0F720B0"
+				item: {
+					Count: 1
+					id: "minecraft:enchanted_book"
+					tag: {
+						StoredEnchantments: [{
+							id: "minecraft:mending"
+							lvl: 1s
+						}]
+					}
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "5B4919278CCC47C4"
+				item: { Count: 8, id: "kubejs:supply_token" }
+				type: "item"
+			}]
+			title: "Mending"
+			x: 5.25d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			can_repeat: true
+			description: [
+				"&eTrade 10 Supply Tokens for this.&r"
+				""
+				"You can buy it as often as you like."
+			]
+			icon: "minecraft:netherite_ingot"
+			hide_dependency_lines: true
+			id: "188113A0C6A882EE"
+			optional: true
+			rewards: [{
+				id: "1799039915B5C70E"
+				item: "minecraft:netherite_ingot"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "2A913D4B731754F7"
+				item: { Count: 10, id: "kubejs:supply_token" }
+				type: "item"
+			}]
+			title: "Netherite Ingot"
+			x: 6.75d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7171D99EA36ACC7D"]
+			can_repeat: true
+			description: [
+				"&eTrade 12 Supply Tokens for this.&r"
+				""
+				"You can buy it as often as you like."
+			]
+			icon: "minecraft:enchanted_golden_apple"
+			hide_dependency_lines: true
+			id: "21FE00D3AAF6F8F1"
+			optional: true
+			rewards: [{
+				id: "1EC1C36F4F066AAD"
+				item: "minecraft:enchanted_golden_apple"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: true
+				count: 12L
+				id: "7D32CC73DE62CEE4"
+				item: { Count: 12, id: "kubejs:supply_token" }
+				type: "item"
+			}]
+			title: "Enchanted Golden Apple"
+			x: 8.25d
+			y: 6.0d
+		}
+	]
+	subtitle: ["After the ending. Play it for as long as you like."]
+	title: "The Long Watch"
+}

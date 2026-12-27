@@ -134,7 +134,7 @@ for (let n in TAPES) {
 
 // Every hit from the mod's boss adds a fifth of the dose where symptoms start, so
 // a few hits leave the player blind and too weak to hurt him. In the fight with
-// Hale, a hit adds a quarter of that.
+// Hale, and in sieges (see sieges.js), a hit adds a quarter of that.
 const StoryRadiation = Java.loadClass('igentuman.nc.radiation.data.PlayerRadiationProvider')
 
 function dose(player) {
@@ -148,7 +148,7 @@ function haleIsNear(entity) {
 
 EntityEvents.hurt('minecraft:player', event => {
   const attacker = event.source.actual
-  if (!attacker || !String(attacker.type).startsWith('nuclearcraft:feral_ghoul') || !haleIsNear(event.entity)) return
+  if (!attacker || !String(attacker.type).startsWith('nuclearcraft:feral_ghoul') || !(attacker.tags.contains('tnw_siege') || haleIsNear(event.entity))) return
   const radiation = dose(event.entity)
   if (!radiation) return
   // The mod adds the dose just after this event, so correct it on the next tick.

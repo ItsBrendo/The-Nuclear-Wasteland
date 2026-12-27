@@ -85,5 +85,23 @@ global.tnwRadioLines = {
   "24E3BE8A6272DA8F": [
     "This is Wren. There are two of us now. We have a fire, and bread.",
     "If you can hear this, we left the light on."
+  ],
+  // long_watch.start
+  "7171D99EA36ACC7D": [
+    "Someone answered. Three voices, maybe four. They're walking to you.",
+    "Make some noise. Bring the dead to your walls instead of theirs."
+  ],
+  // long_watch.one
+  "517BA1142A906CE7": [
+    "They made it. All four. One of them brought a guitar."
+  ],
+  // long_watch.five
+  "67BEE59241A3FF95": [
+    "There are thirty people here now. They ask about you a lot."
+  ],
+  // long_watch.ten
+  "1EA89F4C80323595": [
+    "It's quiet. Listen to that.",
+    "You can sleep now. We'll take the next watch."
   ]
 }
