@@ -64,19 +64,25 @@ function siegePick(level) {
   return pool[0].id
 }
 
+// A dry spot on the surface, 22 to 32 blocks from the siren, or null.
+function siegeSpot(siege) {
+  const angle = Math.random() * 6.2832 // Math.PI does not exist in KubeJS
+  const far = 22 + Math.random() * 10
+  const x = Math.floor(siege.x + Math.cos(angle) * far)
+  const z = Math.floor(siege.z + Math.sin(angle) * far)
+  const y = siege.level.getHeight('motion_blocking_no_leaves', x, z)
+  if (Math.abs(y - siege.y) > 24) return null
+  const floor = siege.level.getBlock(x, y - 1, z)
+  if (floor.id == 'minecraft:water' || floor.id == 'minecraft:lava') return null
+  return { x: x + 0.5, y: y, z: z + 0.5 }
+}
+
 function siegeSpawn(siege, id) {
-  // Try a few spots on the surface around the siren and take the first dry one.
   for (let i = 0; i < 12; i++) {
-    let angle = Math.random() * Math.PI * 2
-    let far = 22 + Math.random() * 10
-    let x = Math.floor(siege.x + Math.cos(angle) * far)
-    let z = Math.floor(siege.z + Math.sin(angle) * far)
-    let y = siege.level.getHeight('motion_blocking_no_leaves', x, z)
-    if (Math.abs(y - siege.y) > 24) continue
-    let floor = siege.level.getBlock(x, y - 1, z)
-    if (floor.id == 'minecraft:water' || floor.id == 'minecraft:lava') continue
+    let spot = siegeSpot(siege)
+    if (!spot) continue
     let mob = siege.level.createEntity(id)
-    mob.setPosition(x + 0.5, y, z + 0.5)
+    mob.setPosition(spot.x, spot.y, spot.z)
     mob.tags.add('tnw_siege')
     mob.setPersistenceRequired()
     mob.setAttributeBaseValue('minecraft:generic.follow_range', 64)
@@ -101,6 +107,11 @@ function siegeWave(siege) {
     if (siege.rank >= SIEGE_TOP) siegeSpawn(siege, 'mutantmonsters:mutant_enderman')
   }
   siege.total = siege.mobs.length
+  if (siege.total == 0) {
+    siegeTell(siege, '§7Nothing can reach this place. Put the Siren on open ground.')
+    siegeEnd(siege, false)
+    return
+  }
   siege.level.playSound(null, siege.x, siege.y, siege.z, 'minecraft:event.raid.horn', 'hostile', 64, 1)
 }
 
@@ -127,6 +138,8 @@ function siegeEnd(siege, won) {
 }
 
 function siegeSecond(siege) {
+  // The siren can be blown up as well as broken.
+  if (siege.level.getBlock(siege.x, siege.y, siege.z).id != 'kubejs:siren') return siegeEnd(siege, false)
   if (siegePlayers(siege).length == 0) {
     siege.empty++
     if (siege.empty >= SIEGE_GRACE) siegeEnd(siege, false)

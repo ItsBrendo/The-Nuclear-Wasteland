@@ -10,7 +10,7 @@ StartupEvents.registry('item', event => {
 })
 
 StartupEvents.registry('block', event => {
-  event.create('siren').displayName('Siren').metalSoundType().hardness(3).resistance(1200).lightLevel(0.3)
+  event.create('siren').displayName('Siren').soundType('metal').hardness(3).resistance(1200).lightLevel(0.3)
     .tagBlock('minecraft:mineable/pickaxe')
     .textureAll('kubejs:block/siren')
     .textureSide('up', 'kubejs:block/machine_plate').textureSide('down', 'kubejs:block/machine_plate')
