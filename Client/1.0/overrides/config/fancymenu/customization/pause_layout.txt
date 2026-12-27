@@ -1,0 +1,134 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = pause_screen
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 1798408800000
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  [loading_requirement_container_meta:b2b8e11a-8b67-5636-bd73-1dfe60d36d2b] = [groups:][instances:]
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+scroll_list_customization {
+  preserve_scroll_list_header_footer_aspect_ratio = true
+  render_scroll_list_header_shadow = true
+  render_scroll_list_footer_shadow = true
+  show_screen_background_overlay_on_custom_background = false
+  apply_vanilla_background_blur = false
+}
+
+element {
+  element_type = image
+  instance_identifier = aeec8a08-aab9-52b6-a155-3bcd5888ebb1
+  custom_element_layer_name = pause shade
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 100
+  height = 100
+  stretch_x = true
+  stretch_y = true
+  stay_on_screen = false
+  base_opacity = 1.0
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  element_loading_requirement_container_identifier = fbf30eb8-d1dd-519f-a99e-fe9381f1f2ea
+  [loading_requirement_container_meta:fbf30eb8-d1dd-519f-a99e-fe9381f1f2ea] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/shade_pause.png
+  repeat_texture = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = 9f440a87-e8c5-5adb-bcd6-2a58d3793805
+  custom_element_layer_name = pause strip
+  anchor_point = bottom-left
+  x = 0
+  y = -62
+  width = 100
+  height = 62
+  stretch_x = true
+  stretch_y = false
+  stay_on_screen = false
+  base_opacity = 1.0
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  element_loading_requirement_container_identifier = d4a8a5f2-06a5-5b11-9abc-943d6243d99a
+  [loading_requirement_container_meta:d4a8a5f2-06a5-5b11-9abc-943d6243d99a] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/shade_strip.png
+  repeat_texture = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = a35d3287-5c25-521a-9da3-736e7733ec57
+  custom_element_layer_name = tip heading
+  anchor_point = bottom-centered
+  x = -170
+  y = -42
+  width = 340
+  height = 18
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  base_opacity = 1.0
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  element_loading_requirement_container_identifier = fc24d0d9-c8f5-5c15-81d5-3986c6b63e6d
+  [loading_requirement_container_meta:fc24d0d9-c8f5-5c15-81d5-3986c6b63e6d] = [groups:][instances:]
+  source = ^^^%%!serialized_property_newline!%%SURVIVAL NOTES%%!serialized_property_newline!%%^^^
+  source_mode = direct
+  base_color = #FFD60A
+  scale = 1.0
+  shadow = true
+  text_border = 2
+  line_spacing = 2
+  auto_line_wrapping = true
+  enable_scrolling = false
+  interactable = false
+  parse_markdown = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = b1bddaf5-a201-561f-9694-8b710d0f4dfa
+  custom_element_layer_name = tip
+  anchor_point = bottom-centered
+  x = -170
+  y = -28
+  width = 340
+  height = 26
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  base_opacity = 1.0
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  element_loading_requirement_container_identifier = 00ce02d7-7f23-5d1a-a581-81d3de44170d
+  [loading_requirement_container_meta:00ce02d7-7f23-5d1a-a581-81d3de44170d] = [groups:][instances:]
+  source = ^^^%%!serialized_property_newline!%%{"placeholder":"randomtext","values":{"source":"/config/fancymenu/assets/tips.txt","interval":"12"}}%%!serialized_property_newline!%%^^^
+  source_mode = direct
+  base_color = #E7D9A8
+  scale = 1.0
+  shadow = true
+  text_border = 2
+  line_spacing = 2
+  auto_line_wrapping = true
+  enable_scrolling = false
+  interactable = false
+  parse_markdown = true
+}
