@@ -684,7 +684,7 @@
 		}
 		{
 			dependencies: ["3FDB63EB060A2B12"]
-			description: ["You have completed all currently available quests for this chapter. It is recommended you start the \"&oForging The Future&r\" or &oAshen Harvests&r\" chapter next."]
+			description: ["You have completed all currently available quests for this chapter. It is recommended you start the \"&oForging The Future&r\" or \"&oAshen Harvests&r\" chapter next."]
 			id: "10DF61485BABE811"
 			rewards: [
 				{

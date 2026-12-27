@@ -432,10 +432,10 @@ element {
 
 element {
   button_element_executable_block_identifier = 8492555b-7d52-490b-a35c-a9fc91665312-1748563020973
-  [executable_action_instance:4b60c486-d9c5-4ddf-8db8-a0f3f301ae8c-1748563033365][action_type:openlink] = https://evolvifyhosting.com/
+  [executable_action_instance:4b60c486-d9c5-4ddf-8db8-a0f3f301ae8c-1748563033365][action_type:openlink] = https://url-shortener.curseforge.com/lkZBi
   [executable_block:8492555b-7d52-490b-a35c-a9fc91665312-1748563020973][type:generic] = [executables:4b60c486-d9c5-4ddf-8db8-a0f3f301ae8c-1748563033365;]
-  backgroundnormal = [source:local]/config/fancymenu/assets/ehlogotransshadow.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/ehtnw10off.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/server.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/server_highlight.png
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
@@ -471,9 +471,9 @@ element {
   sticky_anchor = false
   anchor_point = bottom-left
   x = 20
-  y = -105
-  width = 100
-  height = 100
+  y = -69
+  width = 160
+  height = 64
   stretch_x = false
   stretch_y = false
   stay_on_screen = true

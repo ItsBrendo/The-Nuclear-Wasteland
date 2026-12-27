@@ -31,7 +31,7 @@
 					id: "732086132BBD11BC"
 					observe_type: 0
 					timer: 0L
-					title: "Find a Arid Garden"
+					title: "Find an Arid Garden"
 					to_observe: "pamhc2crops:aridgarden"
 					type: "observation"
 				}
