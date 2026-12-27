@@ -1,0 +1,971 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "night_shift"
+	group: "5DAEC0C0868F587B"
+	hide_quest_details_until_startable: true
+	icon: "minecraft:netherite_sword"
+	id: "64126FC41E3BC814"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6E05D5D906175E9F"]
+			description: ["The first night is quiet. After that, every night of the first week is worse than the last. Keep a wall behind you and a way out in front."]
+			id: "3F833B840B235364"
+			rewards: [
+				{
+					count: 16
+					id: "27B2D1E5DCCC6114"
+					item: "minecraft:torch"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "10102E2E1C7EC326"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "1285F05F5CC8F435"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7BB283DF57057411"
+				title: "I heard something"
+				type: "checkmark"
+			}]
+			title: "It Gets Worse at Night"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F833B840B235364"]
+			description: ["Dig a hole in a wall or in the floor and call it home. A door, a bed and a light. Everything else is decoration."]
+			id: "2C68AB7DC5543370"
+			rewards: [
+				{
+					count: 6
+					id: "1D9ABDDC6585D887"
+					item: "minecraft:white_wool"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "48072DC60BEDEB2D"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "3D1CD23156CE3827"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "77E9249B83BABE9F"
+					item: "minecraft:chest"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "7CDB1E6D0447FE6B"
+					item: { Count: 16, id: "minecraft:torch" }
+					type: "item"
+				}
+				{
+					id: "2A317ED68DEA4DF9"
+					stat: "minecraft:sleep_in_bed"
+					title: "Sleep through one night"
+					type: "stat"
+					value: 1
+				}
+			]
+			title: "A Stone Block Above My Head"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3F833B840B235364"]
+			description: [
+				"When you die, your body stays where it fell with everything you were carrying. Walk back and right-click it, without holding Shift, to open it and press Transfer Items."
+				""
+				"Press U in the game to see your last deaths and where they happened. Dying also clears your radiation dose, which is a terrible way to save on RadAway."
+			]
+			icon: "minecraft:skeleton_skull"
+			id: "78881581AD770149"
+			optional: true
+			rewards: [
+				{
+					id: "2CDB7A00DA7C10C6"
+					item: "minecraft:iron_sword"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "649046241507EAC8"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "609BECEB1C87FF13"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "553DD46AE3310FE3"
+				stat: "minecraft:deaths"
+				title: "Die once"
+				type: "stat"
+				value: 1
+			}]
+			title: "What the Dead Carry"
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["78881581AD770149"]
+			description: ["Five times. The fog, the fall, the lava, the dragon and the one you will never explain to anybody."]
+			icon: "minecraft:totem_of_undying"
+			id: "5457B29A1E7A3B89"
+			optional: true
+			rewards: [
+				{
+					id: "721CA6B175EF1105"
+					item: "minecraft:recovery_compass"
+					type: "item"
+				}
+				{
+					id: "10B4F66FBABCB7C4"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					id: "66776C69422D207A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "52CDCE9B6BD12CBA"
+				stat: "minecraft:deaths"
+				title: "Die five times"
+				type: "stat"
+				value: 5
+			}]
+			title: "Death by Stupidity"
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2C68AB7DC5543370"]
+			description: ["Something has to outlive you. Get two chickens into a pen before the rats get them and give them a reason to stay."]
+			icon: "minecraft:egg"
+			id: "6EBBA80A4ECC03C5"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "488B06EE4BE8A5E7"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "575D161D5F68AF50"
+					item: "minecraft:hay_block"
+					type: "item"
+				}
+				{
+					id: "144F3860378DB098"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3692EA0397176679"
+					stat: "minecraft:animals_bred"
+					title: "Breed animals twice"
+					type: "stat"
+					value: 2
+				}
+				{
+					count: 8L
+					id: "36520BEADF8080E3"
+					item: { Count: 8, id: "minecraft:egg" }
+					type: "item"
+				}
+			]
+			title: "Repopulation"
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3F833B840B235364"]
+			description: ["They were people. Tell yourself that later. Husks are fast here, so fight on ground you picked."]
+			icon: "minecraft:rotten_flesh"
+			id: "359B6DEAA720BCAD"
+			rewards: [
+				{
+					count: 8
+					id: "2E9076BC15FD45C2"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "2D36092C74C88435"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				entity: "minecraft:husk"
+				id: "2B56A174764F7A92"
+				type: "kill"
+				value: 25L
+			}]
+			title: "Zombaniac"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["359B6DEAA720BCAD"]
+			description: ["A hundred. You have stopped counting out loud."]
+			icon: "minecraft:rotten_flesh"
+			id: "3566050F408251E6"
+			rewards: [
+				{
+					id: "55BCCB5F70BFC546"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:smite"
+								lvl: 4s
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "684852F6A2E856D0"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "3CAF5F8F45C1ABB9"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				entity: "minecraft:husk"
+				id: "760314AFC4CC77AA"
+				type: "kill"
+				value: 100L
+			}]
+			title: "Zombaniac II"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3566050F408251E6"]
+			description: ["A thousand. The wasteland has learned your name, and it keeps its distance."]
+			icon: "minecraft:rotten_flesh"
+			id: "1D503F9D3758D3B7"
+			optional: true
+			rewards: [
+				{
+					id: "2F2769B0CF72FC85"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "7AFF66C8C82D931C"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "31E58A0ABE6A28A3"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				entity: "minecraft:husk"
+				id: "7FF00CE8E8303F6B"
+				type: "kill"
+				value: 1000L
+			}]
+			title: "Zombaniac III"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3F833B840B235364"]
+			description: ["Cave spiders, up on the surface, because of course. Their bite is poison. Carry milk or keep them at arm's length."]
+			icon: "minecraft:spider_eye"
+			id: "408433C3805F2707"
+			rewards: [
+				{
+					count: 16
+					id: "15E077E23DF4BD5F"
+					item: "minecraft:string"
+					type: "item"
+				}
+				{
+					id: "5807585AD2C3CD11"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				entity: "minecraft:cave_spider"
+				id: "19E7D7DD3F84C1D6"
+				type: "kill"
+				value: 25L
+			}]
+			title: "Exterminator"
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["408433C3805F2707"]
+			description: ["A hundred. You still check your boots every morning."]
+			icon: "minecraft:spider_eye"
+			id: "72118866BBCC8215"
+			rewards: [
+				{
+					id: "71DC7E5C61225291"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:bane_of_arthropods"
+								lvl: 4s
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "333BA96E2679ADFD"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "283F399C673B881A"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				entity: "minecraft:cave_spider"
+				id: "18AB5A629AFF745F"
+				type: "kill"
+				value: 100L
+			}]
+			title: "Exterminator II"
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["72118866BBCC8215"]
+			description: ["A thousand. There may be none left. There are always some left."]
+			icon: "minecraft:spider_eye"
+			id: "23A366B9A739112A"
+			optional: true
+			rewards: [
+				{
+					id: "707A09EC929BC0B9"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "1308EB7B8DDEE382"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "200CDE561F85EB5A"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				entity: "minecraft:cave_spider"
+				id: "3D8D96BF1E9BE27F"
+				type: "kill"
+				value: 1000L
+			}]
+			title: "Exterminator III"
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3F833B840B235364"]
+			description: ["Strays shoot arrows that slow you down, and slow is how you die. Close the distance or break the line of sight."]
+			icon: "minecraft:bone"
+			id: "55FDE924AF041E12"
+			rewards: [
+				{
+					count: 32
+					id: "6F1BCB5EC2F22337"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "6DFF5BEF64382DF3"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				entity: "minecraft:stray"
+				id: "39EB8A8F31B4C47F"
+				type: "kill"
+				value: 25L
+			}]
+			title: "Día de los Muertos"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["55FDE924AF041E12"]
+			description: ["A hundred skeletons. That is a lot of bone meal."]
+			icon: "minecraft:bone"
+			id: "2B4C83883DA285E3"
+			rewards: [
+				{
+					id: "79D8AE07C234271A"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:power"
+								lvl: 4s
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "26BEFE72EEDC1773"
+					item: "minecraft:spectral_arrow"
+					type: "item"
+				}
+				{
+					id: "44E123DBED94BEF6"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				entity: "minecraft:stray"
+				id: "2561E915CBA15209"
+				type: "kill"
+				value: 100L
+			}]
+			title: "Día de los Muertos II"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2B4C83883DA285E3"]
+			description: ["A thousand. You could build a cathedral out of them. Please do not."]
+			icon: "minecraft:bone"
+			id: "450AB4E07B8AC562"
+			optional: true
+			rewards: [
+				{
+					id: "50A10BEB0AF6FB57"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "3291E9BB441101CD"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "2B2BC939CE5009C6"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				entity: "minecraft:stray"
+				id: "611261BA293324B9"
+				type: "kill"
+				value: 1000L
+			}]
+			title: "Día de los Muertos III"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3F833B840B235364"]
+			description: ["Rats eat your food, open your chests and dig through dirt. Build in stone, keep your food off the ground and thin them out."]
+			icon: "rats:cheese"
+			id: "42F820B432517411"
+			rewards: [
+				{
+					count: 8
+					id: "14FDA531C284B60A"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "62F2AC7E02E20A47"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "2F1DA1627F5DDBC2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				entity: "rats:rat"
+				id: "1D42F055C06D3C45"
+				type: "kill"
+				value: 20L
+			}]
+			title: "Something in the Walls"
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["42F820B432517411"]
+			description: ["Opalescent Eyes drift over the wasteland after dark, higher than a sword can reach. This is what the bow is for."]
+			icon: "minecraft:ender_eye"
+			id: "46D9BF914CBB182E"
+			rewards: [
+				{
+					count: 4
+					id: "261B5F8ADA4C704B"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "1F2394A1D6FC6776"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				entity: "monsterplus:opalescent_eye"
+				id: "510A27116B1C47BF"
+				type: "kill"
+				value: 3L
+			}]
+			title: "Evil Eye"
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["46D9BF914CBB182E"]
+			description: ["It looks like every other skeleton until your torches go out. It steals your weapon, too. Kill it and it leaves its hat."]
+			id: "1B4765D823226E02"
+			rewards: [
+				{
+					count: 2
+					id: "792E9CD161EECE6E"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1AAC3096C87C6E5A"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "19EED736C72323B0"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "5C996779B558C55E"
+				item: "quark:forgotten_hat"
+				type: "item"
+			}]
+			title: "The Forgotten"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"359B6DEAA720BCAD"
+				"408433C3805F2707"
+			]
+			description: ["Half pig, half spider, all your fault for coming outside. Spider-Pigs jump, bite and drop pork."]
+			icon: "minecraft:cooked_porkchop"
+			id: "559AAF546E54535E"
+			rewards: [
+				{
+					count: 16
+					id: "12A57D6E2E204A62"
+					item: "minecraft:cooked_porkchop"
+					type: "item"
+				}
+				{
+					id: "736C6A69774820FA"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				entity: "mutantmonsters:spider_pig"
+				id: "351EFE300E2B39CB"
+				type: "kill"
+				value: 1L
+			}]
+			title: "That Is Not a Pig"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"559AAF546E54535E"
+				"55FDE924AF041E12"
+			]
+			description: ["A Mutant Skeleton is three metres of bad news with a bow the size of a door. Take cover between volleys, and collect the pieces. They make armour."]
+			icon: "mutantmonsters:mutant_skeleton_skull"
+			id: "29E69CB1E9B78192"
+			rewards: [
+				{
+					count: 4
+					id: "2949A14FF2BC8F89"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2DC3B3F445AFC001"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "5D80ACF440E9C610"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "mutantmonsters:mutant_skeleton"
+					id: "6F29784DC37B8251"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "745728BB4A3C6FA5"
+					item: "mutantmonsters:mutant_skeleton_chestplate"
+					type: "item"
+				}
+			]
+			title: "Bone Cathedral"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["29E69CB1E9B78192"]
+			description: ["The Mutant Enderman does not need you to look. It throws the ground at you, screams and makes copies of itself. If you win, its hand is yours to use."]
+			icon: "mutantmonsters:endersoul_hand"
+			id: "769E345439A94F7B"
+			rewards: [
+				{
+					count: 16
+					id: "4668C87E81E6D4DB"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "75A6DC2262627756"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "6D32BFDB79C86728"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				entity: "mutantmonsters:mutant_enderman"
+				id: "69D84B7C87333AAB"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Do Not Look at It"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F833B840B235364"]
+			description: [
+				"&eStay alive for 3 days in a row.&r"
+				""
+				"Dying starts the count again. The monsters come in bigger waves for the first week."
+			]
+			icon: "minecraft:clock"
+			id: "2FBFAF1F9A1AB2AE"
+			rewards: [
+				{
+					count: 2
+					id: "68E6E587188A198D"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "424E671486A2CA0C"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+				{
+					id: "48E78D4D28559CDD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "723925FE327AE58D"
+				stat: "minecraft:time_since_death"
+				title: "3 days without dying"
+				type: "stat"
+				value: 72000
+			}]
+			title: "Three Days"
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2FBFAF1F9A1AB2AE"]
+			description: [
+				"&eStay alive for 7 days in a row.&r"
+				""
+				"The nights stop getting worse after this. They do not get better."
+			]
+			icon: "minecraft:clock"
+			id: "519E158E35111C5F"
+			rewards: [
+				{
+					count: 4
+					id: "688225695ABE846D"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1CAB4B3472D53696"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "4860D95C435411A6"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "26B6B41EDA43CDD5"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "77BA7B7AD5D89DC3"
+				stat: "minecraft:time_since_death"
+				title: "7 days without dying"
+				type: "stat"
+				value: 168000
+			}]
+			title: "One Week"
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["519E158E35111C5F"]
+			description: [
+				"&eStay alive for 30 days in a row.&r"
+				""
+				"Ten hours of not making a single mistake."
+			]
+			icon: "minecraft:clock"
+			id: "257FD5EF159AE18E"
+			optional: true
+			rewards: [
+				{
+					id: "12EE9593E73CA62B"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "290B42136FEA0BE9"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					id: "34ABCFCE829F9741"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "71B3025058039832"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				id: "1E2FCD54CA71E888"
+				stat: "minecraft:time_since_death"
+				title: "30 days without dying"
+				type: "stat"
+				value: 720000
+			}]
+			title: "One Month"
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2FBFAF1F9A1AB2AE"]
+			description: [
+				"&eGo 3 days without sleeping in a bed.&r"
+				""
+				"Phantoms can smell it on you."
+			]
+			icon: "minecraft:phantom_membrane"
+			id: "219DA6C7F8E92CEC"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "3050EAA299C46363"
+					item: "minecraft:phantom_membrane"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "57BEC8F080722EEA"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "305650931B3CE0B7"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "636900688124B2A4"
+				stat: "minecraft:time_since_rest"
+				title: "3 days without sleep"
+				type: "stat"
+				value: 72000
+			}]
+			title: "No Rest"
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["55FDE924AF041E12"]
+			description: ["A Mega Torch stops monsters from spawning in a huge area around it. One in the middle of a base is worth more than a wall."]
+			id: "56FD31C7E6501E44"
+			rewards: [
+				{
+					count: 4
+					id: "638532D4AD2F396A"
+					item: "minecraft:coal_block"
+					type: "item"
+				}
+				{
+					id: "62AC0438352CD2BA"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				id: "175F0D7C43137BFA"
+				item: "torchmaster:megatorch"
+				type: "item"
+			}]
+			title: "Hold the Dark Back"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["56FD31C7E6501E44"]
+			description: ["Stop going to them. Mob Fans push, Mob Masher saws cut and an Absorption Hopper picks up what is left. Build it somewhere you cannot smell it."]
+			id: "71D420753B2E5A93"
+			rewards: [
+				{
+					count: 2
+					id: "1A3FB199F33B6E9E"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3E03B4818FF86290"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "14249E9340BC96C8"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "5FAA43A5C0AB4700"
+					item: { Count: 2, id: "mob_grinding_utils:fan" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "10A59E7140DF6ECB"
+					item: { Count: 2, id: "mob_grinding_utils:saw" }
+					type: "item"
+				}
+				{
+					id: "703E0BCD5B3F61D3"
+					item: "mob_grinding_utils:absorption_hopper"
+					type: "item"
+				}
+			]
+			title: "The Meat Grinder"
+			x: 10.0d
+			y: 2.0d
+		}
+	]
+	subtitle: ["Hunts and hard lessons. All optional."]
+	title: "Night Shift"
+}

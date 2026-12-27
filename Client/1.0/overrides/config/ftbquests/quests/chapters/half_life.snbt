@@ -2,11 +2,11 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "half_life"
-	group: ""
+	group: "5DAEC0C0868F587B"
 	hide_quest_details_until_startable: true
 	icon: "nuclearcraft:hazmat_mask"
 	id: "76187899378B211D"
-	order_index: 2
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{

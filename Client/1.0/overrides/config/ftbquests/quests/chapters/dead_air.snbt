@@ -1,0 +1,471 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dead_air"
+	group: "22783FF3D7602C03"
+	hide_quest_details_until_startable: true
+	icon: "kubejs:field_radio"
+	id: "2F4D2EC73B851263"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6C8D401F04070B5C"]
+			description: [
+				"&eBuild a Field Radio.&r"
+				""
+				"Something repeats under the static every night. Right-click the radio to hear the last message again."
+			]
+			id: "232F2990085A4016"
+			rewards: [
+				{
+					id: "481055BADF30153A"
+					item: "minecraft:compass"
+					type: "item"
+				}
+				{
+					command: "/loot give {p} loot tnw:maps/relay"
+					elevate_perms: true
+					icon: "minecraft:filled_map"
+					id: "11CEF75CD494792B"
+					silent: true
+					title: "Map to the Radio Mast"
+					type: "command"
+				}
+				{
+					id: "27BEE08C0BB9835B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "3F03B8833BF0CB84"
+				item: "kubejs:field_radio"
+				type: "item"
+			}]
+			title: "Static"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["232F2990085A4016"]
+			description: [
+				"&ePack a backpack and a sleeping bag.&r"
+				""
+				"The mast is a long walk, and you will not be back by dark."
+			]
+			id: "50A9C457E78F555F"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "2FD9CD865486A1D4"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1BAF7569C780685E"
+					item: "minecraft:torch"
+					type: "item"
+				}
+				{
+					id: "4BB7B6461E6D672A"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "371FBCD731606F16"
+					item: "sophisticatedbackpacks:backpack"
+					type: "item"
+				}
+				{
+					id: "5A0E00AE33AB97FA"
+					item: "sleeping_bags:white_sleeping_bag"
+					type: "item"
+				}
+			]
+			title: "Nobody Travels Light"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["232F2990085A4016"]
+			description: [
+				"&eFollow the map to the radio mast.&r"
+				""
+				"If it stands in water, go by boat. The water is poisoned."
+			]
+			icon: "minecraft:lightning_rod"
+			id: "5FF95B93E348F6D4"
+			rewards: [
+				{
+					count: 4
+					id: "10E3BB4B444E428B"
+					item: "pamhc2foodcore:freshwateritem"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "61A4CD4A9BB7E698"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "44C264374FE4A592"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "22A0AAA8299C2971"
+				structure: "tnw:story/relay"
+				title: "Reach the radio mast"
+				type: "structure"
+			}]
+			title: "The Radio Mast"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5FF95B93E348F6D4"]
+			description: [
+				"&ePlay the tape in the hut.&r"
+				""
+				"Right-click the Tape Deck."
+			]
+			icon: "kubejs:tape_1"
+			id: "2DF208E8E4F6F2AE"
+			rewards: [
+				{
+					id: "28010FB4D9BE8A31"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "6B57FCB871154BBA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "57AF63D797EE15B4"
+				item: "kubejs:tape_1"
+				type: "item"
+			}]
+			title: "Tape One: The Mast"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2DF208E8E4F6F2AE"]
+			description: [
+				"&eBring an Energy Tablet to power the mast.&r"
+				""
+				"Whoever is calling cannot hear you yet."
+			]
+			id: "2CCF6FF4AF3F186B"
+			rewards: [
+				{
+					count: 4
+					id: "2C3D19A3649BC99C"
+					item: "mekanism:ingot_osmium"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "768CB3A56FE3D65E"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "6BF40EBAFE364BEE"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				consume_items: true
+				id: "239523D8716FD1CA"
+				item: "mekanism:energy_tablet"
+				type: "item"
+			}]
+			title: "Wake the Mast"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2DF208E8E4F6F2AE"]
+			description: [
+				"&eGet a bow, a shield and arrows.&r"
+				""
+				"You are about to open a door that has been shut for years."
+			]
+			id: "1D84AD4C830B0CB6"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "46F968268E4A2A26"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+				{
+					id: "5E5AAFE870FC6205"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "6C291BE93E3616EF"
+					item: "minecraft:bow"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "380AD90C9CBBABBC"
+					item: { Count: 16, id: "minecraft:arrow" }
+					type: "item"
+				}
+				{
+					id: "5A9210D4C7520B49"
+					item: "minecraft:shield"
+					type: "item"
+				}
+			]
+			title: "Pointy Business"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2CCF6FF4AF3F186B"]
+			description: [
+				"&eGet the map to the shelter.&r"
+				""
+				"Four hundred people were alive in there. Then they stopped answering."
+			]
+			id: "15EBBE752E9DEF18"
+			rewards: [
+				{
+					command: "/loot give {p} loot tnw:maps/shelter"
+					elevate_perms: true
+					icon: "minecraft:filled_map"
+					id: "420129AB80B583A3"
+					silent: true
+					title: "Map to the Shelter"
+					type: "command"
+				}
+				{
+					id: "1E1FEE63ED826A40"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "174A9B632EACE689"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "6563BD653415D876"
+				title: "Copy down the position"
+				type: "checkmark"
+			}]
+			title: "Four Hundred People"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15EBBE752E9DEF18"]
+			description: [
+				"&eFollow the map to the shelter. Climb down.&r"
+				""
+				"Someone painted one word on the door: FULL."
+			]
+			icon: "minecraft:iron_door"
+			id: "102A7D2F06CA27E5"
+			rewards: [
+				{
+					count: 32
+					id: "60E481AA5ADC48D8"
+					item: "minecraft:torch"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2C7A4100C127EE7A"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "45F18527C2D46B0A"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				id: "29890A9B50F0728C"
+				structure: "tnw:story/shelter"
+				title: "Reach the shelter"
+				type: "structure"
+			}]
+			title: "The Shelter"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["102A7D2F06CA27E5"]
+			description: [
+				"&eKill 12 Feral Ghouls. Break their spawners.&r"
+				""
+				"They were the people in here. Their hits give you radiation."
+			]
+			id: "4AE69DC9FCF96F53"
+			rewards: [
+				{
+					count: 2
+					id: "704B9BC21EF9FAEC"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "165F115ABC7BA3A4"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "1263BA4F4645F662"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [{
+				entity: "nuclearcraft:feral_ghoul"
+				id: "17455FBD4B8F89A3"
+				type: "kill"
+				value: 12L
+			}]
+			title: "The Ones Who Stayed"
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["102A7D2F06CA27E5"]
+			description: [
+				"&ePlay the tape in the office.&r"
+				""
+				"It is behind the iron door at the end of the corridor. It belonged to Hale, the man in charge."
+			]
+			icon: "kubejs:tape_2"
+			id: "14AE075DBDDBB4D5"
+			rewards: [
+				{
+					id: "1186CA3543247BE8"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1DBD4B70B174CEF2"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "30F8DEAFF8732D04"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				id: "55183A6D163069C2"
+				item: "kubejs:tape_2"
+				type: "item"
+			}]
+			title: "Tape Two: Hale"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["14AE075DBDDBB4D5"]
+			description: [
+				"&eTake the Launch Key.&r"
+				""
+				"It comes with the tape. If you lose it, use the Tape Deck again."
+			]
+			icon: "kubejs:launch_key"
+			id: "491FE7B756C99720"
+			rewards: [
+				{
+					count: 2
+					id: "510B81B2DD0FF992"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "61B925E75C16A53D"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				id: "3D9CC2FD5FCB7191"
+				item: "kubejs:launch_key"
+				type: "item"
+			}]
+			title: "The Spare Key"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"491FE7B756C99720"
+				"4AE69DC9FCF96F53"
+			]
+			description: [
+				"&eClose the shelter door.&r"
+				""
+				"Hale went back to the missile silo. You have the second key. Get much better gear before you follow him."
+			]
+			id: "4A51F0E49897D904"
+			rewards: [
+				{
+					count: 3
+					id: "2344B48770B67BB4"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4DF59FAAFDEF2742"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "52FB94C86FA68BA1"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Next: The Silo"
+			tasks: [{
+				id: "5B89B5B0251A3B9B"
+				title: "Close the shelter door behind you"
+				type: "checkmark"
+			}]
+			title: "Shut the Door"
+			x: 16.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Act One"]
+	title: "Dead Air"
+}

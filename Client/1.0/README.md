@@ -12,7 +12,9 @@ Minecraft 1.20.1, Forge 47.4.1. Mod files are not stored here. The CurseForge ap
 
 - `overrides/config/checklist/tasks.txt`: the survivor's diary task book (days 1 to 3 so far)
 - `overrides/kubejs/`: recipes, loot, radiation and Otherside scripts
-- `overrides/config/ftbquests/`: the FTB Quests chapters (93 quests with rewards), shown beside the diary
+- `overrides/config/ftbquests/`: the FTB Quests chapters (213 quests with rewards, in 17 chapters and four sections), shown beside the diary
+- `overrides/kubejs/server_scripts/story.js`: the story events (radio, tapes, the boss at the silo, Wren). What Wren says after each quest is in `story_lines.js`.
+- `overrides/kubejs/data/tnw/`: the ruins, plus the five story places with their loot and maps. `tools/build-story-places.py` makes the story places (needs `pip install nbtlib`).
 - `mods.json`: the file name of every mod, and whether the server needs it
 - `overrides/config/bhmenu-client.toml`: the BisectHosting entry on the multiplayer screen. `pack_id` is the pack's number at BisectHosting, and `partner_id` is the partner number that orders are credited to.
 - `server/`: start files and readme for the server pack

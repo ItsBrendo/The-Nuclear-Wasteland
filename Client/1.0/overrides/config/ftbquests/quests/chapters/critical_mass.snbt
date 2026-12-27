@@ -1,0 +1,414 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "critical_mass"
+	group: "609FEB73B7C8FF7F"
+	hide_quest_details_until_startable: true
+	icon: "nuclearcraft:fission_reactor_controller"
+	id: "5B81F3E1DED0CC9D"
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6E0CE76E882253CA"]
+			description: [
+				"After everything, you are going to split atoms in your back yard. Fine. Do it properly."
+				""
+				"The NuclearCraft guide book has pictures of a working reactor. Keep it open, keep your suit on and do not stand next to the thing when it runs."
+			]
+			id: "4F32A716BBBE19C3"
+			rewards: [
+				{
+					count: 2
+					id: "252E312960786DE0"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1EB80C3307D3D841"
+					item: "nuclearcraft:uranium_ingot"
+					type: "item"
+				}
+				{
+					id: "2F8BE5D7004429E2"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4A751A1722BA3259"
+				item: "nuclearcraft:geiger_counter"
+				type: "item"
+			}]
+			title: "You Want to Do What?"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F32A716BBBE19C3"]
+			description: ["Boron and steel make Ferroboron. Add lithium in an Alloy Smelter and you get Tough Alloy, the only thing you want between you and a reactor."]
+			id: "3AEB34F0CB64EE77"
+			rewards: [
+				{
+					count: 8
+					id: "7E83D0C3329F363C"
+					item: "nuclearcraft:boron_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "60084E9F75A9DF02"
+					item: "nuclearcraft:lithium_ingot"
+					type: "item"
+				}
+				{
+					id: "2AB71212D593E44D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "3EB7801DB131D1E8"
+					item: "nuclearcraft:alloy_smelter"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "52D153F3BD1F1FCF"
+					item: { Count: 8, id: "nuclearcraft:tough_alloy_ingot" }
+					type: "item"
+				}
+			]
+			title: "Tough Enough"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4F32A716BBBE19C3"]
+			description: ["Natural uranium is mostly the wrong kind. An Isotope Separator sorts it out, very slowly."]
+			id: "531B7282C799607B"
+			rewards: [
+				{
+					count: 16
+					id: "46A52F1505744842"
+					item: "nuclearcraft:uranium_ingot"
+					type: "item"
+				}
+				{
+					id: "70A47BCA076BF82A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "5E3931EDFB1A6FB8"
+				item: "nuclearcraft:isotope_separator"
+				type: "item"
+			}]
+			title: "Heavy and Light"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3AEB34F0CB64EE77"]
+			description: ["Advanced Plating is in almost every reactor part. Make more than you think you need."]
+			id: "4A504E7023AA4D77"
+			rewards: [
+				{
+					count: 8
+					id: "2D3EE5D7DDA0C77A"
+					item: "nuclearcraft:tough_alloy_ingot"
+					type: "item"
+				}
+				{
+					id: "1BC1DC4E0BCA47A9"
+					type: "xp"
+					xp: 125
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "69592F21787EAA73"
+				item: { Count: 8, id: "nuclearcraft:plate_advanced" }
+				type: "item"
+			}]
+			title: "Second Skin"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["531B7282C799607B"]
+			description: ["LEU-235 is the gentlest fuel you can load. Gentle is a relative word."]
+			id: "1232CC147DBE2288"
+			rewards: [
+				{
+					count: 2
+					id: "10098AC86EFCB880"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "10D15A42E368101A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "1B01FD1BEF6A09E8"
+				item: { Count: 2, id: "nuclearcraft:fuel_uranium_leu_235_ox" }
+				type: "item"
+			}]
+			title: "Yellow Cake Is a Lie"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4A504E7023AA4D77"]
+			description: ["Casing for every edge, and glass or casing for the walls. The box has to be closed on all sides, or nothing happens."]
+			id: "2E54F778E58CCB40"
+			rewards: [
+				{
+					count: 8
+					id: "4F2211FA47167378"
+					item: "nuclearcraft:plate_advanced"
+					type: "item"
+				}
+				{
+					id: "7577FC9DCC485030"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "171B7163C707D3C3"
+					item: { Count: 32, id: "nuclearcraft:fission_reactor_casing" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "5EC76EA52A3F718A"
+					item: { Count: 16, id: "nuclearcraft:fission_reactor_glass" }
+					type: "item"
+				}
+			]
+			title: "The Box"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1232CC147DBE2288"]
+			description: ["A Fuel Cell with graphite beside it. Graphite slows the neutrons down, which makes them more dangerous, not less."]
+			id: "16038F27F6E4D654"
+			rewards: [
+				{
+					count: 16
+					id: "1B9473318CD1E15B"
+					item: "nuclearcraft:graphite_ingot"
+					type: "item"
+				}
+				{
+					id: "1FA104729E55B4E4"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "3B911C97D7F0F60C"
+					item: "nuclearcraft:fission_reactor_solid_fuel_cell"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2D2F35B7A0820E04"
+					item: { Count: 8, id: "nuclearcraft:graphite_block" }
+					type: "item"
+				}
+			]
+			title: "The Heart"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["16038F27F6E4D654"]
+			description: ["If a reactor makes more heat than it loses, it melts, and you will be able to see it from the Moon. Each heat sink has its own rule about what it must touch. Read the tooltip."]
+			id: "3A789F1305788286"
+			rewards: [
+				{
+					count: 8
+					id: "1D08DF6B09D0D0D4"
+					item: "nuclearcraft:empty_heat_sink"
+					type: "item"
+				}
+				{
+					id: "3D84B28C4239382F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "738E9E09199B0C7A"
+					item: { Count: 4, id: "nuclearcraft:water_heat_sink" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "168EE054BF7E6188"
+					item: { Count: 2, id: "nuclearcraft:redstone_heat_sink" }
+					type: "item"
+				}
+			]
+			title: "Keep It Cold"
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2E54F778E58CCB40"]
+			description: ["One Controller and at least one Port, built into the wall. Look at the Controller's screen. It tells you what is wrong with your reactor, and it will be right."]
+			id: "65CB034F42E1FAB2"
+			rewards: [
+				{
+					count: 8
+					id: "1ED20F140F4003B4"
+					item: "mekanism:advanced_universal_cable"
+					type: "item"
+				}
+				{
+					id: "22617EA7728A6822"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "373E8956453DFC42"
+					item: "nuclearcraft:fission_reactor_controller"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "661C54C8783F34FD"
+					item: { Count: 2, id: "nuclearcraft:fission_reactor_port" }
+					type: "item"
+				}
+			]
+			title: "Someone Has to Be in Charge"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"3A789F1305788286"
+				"65CB034F42E1FAB2"
+			]
+			description: ["Load the fuel, stand back and give it a redstone signal. When the first fuel is spent, take it out and show it to somebody who will be impressed."]
+			id: "5B94FBF0D45C2ECE"
+			rewards: [
+				{
+					count: 4
+					id: "76CD948E6FB9A44F"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "2309CDFA90D925B8"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "6BB9294DED102A2A"
+					type: "xp"
+					xp: 750
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "58477B82FBE6323E"
+				item: "nuclearcraft:depleted_fuel_uranium_leu_235_ox"
+				type: "item"
+			}]
+			title: "Criticality"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B94FBF0D45C2ECE"]
+			description: ["Switch the reactor to boiling mode and send the steam through a turbine. A shaft, blades, coils and a bearing at each end."]
+			id: "7B30B1EF169D2CAD"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "15F24321EA77AFB3"
+					item: "nuclearcraft:plate_advanced"
+					type: "item"
+				}
+				{
+					id: "7C29159E8B3CC833"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "25C7BD1114AC5405"
+					item: "nuclearcraft:turbine_controller"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "10340625938DDA4D"
+					item: { Count: 3, id: "nuclearcraft:turbine_rotor_shaft" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1AC5968BB0ED6013"
+					item: { Count: 2, id: "nuclearcraft:turbine_bearing" }
+					type: "item"
+				}
+			]
+			title: "Spin It Up"
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5B94FBF0D45C2ECE"]
+			description: ["No moving parts, no fuel to load. A Uranium RTG just sits there being warm for longer than you will be alive."]
+			id: "690A2D13B2C4CC9C"
+			optional: true
+			rewards: [
+				{
+					id: "48DB71AD6F2FA720"
+					item: "nuclearcraft:basic_lithium_ion_battery"
+					type: "item"
+				}
+				{
+					id: "25159A3039CA517D"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "56ECEB575CDCEF24"
+				item: "nuclearcraft:uranium_rtg"
+				type: "item"
+			}]
+			title: "A Battery for the Next Century"
+			x: 12.0d
+			y: 1.0d
+		}
+	]
+	subtitle: ["Build the thing that ended the world, but smaller."]
+	title: "Critical Mass"
+}

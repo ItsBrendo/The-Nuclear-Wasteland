@@ -1,0 +1,463 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "higher_ground"
+	group: "6DB9B04297A857A7"
+	hide_quest_details_until_startable: true
+	icon: "aether:aether_grass_block"
+	id: "1840DFE08A79555A"
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5F9FD9D630F62045"]
+			description: [
+				"Build a portal frame out of Glowstone and pour a bucket of water into it. Crush Glowing Roots or Glowing Flowers from the Otherside in a Mekanism Crusher to get the Glowstone Dust."
+				""
+				"The Aether is above the fog. Your dose falls while you are up there."
+			]
+			icon: "minecraft:glowstone"
+			id: "7ED03B8D3506D455"
+			rewards: [
+				{
+					count: 8
+					id: "36C828806F887618"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "62BF5FF3D5D3EE2D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				dimension: "aether:the_aether"
+				id: "1110239A22E2D39C"
+				title: "Enter the Aether"
+				type: "dimension"
+			}]
+			title: "Above the Fog"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7ED03B8D3506D455"]
+			description: ["Skyroot, then Holystone. Everything you learned on the first day still works up here, but do not dig straight down. There is no down."]
+			id: "2843B0A235282E2F"
+			rewards: [
+				{
+					count: 32
+					id: "25A7A5D82C8C3C7E"
+					item: "aether:skyroot_planks"
+					type: "item"
+				}
+				{
+					id: "2F93B8DD9B7A0AE7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "2F44182ECC2062B8"
+					item: { Count: 16, id: "aether:skyroot_log" }
+					type: "item"
+				}
+				{
+					id: "3B65597381212BC2"
+					item: "aether:holystone_pickaxe"
+					type: "item"
+				}
+			]
+			title: "Start Again, Again"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["46CDABF18A89C54F"]
+			description: ["Ambrosium is fuel and medicine. Eat the shards to heal, or use them to run an Altar."]
+			id: "603A5A071AB502F7"
+			rewards: [
+				{
+					count: 16
+					id: "270B9D5FB4ED237D"
+					item: "aether:ambrosium_shard"
+					type: "item"
+				}
+				{
+					id: "478C7AC70A64C12E"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "4E8A3578F52979A4"
+					item: { Count: 16, id: "aether:ambrosium_shard" }
+					type: "item"
+				}
+				{
+					id: "55A280853C201139"
+					item: "aether:altar"
+					type: "item"
+				}
+			]
+			title: "Bottled Sunlight"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["603A5A071AB502F7"]
+			description: ["Zanite tools get faster the closer they are to breaking."]
+			id: "2BBBA1D3FEE39C02"
+			rewards: [
+				{
+					count: 4
+					id: "3A4E2BF8482A3AFD"
+					item: "aether:zanite_gemstone"
+					type: "item"
+				}
+				{
+					id: "2037E673642039E6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "7447D52822D0C3AF"
+					item: { Count: 8, id: "aether:zanite_gemstone" }
+					type: "item"
+				}
+				{
+					id: "2F07F62D93CE6319"
+					item: "aether:zanite_pickaxe"
+					type: "item"
+				}
+			]
+			title: "Purple Patience"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2BBBA1D3FEE39C02"]
+			description: ["Gravitite falls upwards when you mine it, so mine it from below something solid. An Altar enchants it."]
+			id: "7FBB12D345459CFB"
+			rewards: [
+				{
+					count: 32
+					id: "58317D0EC7C55C61"
+					item: "aether:ambrosium_shard"
+					type: "item"
+				}
+				{
+					id: "343948D09C6D7C5D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "2A314F77B421AC09"
+				item: { Count: 4, id: "aether:enchanted_gravitite" }
+				type: "item"
+			}]
+			title: "Fall Up"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2BBBA1D3FEE39C02"]
+			description: ["In the Bronze Dungeon a block of stone wakes up and starts moving. It only fears pickaxes."]
+			icon: "aether:bronze_dungeon_key"
+			id: "1E1EB6F978725A68"
+			rewards: [
+				{
+					count: 4
+					id: "35AD4C347C59B3DE"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "123B8E67865E543C"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				id: "24C21A1F78E31E85"
+				item: "aether:bronze_dungeon_key"
+				type: "item"
+			}]
+			title: "The Slider"
+			x: 8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1E1EB6F978725A68"]
+			description: ["Win ten Victory Medals from her Valkyries before she will even talk to you. Then she will hit you with lightning."]
+			icon: "aether:silver_dungeon_key"
+			id: "698A6B2F04639F11"
+			rewards: [
+				{
+					count: 8
+					id: "75EB987CA03884F5"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "193B742BF95D6C36"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 10L
+					id: "2A5362524EDB1EC6"
+					item: { Count: 10, id: "aether:victory_medal" }
+					type: "item"
+				}
+				{
+					id: "231FC07924E2ED62"
+					item: "aether:silver_dungeon_key"
+					type: "item"
+				}
+			]
+			title: "The Valkyrie Queen"
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"698A6B2F04639F11"
+				"7FBB12D345459CFB"
+			]
+			description: ["He lives in fire and throws it at you. Hit the ice back at him. When he dies, the sun up here is yours to set."]
+			icon: "aether:gold_dungeon_key"
+			id: "27C93D6E243BB6B7"
+			rewards: [
+				{
+					id: "6AD042770F526860"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "5D02F10674BDA838"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "1E1EC6D79391F38A"
+					type: "xp"
+					xp: 750
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "5C15CD18B8F409D8"
+				item: "aether:gold_dungeon_key"
+				type: "item"
+			}]
+			title: "The Sun Spirit"
+			x: 12.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["46CDABF18A89C54F"]
+			description: ["Mystical Agriculture only grows up here, where the soil is clean. Kill what lives in the Aether for Inferium Essence and break holystone in a Pulverizer for Prosperity Shards."]
+			id: "5DFF81CC5F87C9FD"
+			rewards: [
+				{
+					count: 8
+					id: "7487695BEE36C095"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "52EDD7D0C069B0F2"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "647327DD9EF863CB"
+					item: { Count: 16, id: "mysticalagriculture:inferium_essence" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2F73C70948AB4166"
+					item: { Count: 4, id: "mysticalagriculture:prosperity_shard" }
+					type: "item"
+				}
+			]
+			title: "Seeds of Something"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5DFF81CC5F87C9FD"]
+			description: ["Inferium Seeds on Aether soil. Down in the wasteland they will not even let you plant them."]
+			id: "332F6B071F92866E"
+			rewards: [
+				{
+					count: 32
+					id: "56261F920C9AFAF5"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "29CD3E07A7E1E55E"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "3EA66D01BD0548FC"
+					item: { Count: 4, id: "mysticalagriculture:inferium_seeds" }
+					type: "item"
+				}
+				{
+					id: "3A6DFBDE1AE71466"
+					item: "mysticalagriculture:watering_can"
+					type: "item"
+				}
+			]
+			title: "Clean Dirt"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["332F6B071F92866E"]
+			description: ["One Altar with eight Pedestals around it. Put a Prosperity Seed Base in the middle and what you want to grow around it."]
+			id: "52F0F665AEDBC887"
+			rewards: [
+				{
+					count: 4
+					id: "2AB1D3C3F08B7CE7"
+					item: "mysticalagriculture:prudentium_essence"
+					type: "item"
+				}
+				{
+					id: "787281EE687B0B0E"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "270AE9936C589FFF"
+					item: "mysticalagriculture:infusion_altar"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "50BECCFC7EB3369A"
+					item: { Count: 8, id: "mysticalagriculture:infusion_pedestal" }
+					type: "item"
+				}
+			]
+			title: "The Infusion Altar"
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["52F0F665AEDBC887"]
+			description: ["Iron that grows on stalks. The miners would have wept."]
+			id: "176925830CF2C63C"
+			rewards: [
+				{
+					count: 16
+					id: "47B0E2A2998D598F"
+					item: "mysticalagriculture:iron_essence"
+					type: "item"
+				}
+				{
+					id: "42A8525A8102D9C9"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "70481EE421BF2081"
+				item: "mysticalagriculture:iron_seeds"
+				type: "item"
+			}]
+			title: "Iron Harvest"
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6C8D401F04070B5C"]
+			description: ["Inferium, Prudentium, Tertium, Imperium, Supremium. Each one takes four of the one before it."]
+			id: "7FF08A05833E6D56"
+			rewards: [
+				{
+					id: "3F5371B8EB046B93"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					id: "52C77D62A512C1CE"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "12546DEC48CBC100"
+				item: { Count: 4, id: "mysticalagriculture:supremium_essence" }
+				type: "item"
+			}]
+			title: "Supreme"
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7FF08A05833E6D56"]
+			description: ["Not trees, exactly. Close enough."]
+			id: "4EAE236F7F8CF78D"
+			rewards: [
+				{
+					count: 16
+					id: "11AC8F7AA501B7CD"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "6D590C64A228ECF8"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "2BFE544F9F6CAA10"
+				item: "mysticalagriculture:diamond_seeds"
+				type: "item"
+			}]
+			title: "Diamonds Grow on Trees"
+			x: 14.0d
+			y: 1.0d
+		}
+	]
+	subtitle: ["The Aether, and the only soil that still grows anything."]
+	title: "Higher Ground"
+}

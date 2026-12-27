@@ -1,3 +1,8 @@
 {
-	chapter_groups: [ ]
+	chapter_groups: [
+		{ id: "22783FF3D7602C03", title: "The Story" }
+		{ id: "5DAEC0C0868F587B", title: "Staying Alive" }
+		{ id: "609FEB73B7C8FF7F", title: "Industry" }
+		{ id: "6DB9B04297A857A7", title: "Beyond the Fog" }
+	]
 }

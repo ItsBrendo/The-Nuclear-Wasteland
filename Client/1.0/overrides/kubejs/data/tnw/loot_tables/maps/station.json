@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:map",
+          "functions": [
+            {
+              "function": "minecraft:exploration_map",
+              "destination": "tnw:story_station",
+              "decoration": "red_x",
+              "zoom": 2,
+              "search_radius": 60,
+              "skip_existing_chunks": false
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "text": "Map to Wren's Station",
+                "italic": false,
+                "color": "gold"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

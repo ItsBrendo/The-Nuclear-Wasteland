@@ -3,11 +3,11 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "forging_the_future"
-	group: ""
+	group: "609FEB73B7C8FF7F"
 	hide_quest_details_until_startable: true
 	icon: "mekanism:energized_smelter"
 	id: "3EC290315A7F0A26"
-	order_index: 1
+	order_index: 10
 	quest_links: [ ]
 	quests: [
 		{
