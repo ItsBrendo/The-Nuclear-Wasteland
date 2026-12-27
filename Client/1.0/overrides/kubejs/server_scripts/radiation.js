@@ -277,3 +277,28 @@ PlayerEvents.tick(event => {
   }
   dose.setRadiation(Math.max(0, dose.getRadiation() - HEV_CLEANSE_PER_SECOND));
 });
+
+
+// Dying is not a cure. NuclearCraft resets the dose on death, so give most of it back:
+// three quarters, but capped just below the first symptoms (110,000,000), so nobody respawns sick.
+const DOSE_KEPT_ON_DEATH = 0.75;
+const MAX_DOSE_AFTER_DEATH = 100000000;
+
+EntityEvents.death('minecraft:player', event => {
+  let player = event.entity;
+  let dose = player.getCapability($PlayerRadiationProvider.PLAYER_RADIATION).orElse(null);
+  if (!dose) return;
+  let kept = Math.floor(Math.min(dose.getRadiation() * DOSE_KEPT_ON_DEATH, MAX_DOSE_AFTER_DEATH));
+  player.server.persistentData.putLong(`dose_after_death_${player.uuid}`, kept);
+});
+
+PlayerEvents.respawned(event => {
+  let player = event.player;
+  let key = `dose_after_death_${player.uuid}`;
+  let data = player.server.persistentData;
+  if (!data.contains(key)) return;
+  let dose = player.getCapability($PlayerRadiationProvider.PLAYER_RADIATION).orElse(null);
+  if (!dose) return;
+  dose.setRadiation(data.getLong(key));
+  data.remove(key);
+});

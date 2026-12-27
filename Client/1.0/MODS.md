@@ -1,4 +1,4 @@
-# Mods in 1.0 (154)
+# Mods in 1.0 (153)
 
 Installed automatically from `manifest.json` when the pack is imported.
 
@@ -124,7 +124,6 @@ Installed automatically from `manifest.json` when the pack is imported.
 - Resourceful Config (`resourcefulconfig-forge-1.20.1-2.1.3.jar`)
 - Resourceful Lib (`resourcefullib-forge-1.20.1-2.1.29.jar`)
 - Rhino (`rhino-forge-2001.2.3-build.10.jar`)
-- Ruins (Structure Spawning System) (`ruins-1.20.1.2.jar`)
 - Searchables (`Searchables-forge-1.20.1-1.0.3.jar`)
 - Server Performance - Smooth Chunk Save[Forge/Fabric] (`smoothchunk-1.20.1-4.1.jar`)
 - ServerCore (`servercore-forge-1.5.2+1.20.1.jar`)
