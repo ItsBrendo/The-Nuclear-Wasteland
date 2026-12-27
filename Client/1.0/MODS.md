@@ -1,4 +1,4 @@
-# Mods in 1.0 (152)
+# Mods in 1.0 (153)
 
 Installed automatically from `manifest.json` when the pack is imported.
 
@@ -62,6 +62,7 @@ Installed automatically from `manifest.json` when the pack is imported.
 - FindMe (`findme-3.2.2-forge.jar`)
 - fix GPU memory leak[Forge/Fabric] (`gpumemleakfix-1.20.1-1.8.jar`)
 - FTB Library (NeoForge) (`ftb-library-forge-2001.2.12.jar`)
+- FTB Quests (`ftb-quests-forge-2001.4.21.jar`)
 - FTB Teams (NeoForge) (`ftb-teams-forge-2001.3.2.jar`)
 - FTB XMod Compat (`ftb-xmod-compat-forge-2.1.3.jar`)
 - GeckoLib (`geckolib-forge-1.20.1-4.8.3.jar`)

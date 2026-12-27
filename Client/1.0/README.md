@@ -12,7 +12,7 @@ Minecraft 1.20.1, Forge 47.4.1. Mod files are not stored here. The CurseForge ap
 
 - `overrides/config/checklist/tasks.txt`: the survivor's diary task book (days 1 and 2 so far)
 - `overrides/kubejs/`: recipes, loot, radiation and Otherside scripts
-- `overrides/config/ftbquests/`: the FTB Quests chapters. FTB Quests is not in the current mod list, so these do not show in game until it is added back.
+- `overrides/config/ftbquests/`: the FTB Quests chapters (84 quests with rewards), shown beside the diary
 - `overrides/customadvancements/`: an earlier copy of the quests as advancements. That mod is not in the current mod list either.
 
 After changing anything, run `python build-pack.py` to rebuild the zip.
