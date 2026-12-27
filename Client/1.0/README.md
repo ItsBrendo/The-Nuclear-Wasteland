@@ -1,12 +1,10 @@
-# The Nuclear Wasteland 1.1 (client, in development)
-
-This branch adds the 1.1 story on top of 1.0. Its client zip is left out for now, so run `python build-pack.py` to make one.
+# The Nuclear Wasteland 1.0 (client, in development)
 
 Minecraft 1.20.1, Forge 47.4.1. Mod files are not stored here. The CurseForge app downloads them from `manifest.json`.
 
 ## Set up on another computer
 
-1. Run `python build-pack.py`, which makes `The-Nuclear-Wasteland-1.0-dev.zip` in this folder.
+1. Download `The-Nuclear-Wasteland-1.0-dev.zip` from this folder.
 2. In the CurseForge app, open Minecraft, choose **Create Custom Profile**, then **Import**, and pick the zip.
 3. Give it at least 8 GB of memory.
 

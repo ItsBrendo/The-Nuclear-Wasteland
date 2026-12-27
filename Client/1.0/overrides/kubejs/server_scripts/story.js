@@ -132,6 +132,33 @@ for (let n in TAPES) {
   })
 }
 
+// Every hit from the mod's boss adds a fifth of the dose where symptoms start, so
+// a few hits leave the player blind and too weak to hurt him. In the fight with
+// Hale, a hit adds a quarter of that.
+const StoryRadiation = Java.loadClass('igentuman.nc.radiation.data.PlayerRadiationProvider')
+
+function dose(player) {
+  return player.getCapability(StoryRadiation.PLAYER_RADIATION).orElse(null)
+}
+
+function haleIsNear(entity) {
+  const box = AABB.of(entity.x - 40, entity.y - 40, entity.z - 40, entity.x + 40, entity.y + 40, entity.z + 40)
+  return entity.level.getEntitiesWithin(box).filter(e => e.persistentData.getBoolean('tnw_hale')).length > 0
+}
+
+EntityEvents.hurt('minecraft:player', event => {
+  const attacker = event.source.actual
+  if (!attacker || !String(attacker.type).startsWith('nuclearcraft:feral_ghoul') || !haleIsNear(event.entity)) return
+  const radiation = dose(event.entity)
+  if (!radiation) return
+  // The mod adds the dose just after this event, so correct it on the next tick.
+  const before = radiation.getRadiation()
+  event.server.scheduleInTicks(1, () => {
+    const added = radiation.getRadiation() - before
+    if (added > 0) radiation.setRadiation(before + Math.floor(added / 4))
+  })
+})
+
 // Turning the key calls Hale to the blast deck. It works again after he
 // is gone, so every team can fight him, but only once every 20 minutes.
 const HALE_WAIT = 24000
@@ -189,19 +216,19 @@ BlockEvents.rightClicked('kubejs:launch_console', event => {
   hale.customNameVisible = true
   hale.setPersistenceRequired()
   // Softer than the mod's own boss (250 health, 20 armour, 20 damage), so a
-  // player in iron or diamond can win a hard fight.
-  hale.setAttributeBaseValue('minecraft:generic.max_health', 150)
+  // player in diamond wins a hard fight and one in iron has to be careful.
+  hale.setAttributeBaseValue('minecraft:generic.max_health', 120)
   hale.setAttributeBaseValue('minecraft:generic.armor', 10)
   hale.setAttributeBaseValue('minecraft:generic.attack_damage', 10)
-  hale.health = 150
+  hale.health = 120
   hale.persistentData.putBoolean('tnw_hale', true)
   // His own drops include Californium and Xenorium, which make the whole silo
   // deadly for good. The mod's boss still drops them everywhere else.
   hale.mergeNbt({ DeathLootTable: 'tnw:entities/overseer_hale' })
   hale.spawn()
-  for (let i = 0; i < 4; i++) {
+  for (let i = 0; i < 2; i++) {
     let ghoul = level.createEntity('nuclearcraft:feral_ghoul')
-    ghoul.setPosition(x + 0.5 + (i < 2 ? -5 : 5), y + 1, z + 0.5 + (i % 2 ? -5 : 5))
+    ghoul.setPosition(x + 0.5 + (i ? -5 : 5), y + 1, z + 5.5)
     ghoul.spawn()
   }
   level.getPlayers().forEach(p => {
