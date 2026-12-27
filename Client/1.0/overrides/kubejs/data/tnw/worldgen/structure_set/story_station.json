@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "tnw:story/station",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 22,
+    "separation": 8,
+    "salt": 751104104
+  }
+}

@@ -1,0 +1,467 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "moving_parts"
+	group: "609FEB73B7C8FF7F"
+	hide_quest_details_until_startable: true
+	icon: "create:cogwheel"
+	id: "6BA95CF0D3A101C5"
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6C8D401F04070B5C"]
+			description: ["There were machines before there were wires. Andesite Alloy is where all of them start. Hold W over any Create item to see how it works."]
+			id: "35FB0ECA64DF5D4F"
+			rewards: [
+				{
+					count: 32
+					id: "540833436F6F10D9"
+					item: "minecraft:andesite"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "16CF4887C1497F99"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "27F7BD862F4C14F5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 8L
+				id: "11C625A8C0177766"
+				item: { Count: 8, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			title: "Before Electricity"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["35FB0ECA64DF5D4F"]
+			description: ["You cannot drink the water, but it still falls downhill. A Water Wheel turns that into rotation."]
+			id: "6B54A838D6505690"
+			rewards: [
+				{
+					count: 16
+					id: "61C79CD9E94883FB"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3639E8FF7A2170C9"
+					item: "create:cogwheel"
+					type: "item"
+				}
+				{
+					id: "5D7E6AADFA311FA7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "63CF4310334197A9"
+					item: "create:water_wheel"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "64E890D4A8D82D21"
+					item: { Count: 8, id: "create:shaft" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "20E8D4EB51A4ABD4"
+					item: { Count: 4, id: "create:cogwheel" }
+					type: "item"
+				}
+			]
+			title: "The Poisoned River Works"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["35FB0ECA64DF5D4F"]
+			description: ["The Wrench turns and picks up machines. Engineer's Goggles show you speed and stress. Overload a network and everything on it stops."]
+			id: "649B7C1BAE959A27"
+			rewards: [
+				{
+					count: 8
+					id: "500F1FC9A9DEFEC2"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "59BAB330CC8C564C"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "31FA9CB0B43B19F7"
+					item: "create:wrench"
+					type: "item"
+				}
+				{
+					id: "57EF6D9589958EDA"
+					item: "create:goggles"
+					type: "item"
+				}
+			]
+			title: "Hands Off the Gears"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6B54A838D6505690"]
+			description: ["A Millstone turns wheat into flour, bones into meal and ore into something better. It never gets tired."]
+			id: "117E44F460E389D3"
+			rewards: [
+				{
+					count: 16
+					id: "273C54E5DAD4D77E"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+				{
+					id: "6601EE494B5BA771"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "7AEA7E2148C6E76C"
+				item: "create:millstone"
+				type: "item"
+			}]
+			title: "Grindstone"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"6B54A838D6505690"
+				"649B7C1BAE959A27"
+			]
+			description: ["The Mechanical Press flattens ingots into sheets. Put it one block above a Depot or a belt, with a gap between."]
+			id: "64CDA87BD5DE0CBD"
+			rewards: [
+				{
+					count: 16
+					id: "2CB5018775B50EAC"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "1C4D662C14A6A7EB"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					id: "2FA400AFB37EFCA7"
+					item: "create:mechanical_press"
+					type: "item"
+				}
+				{
+					id: "71ECF4A65B1CF1AC"
+					item: "create:depot"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2CC389639375D983"
+					item: { Count: 4, id: "create:iron_sheet" }
+					type: "item"
+				}
+			]
+			title: "Flat Out"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["64CDA87BD5DE0CBD"]
+			description: ["Kelp dries into the rubber of the end times. If you have no kelp, infuse a Slimeball with Bio Fuel in a Metallurgic Infuser. Belts carry items, animals and you."]
+			id: "2A210070458262F9"
+			rewards: [
+				{
+					count: 4
+					id: "13505389E554D0AA"
+					item: "create:andesite_casing"
+					type: "item"
+				}
+				{
+					id: "5A6F9734C7FC4AD2"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "2259639F6FB1DE90"
+					item: { Count: 2, id: "create:belt_connector" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "28E3BE8F80D0CA02"
+					item: { Count: 2, id: "create:andesite_funnel" }
+					type: "item"
+				}
+			]
+			title: "Conveyor Belt Dreams"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A210070458262F9"]
+			description: ["A Mechanical Mixer over a Basin mixes metals and makes Andesite Alloy for half the price."]
+			id: "4C0BCEC3EB137EEE"
+			rewards: [
+				{
+					count: 8
+					id: "24D2B7623C87712D"
+					item: "create:zinc_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1F3286633584F964"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					id: "73F71D3CED4A0D45"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "489EA6727ED2CCA8"
+					item: "create:mechanical_mixer"
+					type: "item"
+				}
+				{
+					id: "31AF4033DEB802B7"
+					item: "create:basin"
+					type: "item"
+				}
+			]
+			title: "Stir Until Useful"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2A210070458262F9"]
+			description: ["Mechanical Drills and Saws on a moving contraption clear tunnels and forests while you stay inside where it is safe."]
+			id: "747A41DB6522800B"
+			rewards: [
+				{
+					id: "5FCE1DAAAB7DE8D0"
+					item: "create:super_glue"
+					type: "item"
+				}
+				{
+					id: "61A991692708FBDC"
+					type: "xp"
+					xp: 125
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "40B55F0AC627D123"
+					item: { Count: 2, id: "create:mechanical_drill" }
+					type: "item"
+				}
+				{
+					id: "71BC53051EAD065C"
+					item: "create:mechanical_saw"
+					type: "item"
+				}
+				{
+					id: "2408D0FC0A9F49F3"
+					item: "create:mechanical_bearing"
+					type: "item"
+				}
+			]
+			title: "Let It Dig"
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"4C0BCEC3EB137EEE"
+				"5F9FD9D630F62045"
+			]
+			description: ["Right-click a Blaze in the Otherside with an Empty Blaze Burner. It seems happier in there. Most things do."]
+			id: "266A3CD88C50F1DB"
+			rewards: [
+				{
+					count: 8
+					id: "2F6FFDE80E1A9450"
+					item: "minecraft:coal_block"
+					type: "item"
+				}
+				{
+					id: "1A261363776F85CC"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4C7EAB50BFA916D5"
+				item: "create:blaze_burner"
+				type: "item"
+			}]
+			title: "Caged Fire"
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["266A3CD88C50F1DB"]
+			description: ["Copper and zinc in a heated basin. Brass machines can count, filter and choose."]
+			id: "153A17733BFBE203"
+			rewards: [
+				{
+					count: 8
+					id: "2DE4CCB2199801BB"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+				{
+					id: "2A87086225A4C627"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "76432416C3A1BFC6"
+					item: { Count: 16, id: "create:brass_ingot" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7B806365CD862912"
+					item: { Count: 4, id: "create:brass_casing" }
+					type: "item"
+				}
+			]
+			title: "Brass Age"
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["747A41DB6522800B"]
+			description: ["An Encased Fan blowing through water washes things. Through fire it smokes them, and through lava it smelts them."]
+			id: "2B375B2C91E28035"
+			rewards: [
+				{
+					count: 32
+					id: "69DCC13CBFDA33B8"
+					item: "minecraft:gravel"
+					type: "item"
+				}
+				{
+					id: "67E1BADFF5DD10B7"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "6E90084B20704FC5"
+				item: { Count: 2, id: "create:encased_fan" }
+				type: "item"
+			}]
+			title: "Industrial Weather"
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["153A17733BFBE203"]
+			description: ["A Precision Mechanism is built on a belt, in five passes, by machines you built yourself. It fails sometimes. So did everybody else."]
+			id: "6B20AD6AEAA270AD"
+			rewards: [
+				{
+					count: 16
+					id: "6FCD2ABBA4EBA102"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "4391DA31E01053C3"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					id: "61B9D405FC42CCFA"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "72E593A2B1E3A9AF"
+					item: { Count: 2, id: "create:deployer" }
+					type: "item"
+				}
+				{
+					id: "5924D14D7B1E2ECF"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+			]
+			title: "Watchmaker"
+			x: 14.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6B20AD6AEAA270AD"]
+			description: ["The Mechanical Arm picks things up and puts them where you tell it to. It is the best company some people have had in years."]
+			id: "681ED4719611CD41"
+			rewards: [
+				{
+					id: "11DDEDC81131BC31"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+				{
+					id: "13E91931CAE9753E"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "57891C9D43D3DDB4"
+				item: "create:mechanical_arm"
+				type: "item"
+			}]
+			title: "Another Pair of Hands"
+			x: 16.0d
+			y: -1.0d
+		}
+	]
+	subtitle: ["Create: power you can see."]
+	title: "Moving Parts"
+}

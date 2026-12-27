@@ -1,0 +1,379 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "kestrel"
+	group: "22783FF3D7602C03"
+	hide_quest_details_until_startable: true
+	icon: "ad_astra:space_helmet"
+	id: "289BB8B0B7E31677"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"19C58D219020C9AE"
+				"5B47548382DC17BB"
+			]
+			description: [
+				"Kestrel was never a mast. It is a station, and Wren has been alone in it since day twelve."
+				""
+				"&eClaim this map while you are standing on the Moon.&r It can only find places in the world you are in."
+			]
+			icon: "ad_astra:moon_globe"
+			id: "35941D4FEED93CA0"
+			rewards: [
+				{
+					command: "/loot give {p} loot tnw:maps/station"
+					elevate_perms: true
+					icon: "minecraft:filled_map"
+					id: "2FE4DBA24D891955"
+					silent: true
+					title: "Map to Kestrel Station"
+					type: "command"
+				}
+				{
+					id: "1DF8A3106057F720"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2E5D2E41851E01D6"
+				title: "I am on the Moon"
+				type: "checkmark"
+			}]
+			title: "Not on the Ground"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["35941D4FEED93CA0"]
+			description: ["A white dome, a round window and a wasteland the size of a coin hanging above it."]
+			icon: "minecraft:light_blue_stained_glass"
+			id: "161DFD7A6C4ABBA6"
+			rewards: [
+				{
+					count: 2
+					id: "4C67D3C119009D2B"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "2BB55BBAAF3C3542"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "52B5B62DDF226BE2"
+				structure: "tnw:story/station"
+				title: "Reach Kestrel Station"
+				type: "structure"
+			}]
+			title: "Kestrel Station"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["161DFD7A6C4ABBA6"]
+			description: ["Six bunks and one of them slept in. The kettle is cold. There is a Tape Deck under the window with your name written on it."]
+			icon: "kubejs:tape_5"
+			id: "6A26847741816166"
+			rewards: [
+				{
+					count: 4
+					id: "69A0D51BD4821093"
+					item: "ad_astra:desh_ingot"
+					type: "item"
+				}
+				{
+					id: "6352F232517573D3"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "1A47A73088FD2C6E"
+				item: "kubejs:tape_5"
+				type: "item"
+			}]
+			title: "Tape Five: One Lander Left"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A26847741816166"]
+			description: ["Somebody else may need this place one day. Leave it with power and air: a Solar Panel, an Oxygen Distributor and a flag, so they know it was not abandoned."]
+			id: "217352BE5E1DD3B5"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1E2D094BBBBFCF40"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "751DC7151319B99B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "405239245AF960F4"
+					item: "ad_astra:solar_panel"
+					type: "item"
+				}
+				{
+					id: "35A2A636A70F14CA"
+					item: "ad_astra:oxygen_distributor"
+					type: "item"
+				}
+				{
+					id: "486314D537BF03E8"
+					item: "ad_astra:white_flag"
+					type: "item"
+				}
+			]
+			title: "Keep Her Breathing"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6A26847741816166"]
+			description: ["You are not going to another star empty-handed. Pack what the wasteland nearly killed: seeds, saplings, soil and clean water."]
+			id: "29EFF715A2325762"
+			rewards: [
+				{
+					count: 32
+					id: "190BDA1DEDECB7B0"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "1D769475F07AB4AA"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "6466300AEA349FAB"
+					item: { Count: 32, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7FE7885D52DA43F0"
+					item: { Count: 8, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "21D0E6381D091EFF"
+					item: { Count: 32, id: "minecraft:dirt" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6B2277589D0466F6"
+					item: { Count: 16, id: "pamhc2foodcore:freshwateritem" }
+					type: "item"
+				}
+			]
+			title: "Something to Bring"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"29EFF715A2325762"
+				"19BCE2E002B7EAEA"
+			]
+			description: [
+				"Clean snow, no fog and one thin line of smoke."
+				""
+				"&eClaim this map while you are standing on Glacio.&r"
+			]
+			icon: "ad_astra:glacio_globe"
+			id: "4F4F1946A96FC420"
+			rewards: [
+				{
+					command: "/loot give {p} loot tnw:maps/camp"
+					elevate_perms: true
+					icon: "minecraft:filled_map"
+					id: "2AB6D065EE5A0B6C"
+					silent: true
+					title: "Map to Wren's Fire"
+					type: "command"
+				}
+				{
+					id: "2F79C7C49E3AB415"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "457F70248DF6BE2D"
+				title: "I am on Glacio"
+				type: "checkmark"
+			}]
+			title: "Follow the Smoke"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["19BCE2E002B7EAEA"]
+			description: ["A cabin, a field of wheat and two seats by the fire. One of them has been empty for a while."]
+			icon: "minecraft:campfire"
+			id: "26AC9E43740953FB"
+			rewards: [
+				{
+					id: "3397338DA56CD1C4"
+					item: "minecraft:cake"
+					type: "item"
+				}
+				{
+					id: "2BBD0D4743DC6BA9"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "55B3EE4E968155A6"
+				structure: "tnw:story/camp"
+				title: "Reach the camp"
+				type: "structure"
+			}]
+			title: "Wren's Fire"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["26AC9E43740953FB"]
+			description: ["You know the voice. You have never seen the face. Say hello."]
+			icon: "kubejs:wren_photo"
+			id: "480284E57835729B"
+			rewards: [
+				{
+					id: "109AEE6E0075C43D"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "1C4FA24F642C4045"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "3612C5A502DA8550"
+				item: "kubejs:wren_photo"
+				type: "item"
+			}]
+			title: "Hello"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["480284E57835729B"]
+			description: ["Everything on Earth had to be fought for. Here you just have to plant it and wait."]
+			id: "1E19E558F267AAD2"
+			optional: true
+			rewards: [
+				{
+					id: "55FDCCD867FE21BE"
+					item: "minecraft:diamond_hoe"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "2EF7C07AF988C28D"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "79BB1F5D0BBBF9C2"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 64L
+					id: "3AC43B1E97F58A0D"
+					item: { Count: 64, id: "minecraft:wheat" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "2B09BBB3832CDB86"
+					item: { Count: 16, id: "minecraft:bread" }
+					type: "item"
+				}
+				{
+					id: "2861739AEDB210A7"
+					item: "minecraft:cake"
+					type: "item"
+				}
+			]
+			title: "First Harvest"
+			x: 14.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["480284E57835729B"]
+			description: [
+				"Relay one. Relay two. Relay four."
+				""
+				"Wren reads the call signs one more time, out loud, at ten past four. Then hands you the microphone."
+			]
+			icon: "kubejs:field_radio"
+			id: "24E3BE8A6272DA8F"
+			rewards: [
+				{
+					id: "2ED60BFD142D9F73"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5740AB34EA5E8615"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3434A62CDE5365CE"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "772B4D019EC1C297"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "26BA8CEF0C6D13AE"
+				title: "This is Kestrel, signing off"
+				type: "checkmark"
+			}]
+			title: "End of Broadcast"
+			x: 14.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Act Three"]
+	title: "Kestrel"
+}
