@@ -10,15 +10,16 @@ Minecraft 1.20.1, Forge 47.4.1. Mod files are not stored here. The CurseForge ap
 
 ## What is where
 
-- `overrides/config/checklist/tasks.txt`: the survivor's diary task book (days 1 and 2 so far)
+- `overrides/config/checklist/tasks.txt`: the survivor's diary task book (days 1 to 3 so far)
 - `overrides/kubejs/`: recipes, loot, radiation and Otherside scripts
-- `overrides/config/ftbquests/`: the FTB Quests chapters (84 quests with rewards), shown beside the diary
+- `overrides/config/ftbquests/`: the FTB Quests chapters (93 quests with rewards), shown beside the diary
 - `mods.json`: the file name of every mod, and whether the server needs it
+- `overrides/config/bhmenu-client.toml`: the BisectHosting entry on the multiplayer screen. `pack_id` is the pack's number at BisectHosting, and `partner_id` must be filled in for orders to be credited.
 - `server/`: start files and readme for the server pack
-- `overrides/customadvancements/`: an earlier copy of the quests as advancements. That mod is not in the current mod list either.
+- `overrides/customadvancements/`: an earlier copy of the quests as advancements. That mod is not in the pack, so `build-pack.py` leaves the folder out of the zip.
 
 After changing anything, run `python build-pack.py` to rebuild the zip.
 
 ## Server pack
 
-Run `python build-server-pack.py` to build the server zip (about 490 MB, so it is not stored here). It leaves out the 15 mods that only do something in the game client. When a mod is added or updated in `manifest.json`, update `mods.json` too. Upload the zip on CurseForge as the server pack of the matching client file.
+Run `python build-server-pack.py` to build the server zip (about 490 MB, so it is not stored here). It leaves out the 16 mods that only do something in the game client. When a mod is added or updated in `manifest.json`, update `mods.json` too. Upload the zip on CurseForge as the server pack of the matching client file.

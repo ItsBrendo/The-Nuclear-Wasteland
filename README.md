@@ -11,7 +11,7 @@
 <p align="center">
   <strong>Version 1.0 is now available for testing!</strong> Complete this
   <a href="https://docs.google.com/forms/d/e/1FAIpQLSca91S_Kffz6Ukn3ASg1h1l06lVpBTQ80Gq5L-r6MNwx9ohww/viewform?usp=sharing&ouid=106481274991520650818">form</a>
-  to gain access. Version 1.0 is releasing within the next 2 weeks.
+  to gain access. Version 1.0 is in final testing.
 </p>
 
 ---

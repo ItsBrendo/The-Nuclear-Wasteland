@@ -73,6 +73,11 @@
 					item: "pamhc2foodextended:vegemiteontoastitem"
 					type: "item"
 				}
+				{
+					id: "5459A2E44908553B"
+					type: "xp"
+					xp: 10
+				}
 			]
 			tasks: [{
 				biome: "biomesoplenty:wasteland"

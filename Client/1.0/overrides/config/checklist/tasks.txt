@@ -27,3 +27,13 @@ Craft a Stone Sword and basic armour
 Explore nearby ruins for loot and supplies
 Find or craft a bed to set your spawn point
 Craft a Chest to store your items safely
+===
+#Day 3
+#Woke up weak. Hungry an hour after eating.\nThe water, the dust, the fog itself.\nIt all adds up.\n \nThe old bunker signs called it a dose.\nYou do not feel it until it is most of the way to killing you.\n \nStanding still means dying. So does staying outside too long.
+===
+#Hold Off the Radiation
+Eat raw meat, golden food or Vegemite on Toast to take a little off the dose
+Save RadAway for when the weakness starts
+Craft a Dosimeter to see the number
+Build a full Hazmat Suit to block most of it
+Open the quest book and work through Half-Life

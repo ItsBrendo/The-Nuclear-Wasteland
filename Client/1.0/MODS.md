@@ -1,4 +1,4 @@
-# Mods in 1.0 (153)
+# Mods in 1.0 (154)
 
 Installed automatically from `manifest.json` when the pack is imported.
 
@@ -22,6 +22,7 @@ Installed automatically from `manifest.json` when the pack is imported.
 - Better Tag NBT Tips (`Better Tags-1.20.1-1.4.jar`)
 - Biome Music[Forge/Fabric] (`biomemusic-1.20.1-3.5.jar`)
 - Biomes O' Plenty (`BiomesOPlenty-1.20.1-18.0.0.592.jar`)
+- BisectHosting Server Integration Menu [FORGE] (`BHMenu-Forge-1.20.1-2.4.4.jar`)
 - Bookshelf (`Bookshelf-Forge-1.20.1-20.2.15.jar`)
 - Bot's Lib (`bots_lib-4.1.1.jar`)
 - Botarium (`botarium-forge-1.20.1-2.3.4.jar`)

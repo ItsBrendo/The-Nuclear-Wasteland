@@ -1,0 +1,301 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "half_life"
+	group: ""
+	hide_quest_details_until_startable: true
+	icon: "nuclearcraft:hazmat_mask"
+	id: "76187899378B211D"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["702E9F11A3CD73E8"]
+			description: [
+				"The fog is only the part you can see. Every minute on the surface adds to your radiation dose, and nothing in your pack will tell you. Weakness and hunger come first, after most of an hour. Stay out for a few hours without treatment and the dose will kill you."
+				""
+				"Raw meat, golden food and Vegemite on Toast each take a little off. RadAway takes off half of a lethal dose. Leaving the Overworld stops the dose rising."
+			]
+			id: "1594DD4F8670B371"
+			rewards: [
+				{
+					id: "5C4726197A08B9C7"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6328079EDA1B5586"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "7B2D9D76386084AA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [{
+				id: "168F78198A0ABA9A"
+				title: "I understand the risk"
+				type: "checkmark"
+			}]
+			title: "The Invisible Enemy"
+			x: -6.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1594DD4F8670B371"]
+			description: ["Lead stops what lungs and leather cannot. Press iron, graphite and lead into Light Shielding. A full suit needs sixteen."]
+			id: "51D2A7BA57AF4973"
+			rewards: [
+				{
+					count: 8
+					id: "563C6D297FD9F26F"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "5D65CCB9E63693DF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "2E55E8F06FD2E8DE"
+				item: { Count: 16, id: "nuclearcraft:light" }
+				type: "item"
+			}]
+			title: "Dead Weight"
+			x: -4.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1594DD4F8670B371"]
+			description: ["Old factories made plastic by the tonne. You only need enough for one suit. Build a Manufactory and give it power."]
+			id: "123EF131105BA524"
+			rewards: [
+				{
+					count: 16
+					id: "7713B58889FA709E"
+					item: "minecraft:sugar_cane"
+					type: "item"
+				}
+				{
+					id: "775C147F7E177F62"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				id: "288BB60926E06BF8"
+				item: "nuclearcraft:manufactory"
+				type: "item"
+			}]
+			title: "Grind It Down"
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["123EF131105BA524"]
+			description: ["Sugar Cane goes in, Bioplastic comes out. Break Desert Grass and Dead Grass if you still need cane to plant."]
+			id: "4BFE7E7883ABE8D5"
+			rewards: [
+				{
+					count: 4
+					id: "5B551C2C4A87A16A"
+					item: "minecraft:string"
+					type: "item"
+				}
+				{
+					id: "5F1A10C8E011F53B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "1278D10FE0A6835F"
+				item: { Count: 8, id: "nuclearcraft:bioplastic" }
+				type: "item"
+			}]
+			title: "Living Plastic"
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4BFE7E7883ABE8D5"]
+			description: ["You cannot fight what you cannot measure. Turn a raw porkchop into Gelatin in the Manufactory, then build a Dosimeter and watch the number climb."]
+			id: "16B2D43A7AC1D748"
+			rewards: [
+				{
+					count: 4
+					id: "134E2B7A128E0939"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "3398E688402B22AE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "2D9646F1158CC686"
+				item: "nuclearcraft:dosimeter"
+				type: "item"
+			}]
+			title: "Know Your Dose"
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"51D2A7BA57AF4973"
+				"4BFE7E7883ABE8D5"
+			]
+			description: ["Leather, wool, plastic and lead. It is hot, heavy and ugly, and it keeps out about 70% of the radiation. Wear all four pieces."]
+			id: "21C7443421E3B67C"
+			rewards: [
+				{
+					count: 2
+					id: "16412728D3D7C704"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "4181CAB7A0D60898"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "708940BDC9FD3756"
+					item: "nuclearcraft:hazmat_mask"
+					type: "item"
+				}
+				{
+					id: "771D2465C4F2E207"
+					item: "nuclearcraft:hazmat_chest"
+					type: "item"
+				}
+				{
+					id: "2B1C66241CD98DB0"
+					item: "nuclearcraft:hazmat_pants"
+					type: "item"
+				}
+				{
+					id: "5993AFF66A79186A"
+					item: "nuclearcraft:hazmat_boots"
+					type: "item"
+				}
+			]
+			title: "Sealed In"
+			x: -0.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4BFE7E7883ABE8D5"]
+			description: ["The suit slows the dose. RadAway removes it. Glowing Mushrooms and ethanol make the fluid in a Fluid Enricher, then a Fluid Infuser puts it into Bioplastic."]
+			id: "51B68DEBE2C66EF6"
+			rewards: [
+				{
+					count: 2
+					id: "1F40D32DD4A21FAA"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "66A7FC98AB1A3285"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "4EA1C244E4DCB514"
+				item: { Count: 4, id: "nuclearcraft:radaway" }
+				type: "item"
+			}]
+			title: "Flush It Out"
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["21C7443421E3B67C"]
+			description: ["The last suit you will need on this planet. A full HEV Suit blocks the radiation and slowly cleans out the dose you already carry. Charge it, and falls and fire stop mattering too."]
+			id: "6EBE9B4F6452344F"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "2BFC6A49871912FB"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "57B2BA62FF5C35E0"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "3FDB795966A68CD8"
+					item: "nuclearcraft:hev_helmet"
+					type: "item"
+				}
+				{
+					id: "46D9BFCCF46A3608"
+					item: "nuclearcraft:hev_chest"
+					type: "item"
+				}
+				{
+					id: "41EC3C166AECED8A"
+					item: "nuclearcraft:hev_pants"
+					type: "item"
+				}
+				{
+					id: "346125F5F92D5179"
+					item: "nuclearcraft:hev_boots"
+					type: "item"
+				}
+			]
+			title: "Hazardous Environment"
+			x: 1.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"21C7443421E3B67C"
+				"51B68DEBE2C66EF6"
+			]
+			description: ["You have completed all currently available quests for this chapter. It is recommended you start the \"&oFragments Of Control&r\" chapter next."]
+			id: "6E0CE76E882253CA"
+			rewards: [
+				{
+					count: 2
+					id: "67B815BE4C2C55E2"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "769BF108AD2F3926"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "5409D18456A37775"
+				title: "Complete Chapter"
+				type: "checkmark"
+			}]
+			title: "Chapter Complete"
+			x: 1.5d
+			y: -4.0d
+		}
+	]
+	title: "Half-Life"
+}

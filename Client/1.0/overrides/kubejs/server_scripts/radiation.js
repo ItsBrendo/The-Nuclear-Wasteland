@@ -245,3 +245,35 @@ PlayerEvents.tick(event => {
     player.potionEffects.add('minecraft:fire_resistance', 60, 0, false, false);
   }
 });
+
+
+// Wasteland Radiation dose. The lethal dose is 500,000,000.
+const $PlayerRadiationProvider = Java.loadClass('igentuman.nc.radiation.data.PlayerRadiationProvider');
+const HEV_SUIT = {
+  head: 'nuclearcraft:hev_helmet',
+  chest: 'nuclearcraft:hev_chest',
+  legs: 'nuclearcraft:hev_pants',
+  feet: 'nuclearcraft:hev_boots'
+};
+const HEV_CLEANSE_PER_SECOND = 100000;
+const DEATH_DOSE = 499000000;
+
+PlayerEvents.tick(event => {
+  let player = event.player;
+  if (player.level.isClientSide() || player.age % 20 !== 0 || !player.isAlive()) return;
+  let dose = player.getCapability($PlayerRadiationProvider.PLAYER_RADIATION).orElse(null);
+  if (!dose) return;
+
+  // NuclearCraft kills from a background thread, which can break the Corpse mod.
+  // Do it here just before that happens.
+  if (dose.getRadiation() >= DEATH_DOSE && !player.isCreative() && !player.isSpectator()) {
+    player.server.runCommandSilent(`damage ${player.uuid} 10000 nuclearcraft:radiation`);
+    return;
+  }
+
+  // A full HEV suit slowly cleans the wearer, charged or not
+  for (let slot in HEV_SUIT) {
+    if (player.getItemBySlot(slot).id != HEV_SUIT[slot]) return;
+  }
+  dose.setRadiation(Math.max(0, dose.getRadiation() - HEV_CLEANSE_PER_SECOND));
+});

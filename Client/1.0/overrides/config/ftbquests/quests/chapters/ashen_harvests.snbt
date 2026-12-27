@@ -6,7 +6,7 @@
 	group: ""
 	hide_quest_details_until_startable: true
 	id: "228FBB5BD2758611"
-	order_index: 5
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{
