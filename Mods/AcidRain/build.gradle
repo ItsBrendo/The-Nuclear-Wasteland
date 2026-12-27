@@ -1,0 +1,55 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+    id 'org.spongepowered.mixin' version '0.7.38'
+}
+
+group = 'com.itsbrendo.acidrain'
+version = "${minecraft_version}-${mod_version}"
+base { archivesName = 'acidrain-forge' }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: minecraft_version
+    copyIdeResources = true
+    runs {
+        configureEach {
+            property 'forge.logging.console.level', 'info'
+            mods { acidrain { source sourceSets.main } }
+        }
+        client {
+            workingDirectory project.file('run/client')
+            if (project.hasProperty('joinServer')) args '--quickPlayMultiplayer', project.joinServer, '--username', 'Tester', '--width', '1280', '--height', '720'
+        }
+        server {
+            workingDirectory project.file('run/server')
+            args '--nogui'
+        }
+    }
+}
+
+mixin {
+    add sourceSets.main, 'acidrain.refmap.json'
+    config 'acidrain.mixins.json'
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+}
+
+processResources {
+    inputs.property 'mod_version', mod_version
+    filesMatching('META-INF/mods.toml') { expand mod_version: mod_version }
+}
+
+jar {
+    from('LICENSE')
+    manifest {
+        attributes('Specification-Title': 'acidrain', 'Implementation-Title': 'Acid Rain',
+                'Implementation-Version': mod_version, 'Implementation-Vendor': 'ItsBrendo')
+    }
+    finalizedBy 'reobfJar'
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

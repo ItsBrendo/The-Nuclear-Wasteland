@@ -1,0 +1,14 @@
+{
+  "values": [
+    "minecraft:iron_golem",
+    "minecraft:snow_golem",
+    "minecraft:skeleton_horse",
+    "minecraft:slime",
+    "minecraft:magma_cube",
+    "minecraft:wither",
+    "minecraft:ender_dragon",
+    "minecraft:warden",
+    "minecraft:allay",
+    "minecraft:vex"
+  ]
+}

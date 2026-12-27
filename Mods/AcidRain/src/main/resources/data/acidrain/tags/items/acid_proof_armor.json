@@ -1,0 +1,116 @@
+{
+  "values": [
+    {
+      "id": "nuclearcraft:hazmat_mask",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:hazmat_chest",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:hazmat_pants",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:hazmat_boots",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:hev_helmet",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:hev_chest",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:hev_pants",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:hev_boots",
+      "required": false
+    },
+    {
+      "id": "mekanism:hazmat_mask",
+      "required": false
+    },
+    {
+      "id": "mekanism:hazmat_gown",
+      "required": false
+    },
+    {
+      "id": "mekanism:hazmat_pants",
+      "required": false
+    },
+    {
+      "id": "mekanism:hazmat_boots",
+      "required": false
+    },
+    {
+      "id": "mekanism:mekasuit_helmet",
+      "required": false
+    },
+    {
+      "id": "mekanism:mekasuit_bodyarmor",
+      "required": false
+    },
+    {
+      "id": "mekanism:mekasuit_pants",
+      "required": false
+    },
+    {
+      "id": "mekanism:mekasuit_boots",
+      "required": false
+    },
+    {
+      "id": "ad_astra:space_helmet",
+      "required": false
+    },
+    {
+      "id": "ad_astra:space_suit",
+      "required": false
+    },
+    {
+      "id": "ad_astra:space_pants",
+      "required": false
+    },
+    {
+      "id": "ad_astra:space_boots",
+      "required": false
+    },
+    {
+      "id": "ad_astra:netherite_space_helmet",
+      "required": false
+    },
+    {
+      "id": "ad_astra:netherite_space_suit",
+      "required": false
+    },
+    {
+      "id": "ad_astra:netherite_space_pants",
+      "required": false
+    },
+    {
+      "id": "ad_astra:netherite_space_boots",
+      "required": false
+    },
+    {
+      "id": "ad_astra:jet_suit_helmet",
+      "required": false
+    },
+    {
+      "id": "ad_astra:jet_suit",
+      "required": false
+    },
+    {
+      "id": "ad_astra:jet_suit_pants",
+      "required": false
+    },
+    {
+      "id": "ad_astra:jet_suit_boots",
+      "required": false
+    }
+  ]
+}
