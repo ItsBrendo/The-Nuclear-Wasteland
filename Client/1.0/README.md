@@ -14,7 +14,7 @@ Minecraft 1.20.1, Forge 47.4.1. Mod files are not stored here. The CurseForge ap
 - `overrides/kubejs/`: recipes, loot, radiation and Otherside scripts
 - `overrides/config/ftbquests/`: the FTB Quests chapters (93 quests with rewards), shown beside the diary
 - `mods.json`: the file name of every mod, and whether the server needs it
-- `overrides/config/bhmenu-client.toml`: the BisectHosting entry on the multiplayer screen. `pack_id` is the pack's number at BisectHosting, and `partner_id` must be filled in for orders to be credited.
+- `overrides/config/bhmenu-client.toml`: the BisectHosting entry on the multiplayer screen. `pack_id` is the pack's number at BisectHosting, and `partner_id` is the partner number that orders are credited to.
 - `server/`: start files and readme for the server pack
 - `overrides/customadvancements/`: an earlier copy of the quests as advancements. That mod is not in the pack, so `build-pack.py` leaves the folder out of the zip.
 
