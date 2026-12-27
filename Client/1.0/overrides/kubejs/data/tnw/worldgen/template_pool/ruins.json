@@ -7,7 +7,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/applesapling",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -16,7 +16,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/appletree",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -25,7 +25,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/bushes",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -34,7 +34,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/cactus",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -43,7 +43,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/clay",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -52,7 +52,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/deadbushpatch",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -61,7 +61,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/deadcamp",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -70,7 +70,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/deadhousesmall",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -79,7 +79,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/deadtree",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -88,7 +88,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/deathwarning",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -97,7 +97,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/dinobone",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -106,7 +106,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/dirtpatch",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -115,7 +115,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/freedomsign",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -124,7 +124,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/garbagepile2",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -133,7 +133,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/garbagepile3",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -142,7 +142,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/garbagepile4x4",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -151,7 +151,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/glowingmushroomstonespike",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -160,7 +160,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/quartzstack",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -169,7 +169,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/shoppingcart",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -178,7 +178,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/skeleritual",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -187,7 +187,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/trappedradaway",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     },
@@ -196,7 +196,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "tnw:ruins/vegemite",
-        "processors": "minecraft:empty",
+        "processors": "tnw:dry_land_only",
         "projection": "rigid"
       }
     }
