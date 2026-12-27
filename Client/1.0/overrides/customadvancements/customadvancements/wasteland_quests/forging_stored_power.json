@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/forging_heat_for_hope",
+  "display": {
+    "icon": {
+      "item": "mekanism:basic_energy_cube"
+    },
+    "title": {
+      "text": "Stored Power"
+    },
+    "description": {
+      "text": "Craft a Basic Energy Cube for storage."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 4,
+    "y": -6.0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism:basic_energy_cube"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

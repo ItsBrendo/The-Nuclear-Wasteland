@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/forging_refined_foundation",
+  "display": {
+    "icon": {
+      "item": "mekanism:ingot_steel"
+    },
+    "title": {
+      "text": "Forged Strength"
+    },
+    "description": {
+      "text": "Produce steel ingots."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 10,
+    "y": -6.0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism:ingot_steel"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

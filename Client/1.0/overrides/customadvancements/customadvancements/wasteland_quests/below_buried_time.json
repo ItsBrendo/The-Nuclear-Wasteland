@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/perimeter_automated_defense",
+  "display": {
+    "icon": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "title": {
+      "text": "Buried Time"
+    },
+    "description": {
+      "text": "Forge your first netherite ingot."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 18,
+    "y": 0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:netherite_ingot"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

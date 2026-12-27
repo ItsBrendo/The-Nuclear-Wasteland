@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/forging_solar_ascension",
+  "display": {
+    "icon": {
+      "item": "ad_astra:nasa_workbench"
+    },
+    "title": {
+      "text": "Blueprints of Hope"
+    },
+    "description": {
+      "text": "Obtain the NASA Workbench."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 24,
+    "y": 2
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ad_astra:nasa_workbench"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

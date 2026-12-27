@@ -1,0 +1,42 @@
+{
+  "parent": "customadvancements:wasteland_quests/ashen_roots_of_survival_proxy",
+  "display": {
+    "icon": {
+      "item": "minecraft:cooked_beef"
+    },
+    "title": {
+      "text": "Flickering Hope"
+    },
+    "description": {
+      "text": "Cook food on a campfire and survive."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": -16.0,
+    "y": 5
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:cooked_beef"
+            ],
+            "count": {
+              "min": 4
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

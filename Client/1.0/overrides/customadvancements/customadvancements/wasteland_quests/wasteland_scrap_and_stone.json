@@ -1,0 +1,42 @@
+{
+  "parent": "customadvancements:wasteland_quests/wasteland_ashes_and_echoes",
+  "display": {
+    "icon": {
+      "item": "minecraft:cobblestone"
+    },
+    "title": {
+      "text": "Scrap and Stone"
+    },
+    "description": {
+      "text": "The old world may be dust, but stone endures. Break through the cracked earth and gather cobblestone."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": -14.0,
+    "y": 0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:cobblestone"
+            ],
+            "count": {
+              "min": 32
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

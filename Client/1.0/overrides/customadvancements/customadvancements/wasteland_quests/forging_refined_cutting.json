@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/forging_core_frame",
+  "display": {
+    "icon": {
+      "item": "mekanism:precision_sawmill"
+    },
+    "title": {
+      "text": "Refined Cutting"
+    },
+    "description": {
+      "text": "Craft a Precision Sawmill."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 14,
+    "y": -8.0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism:precision_sawmill"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

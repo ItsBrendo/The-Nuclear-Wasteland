@@ -1,0 +1,33 @@
+{
+  "parent": "customadvancements:wasteland_quests/below_untitled_heart_of_the_deep",
+  "display": {
+    "icon": {
+      "item": "minecraft:nether_star"
+    },
+    "title": {
+      "text": "Through the Silence"
+    },
+    "description": {
+      "text": "Enter the Otherside dimension."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 24,
+    "y": 0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "deeperdarker:otherside"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

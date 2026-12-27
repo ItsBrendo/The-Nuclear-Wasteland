@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/forging_core_component",
+  "display": {
+    "icon": {
+      "item": "mekanism:energy_tablet"
+    },
+    "title": {
+      "text": "Power in Your Hands"
+    },
+    "description": {
+      "text": "Craft an Energy Tablet."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 16,
+    "y": -6.0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism:energy_tablet"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

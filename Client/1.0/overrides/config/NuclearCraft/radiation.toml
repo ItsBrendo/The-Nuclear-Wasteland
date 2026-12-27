@@ -1,0 +1,39 @@
+
+#Settings for Radiation
+[radiation]
+	#If radiation is enabled.
+	enabled = true
+	#General background radiation everywhere (pRad).
+	#Total radiation = background_radiation + dimension_radiation + chunk_radiation + in-game exposure
+	#Range: 0 ~ 10000
+	background_radiation = 10
+	#How fast contamination decays (pRad/s).
+	#Range: 1000 ~ 10000
+	decay_speed = 1000
+	#How fast contamination decays in player's body (uRad/s).
+	#Range: 1 ~ 5000
+	decay_speed_for_player = 5
+	#Rate at which player gets radiation dose.
+	#Range: 0.0 ~ 5.0
+	gain_speed_for_player = 0.5
+	#List of items what cleans player radiation when used (pRad). Format: item_id|radiation
+	radiation_removal_items = ["nuclearcraft:radaway|2000000000", "pamhc2foodcore:freshmilkitem|50000000", "minecraft:chicken|100000000", "minecraft:beef|100000000", "minecraft:porkchop|100000000", "minecraft:rotten_flesh|100000000", "minecraft:spider_eye|100000000", "rats:contaminated_food|100000000", "minecraft:golden_carrot|200000000", "minecraft:golden_apple|200000000", "pamhc2foodextended:vegemiteontoastitem|200000000", "minecraft:enchanted_golden_apple|300000000"]
+	#List of items what have radiation (pRad). Format: item_id|radiation
+	items_radiation = ["nuclearcraft:spaxelhoe_thorium|2000", "mekanism:pellet_polonium|500000", "mekanism:pellet_plutonium|300000", "mekanism:reprocessed_fissile_fragment|200000"]
+	#List of armor items and default shielding lvl. Format: item_id|radiation
+	armor_shielding = ["nuclearcraft:hazmat_mask|8", "nuclearcraft:hazmat_chest|12", "nuclearcraft:hazmat_pants|12", "nuclearcraft:hazmat_boots|8", "nuclearcraft:hev_helmet|15", "nuclearcraft:hev_chest|20", "nuclearcraft:hev_pants|20", "nuclearcraft:hev_boots|15"]
+	#Natural radiation per biome: uRad
+	#Format: biome_id|radiation
+	biome_radiation = []
+	#Natural radiation per dimension: uRad
+	#Format: dim_id|radiation
+	dimension_radiation = ["minecraft:overworld|400"]
+	#Interval between radiation updates in ticks. 20 ticks = 1 second.
+	#Bigger interval - less lag, but less accurate radiation decay.
+	#Range: 2 ~ 1000
+	update_interval = 40
+	#NC radiation sources will generate mekanism radiation and wise-versa.
+	#You can disable mekanism radiation, but radiation sources in mekanism still will generate NC radiation.
+	#You can disable NC radiation, but NC radiation sources still will generate mekanism radiation.
+	mekanism_radiation_integration = false
+

@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/exodus_piece_by_piece",
+  "display": {
+    "icon": {
+      "item": "ad_astra:tier_1_rocket"
+    },
+    "title": {
+      "text": "Ignite the Sky"
+    },
+    "description": {
+      "text": "Build a tier 1 rocket."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 28,
+    "y": 2
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ad_astra:tier_1_rocket"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

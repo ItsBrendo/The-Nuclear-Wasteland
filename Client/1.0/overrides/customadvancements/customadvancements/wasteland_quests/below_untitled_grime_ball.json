@@ -1,0 +1,42 @@
+{
+  "parent": "customadvancements:wasteland_quests/below_through_the_silence",
+  "display": {
+    "icon": {
+      "item": "deeperdarker:grime_ball"
+    },
+    "title": {
+      "text": "Untitled Quest (Grime Ball)"
+    },
+    "description": {
+      "text": "Collect 64 Grime Balls."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 26,
+    "y": 0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "deeperdarker:grime_ball"
+            ],
+            "count": {
+              "min": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

@@ -1,0 +1,410 @@
+[
+  {
+    "phase": "after_day_1",
+    "mob": "minecraft:husk",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 12,
+      "maximum": 24
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 75,
+      "minheight": 60,
+      "maxthis": 50
+    }
+  },
+  {
+    "phase": "after_day_1",
+    "mob": "monsterplus:glow_skeleton",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 12,
+      "maximum": 24
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 75,
+      "minheight": 60,
+      "maxthis": 50
+    }
+  },
+  {
+    "phase": "after_day_1",
+    "mob": "minecraft:cave_spider",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 12,
+      "maximum": 24
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 75,
+      "minheight": 60,
+      "maxthis": 50
+    }
+  },
+  {
+    "phase": "after_day_1",
+    "mob": "mutantmonsters:spider_pig",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 1,
+      "maximum": 1
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 75,
+      "minheight": 60,
+      "maxthis": 3
+    }
+  },
+  {
+    "phase": "after_day_1",
+    "mob": "mutantmonsters:mutant_skeleton",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 1,
+      "maximum": 1
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 75,
+      "minheight": 60,
+      "maxthis": 1
+    }
+  },
+  {
+    "phase": "after_day_1",
+    "mob": "mutantmonsters:mutant_enderman",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 1,
+      "maximum": 1
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 75,
+      "minheight": 60,
+      "maxthis": 1
+    }
+  },
+  {
+    "phase": "after_day_1",
+    "mob": "minecraft:stray",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 12,
+      "maximum": 24
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 75,
+      "minheight": 60,
+      "maxthis": 50
+    }
+  },
+  {
+    "phase": "after_day_1",
+    "mob": "minecraft:zombie_villager",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 12,
+      "maximum": 24
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 75,
+      "minheight": 60,
+      "maxthis": 50
+    }
+  },
+  {
+    "phase": "after_day_1",
+    "mob": ["monsterplus:opalescent_eye"],
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 1,
+      "maximum": 3
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "minheight": 70,
+      "mindist": 50,
+      "maxthis": 6
+    }
+  },
+  {
+    "mob": "minecraft:mooshroom",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 1,
+      "maximum": 1
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 100,
+      "minheight": 60,
+      "maxthis": 25
+    }
+  },
+  {
+    "mob": "resourcechickens:chicken",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 1,
+      "maximum": 1
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 100,
+      "minheight": 60,
+      "maxthis": 25
+    }
+  },
+  {
+    "mob": "minecraft:slime",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 2,
+      "maximum": 4
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxthis": 25
+    }
+  },
+  {
+    "mob": "minecraft:bat",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 12,
+      "maximum": 24
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 50,
+      "maxheight": 59,
+      "maxthis": 150
+    }
+  },
+  {
+    "mob": "rats:rat",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 12,
+      "maximum": 24
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 50,
+      "maxthis": 150
+    }
+  },
+  {
+    "mob": ["minecraft:glow_squid", "minecraft:tadpole"],
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 24,
+      "maximum": 48
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld", 
+      "inwater": true,
+      "mindist": 0
+    }
+  },
+  {
+    "mob": ["monsterplus:glow_skeleton", "minecraft:stray", "minecraft:cave_spider"],
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 12,
+      "maximum": 24
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 15,
+      "maxheight": 49,
+      "minheight": -100,
+      "maxthis": 150
+    }
+  },
+  {
+    "mob": ["minecraft:enderman"],
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 12,
+      "maximum": 24
+    },
+    "conditions": {
+      "dimension": "deeperdarker:otherside",
+      "mindist": 15,
+      "maxthis": 50
+    }
+  },
+  {
+    "mob": ["minecraft:blaze", "minecraft:magma_cube", "minecraft:piglin", "minecraft:wither_skeleton"],
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 12,
+      "maximum": 24
+    },
+    "conditions": {
+      "dimension": "deeperdarker:otherside",
+      "mindist": 15,
+      "maxthis": 100
+    }
+  },
+  {
+    "mob": ["minecraft:hoglin"],
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 1,
+      "maximum": 2
+    },
+    "conditions": {
+      "dimension": "deeperdarker:otherside",
+      "mindist": 15,
+      "maxthis": 2
+    }
+  },
+  {
+    "mob": ["deeperdarker:shattered", "deeperdarker:sculk_snapper"],
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 12,
+      "maximum": 24
+    },
+    "conditions": {
+      "dimension": "deeperdarker:otherside",
+      "mindist": 15,
+      "maxthis": 50
+    }
+  },
+  {
+    "phase": "after_day_1",
+    "mob": "quark:forgotten",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 1,
+      "maximum": 3
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "minheight": 60,
+      "mindist": 50,
+      "maxthis": 3
+    }
+  },
+  {
+    "mob": [
+      "resourcechickens:clay",
+      "resourcechickens:chicken",
+      "resourcechickens:cacti",
+      "resourcechickens:bone",
+      "resourcechickens:blaze",
+      "resourcechickens:xp",
+      "resourcechickens:water",
+      "resourcechickens:spider",
+      "resourcechickens:soulsand",
+      "resourcechickens:snowman",
+      "resourcechickens:slime",
+      "resourcechickens:sand",
+      "resourcechickens:redstone",
+      "resourcechickens:quartz",
+      "resourcechickens:pshard",
+      "resourcechickens:pcrystal",
+      "resourcechickens:obsidian",
+      "resourcechickens:netherwart",
+      "resourcechickens:netherite",
+      "resourcechickens:magma",
+      "resourcechickens:log",
+      "resourcechickens:leather",
+      "resourcechickens:lava",
+      "resourcechickens:lapis",
+      "resourcechickens:iron",
+      "resourcechickens:honey",
+      "resourcechickens:glass",
+      "resourcechickens:ghast",
+      "resourcechickens:flint",
+      "resourcechickens:enderman",
+      "resourcechickens:emerald",
+      "resourcechickens:dye_yellow",
+      "resourcechickens:dye_white",
+      "resourcechickens:dye_red",
+      "resourcechickens:dye_purple",
+      "resourcechickens:dye_pink",
+      "resourcechickens:dye_orange",
+      "resourcechickens:dye_magenta",
+      "resourcechickens:dye_lime",
+      "resourcechickens:dye_light_gray",
+      "resourcechickens:dye_light_blue",
+      "resourcechickens:dye_green",
+      "resourcechickens:dye_gray",
+      "resourcechickens:dye_cyan",
+      "resourcechickens:dye_brown",
+      "resourcechickens:dye_blue",
+      "resourcechickens:dye_black",
+      "resourcechickens:duck_mallard",
+      "resourcechickens:duck",
+      "resourcechickens:dirt",
+      "resourcechickens:diamond",
+      "resourcechickens:creeper",
+      "resourcechickens:copper",
+      "resourcechickens:cobblestone",
+      "resourcechickens:coal",
+      "resourcechickens:zinc",
+      "resourcechickens:yellorite",
+      "resourcechickens:uranium",
+      "resourcechickens:uraninite",
+      "resourcechickens:tin",
+      "resourcechickens:terrasteel",
+      "resourcechickens:silver",
+      "resourcechickens:silicon",
+      "resourcechickens:signalum",
+      "resourcechickens:quartz_enriched_iron",
+      "resourcechickens:osmium",
+      "resourcechickens:nickel",
+      "resourcechickens:manasteel",
+      "resourcechickens:lead",
+      "resourcechickens:inferium",
+      "resourcechickens:energy",
+      "resourcechickens:enderium",
+      "resourcechickens:elementium",
+      "resourcechickens:dust",
+      "resourcechickens:draconium_awakened",
+      "resourcechickens:draconium",
+      "resourcechickens:aluminium",
+      "resourcechickens:ae_quartz",
+      "resourcechickens:ae_charged_quartz"
+    ],
+    "persecond": 0.5,
+    "attempts": 20,
+    "conditions": {
+      "dimension": "aether:the_aether",
+      "norestrictions": "true",
+      "minheight": 30
+    }
+  }
+]

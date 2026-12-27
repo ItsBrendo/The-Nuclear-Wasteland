@@ -1,0 +1,1 @@
+Platform.mods.kubejs.name = 'The Nuclear Wasteland'

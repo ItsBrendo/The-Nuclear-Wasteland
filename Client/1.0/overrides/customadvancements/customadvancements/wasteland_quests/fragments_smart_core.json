@@ -1,0 +1,69 @@
+{
+  "parent": "customadvancements:wasteland_quests/fragments_process_this",
+  "display": {
+    "icon": {
+      "item": "ae2:logic_processor"
+    },
+    "title": {
+      "text": "Smart Core"
+    },
+    "description": {
+      "text": "Craft all three full processors."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 12,
+    "y": 0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ae2:logic_processor"
+            ]
+          }
+        ]
+      }
+    },
+    "task_2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ae2:calculation_processor"
+            ]
+          }
+        ]
+      }
+    },
+    "task_3": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ae2:engineering_processor"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ],
+    [
+      "task_2"
+    ],
+    [
+      "task_3"
+    ]
+  ]
+}

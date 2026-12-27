@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/ashen_untitled_vegemite_toast_parts",
+  "display": {
+    "icon": {
+      "item": "pamhc2foodextended:vegemiteontoastitem"
+    },
+    "title": {
+      "text": "True Blue Breakfast"
+    },
+    "description": {
+      "text": "Craft Vegemite on Toast."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": -12.0,
+    "y": 7
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "pamhc2foodextended:vegemiteontoastitem"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

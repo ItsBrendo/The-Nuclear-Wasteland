@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/wasteland_warmth",
+  "display": {
+    "icon": {
+      "item": "pamhc2foodcore:freshwateritem"
+    },
+    "title": {
+      "text": "Boil or Die"
+    },
+    "description": {
+      "text": "Produce clean water to survive."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": -8.0,
+    "y": 4
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "pamhc2foodcore:freshwateritem"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

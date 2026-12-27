@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/forging_core_frame",
+  "display": {
+    "icon": {
+      "item": "mekanism:energized_smelter"
+    },
+    "title": {
+      "text": "Smelting, Supercharged"
+    },
+    "description": {
+      "text": "Craft an Energized Smelter."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 18,
+    "y": -8.0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism:energized_smelter"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

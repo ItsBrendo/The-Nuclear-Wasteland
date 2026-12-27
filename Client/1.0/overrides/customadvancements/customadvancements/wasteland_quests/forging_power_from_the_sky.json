@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/forging_winds_of_change",
+  "display": {
+    "icon": {
+      "item": "mekanismgenerators:solar_generator"
+    },
+    "title": {
+      "text": "Power from the Sky"
+    },
+    "description": {
+      "text": "Build a Solar Generator."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 22,
+    "y": -6.0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanismgenerators:solar_generator"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

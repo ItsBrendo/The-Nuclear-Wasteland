@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/forging_conductive_flow",
+  "display": {
+    "icon": {
+      "item": "mekanism:basic_energy_cube"
+    },
+    "title": {
+      "text": "Power Reserve"
+    },
+    "description": {
+      "text": "Build another Basic Energy Cube stage."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 20,
+    "y": -2.0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism:basic_energy_cube"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

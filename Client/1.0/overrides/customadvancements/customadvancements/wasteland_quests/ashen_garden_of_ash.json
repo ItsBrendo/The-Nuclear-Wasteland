@@ -1,0 +1,42 @@
+{
+  "parent": "customadvancements:wasteland_quests/ashen_echoes_of_the_kitchen",
+  "display": {
+    "icon": {
+      "item": "pamhc2crops:irradiated_crop"
+    },
+    "title": {
+      "text": "Garden of Ash"
+    },
+    "description": {
+      "text": "Harvest irradiated crops from ash."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": -12.0,
+    "y": 5
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "pamhc2crops:irradiated_crop"
+            ],
+            "count": {
+              "min": 16
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

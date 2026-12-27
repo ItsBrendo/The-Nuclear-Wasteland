@@ -1,0 +1,79 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "exodus_protocol"
+	group: ""
+	id: "24B4727734CB8AF5"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Buried beneath the dust and wreckage lies a table of impossible design. The last tool mankind used to reach beyond the sky."]
+			id: "5502889C7558FFDE"
+			tasks: [{
+				id: "0CE9D9AC582CFD6D"
+				item: "ad_astra:nasa_workbench"
+				type: "item"
+			}]
+			title: "Blueprints of Hope"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5502889C7558FFDE"]
+			description: ["To fly beyond the clouds, first you must shape the shell that will defy them."]
+			id: "170D500C23352915"
+			tasks: [
+				{
+					id: "2EBA6124F738E909"
+					item: "ad_astra:rocket_nose_cone"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "24F97EC00E89937E"
+					item: { Count: 6, id: "mekanism:block_steel" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "55BF19CED5D946C4"
+					item: { Count: 4, id: "ad_astra:rocket_fin" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "24E4F9C9CC6E963C"
+					item: { Count: 2, id: "ad_astra:steel_tank" }
+					type: "item"
+				}
+				{
+					id: "53F6FA55A8977673"
+					item: "ad_astra:steel_engine"
+					type: "item"
+				}
+			]
+			title: "Piece by Piece"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["170D500C23352915"]
+			description: ["The shell is complete. Now give it fuel, and aim it at the stars."]
+			id: "19D62393A4F19924"
+			tasks: [{
+				id: "0BB37059AF2FF157"
+				item: {
+					Count: 1
+					id: "ad_astra:tier_1_rocket"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "Ignite the Sky"
+			x: 5.0d
+			y: 0.0d
+		}
+	]
+	title: "Exodus Protocol"
+}

@@ -1,0 +1,42 @@
+{
+  "parent": "customadvancements:wasteland_quests/wasteland_ground_zero_proxy",
+  "display": {
+    "icon": {
+      "item": "biomesoplenty:dead_log"
+    },
+    "title": {
+      "text": "Ashes and Echoes"
+    },
+    "description": {
+      "text": "Gather 8x Dead Logs from the scorched trees to begin rebuilding."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": -16.0,
+    "y": 0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "biomesoplenty:dead_log"
+            ],
+            "count": {
+              "min": 8
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

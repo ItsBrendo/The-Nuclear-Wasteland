@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/forging_liquid_handling",
+  "display": {
+    "icon": {
+      "item": "mekanism:basic_logistical_transporter"
+    },
+    "title": {
+      "text": "Item Control"
+    },
+    "description": {
+      "text": "Craft Basic Logistical Transporters."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 24,
+    "y": -4.0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism:basic_logistical_transporter"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

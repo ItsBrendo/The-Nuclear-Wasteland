@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/fragments_echoes_in_the_dust",
+  "display": {
+    "icon": {
+      "item": "ae2:silicon"
+    },
+    "title": {
+      "text": "Silicon Steps"
+    },
+    "description": {
+      "text": "Produce silicon for processor crafting."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 4,
+    "y": 0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ae2:silicon"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

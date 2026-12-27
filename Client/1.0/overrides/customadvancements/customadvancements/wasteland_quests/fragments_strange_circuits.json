@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/fragments_ancient_impressions",
+  "display": {
+    "icon": {
+      "item": "ae2:inscriber"
+    },
+    "title": {
+      "text": "Strange Circuits"
+    },
+    "description": {
+      "text": "Craft an Inscriber."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 8,
+    "y": 0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ae2:inscriber"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

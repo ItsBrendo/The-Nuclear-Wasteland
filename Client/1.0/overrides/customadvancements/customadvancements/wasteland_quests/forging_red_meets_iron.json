@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/forging_power_in_your_hands",
+  "display": {
+    "icon": {
+      "item": "mekanism:alloy_infused"
+    },
+    "title": {
+      "text": "Red Meets Iron"
+    },
+    "description": {
+      "text": "Make infused alloy from iron and redstone."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 18,
+    "y": -6.0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism:alloy_infused"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}
