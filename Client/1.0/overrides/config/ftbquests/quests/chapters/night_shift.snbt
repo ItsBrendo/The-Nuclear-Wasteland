@@ -95,7 +95,7 @@
 			description: [
 				"When you die, your body stays where it fell with everything you were carrying. Walk back and right-click it, without holding Shift, to open it and press Transfer Items."
 				""
-				"Press U in the game to see your last deaths and where they happened. Dying also clears your radiation dose, which is a terrible way to save on RadAway."
+				"Press U in the game to see your last deaths and where they happened. Dying does not clear your radiation. You wake up with most of your dose, so keep some RadAway at home."
 			]
 			icon: "minecraft:skeleton_skull"
 			id: "78881581AD770149"
