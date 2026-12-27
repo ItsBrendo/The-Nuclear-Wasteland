@@ -77,7 +77,7 @@ element {
   custom_element_layer_name = tip heading
   anchor_point = bottom-centered
   x = -170
-  y = -42
+  y = -37
   width = 340
   height = 18
   stretch_x = false
@@ -108,9 +108,9 @@ element {
   custom_element_layer_name = tip
   anchor_point = bottom-centered
   x = -170
-  y = -28
+  y = -25
   width = 340
-  height = 26
+  height = 25
   stretch_x = false
   stretch_y = false
   stay_on_screen = false

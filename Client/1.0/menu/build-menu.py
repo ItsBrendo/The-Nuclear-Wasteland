@@ -167,8 +167,8 @@ layout("level_loading_layout.txt", "level_loading_screen", [still("still_calm.jp
 # ---- Pause and death
 layout("pause_layout.txt", "pause_screen", [image("pause shade", "shade_pause.png", "top-left", 0, 0, 100, 100, stretch="xy"),
     image("pause strip", "shade_strip.png", "bottom-left", 0, -62, 100, 62, stretch="x"),
-    text("tip heading", centered("SURVIVAL NOTES"), "bottom-centered", -170, -42, 340, 18, color="#FFD60A"),
-    text("tip", centered(rand("tips.txt", 12)), "bottom-centered", -170, -28, 340, 26, color="#E7D9A8")], behind=True)
+    text("tip heading", centered("SURVIVAL NOTES"), "bottom-centered", -170, -37, 340, 18, color="#FFD60A"),
+    text("tip", centered(rand("tips.txt", 12)), "bottom-centered", -170, -25, 340, 25, color="#E7D9A8")], behind=True)
 layout("death_layout.txt", "death_screen", [image("death shade", "death.png", "top-left", 0, 0, 100, 100, stretch="xy"),
     text("death heading", centered("THE WASTELAND CLAIMED YOU"), "top-centered", -200, 54, 400, 26, color="#FF7A2A", scale=2.0),
     text("last words", centered(rand("death.txt", 600)), "bottom-centered", -170, -64, 340, 18, color="#E7B98A"),
