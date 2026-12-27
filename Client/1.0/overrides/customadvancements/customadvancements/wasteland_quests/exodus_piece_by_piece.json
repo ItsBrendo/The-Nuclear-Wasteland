@@ -1,0 +1,108 @@
+{
+  "parent": "customadvancements:wasteland_quests/exodus_blueprints_of_hope",
+  "display": {
+    "icon": {
+      "item": "ad_astra:rocket_nose_cone"
+    },
+    "title": {
+      "text": "Piece by Piece"
+    },
+    "description": {
+      "text": "Craft the core rocket components."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 26,
+    "y": 2
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ad_astra:rocket_nose_cone"
+            ]
+          }
+        ]
+      }
+    },
+    "task_2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism:block_steel"
+            ],
+            "count": {
+              "min": 6
+            }
+          }
+        ]
+      }
+    },
+    "task_3": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ad_astra:rocket_fin"
+            ],
+            "count": {
+              "min": 4
+            }
+          }
+        ]
+      }
+    },
+    "task_4": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ad_astra:steel_tank"
+            ],
+            "count": {
+              "min": 2
+            }
+          }
+        ]
+      }
+    },
+    "task_5": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ad_astra:steel_engine"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ],
+    [
+      "task_2"
+    ],
+    [
+      "task_3"
+    ],
+    [
+      "task_4"
+    ],
+    [
+      "task_5"
+    ]
+  ]
+}

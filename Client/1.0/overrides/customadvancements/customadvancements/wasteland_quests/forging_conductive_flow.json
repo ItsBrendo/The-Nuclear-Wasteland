@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/forging_winds_of_change",
+  "display": {
+    "icon": {
+      "item": "mekanism:basic_universal_cable"
+    },
+    "title": {
+      "text": "Conductive Flow"
+    },
+    "description": {
+      "text": "Craft Basic Universal Cables."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 20,
+    "y": -4.0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism:basic_universal_cable"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

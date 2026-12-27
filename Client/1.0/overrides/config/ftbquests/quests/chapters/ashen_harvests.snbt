@@ -1,0 +1,251 @@
+{
+	autofocus_id: "46BE23D4EEE11FE6"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ashen_harvests"
+	group: ""
+	hide_quest_details_until_startable: true
+	id: "228FBB5BD2758611"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Amid the decay, life clings on. Scattered across the wasteland; Arid, Shaded and Soggy Gardens break through the ash. Forage what you can—this is where your survival begins."]
+			id: "7C509E846E597284"
+			rewards: [
+				{
+					count: 16
+					id: "75538D26AC14B666"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "32318DB831FB48A8"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					icon: "pamhc2crops:aridgarden"
+					id: "732086132BBD11BC"
+					observe_type: 0
+					timer: 0L
+					title: "Find a Arid Garden"
+					to_observe: "pamhc2crops:aridgarden"
+					type: "observation"
+				}
+				{
+					icon: "pamhc2crops:shadedgarden"
+					id: "26DFD4FBACF8F21D"
+					observe_type: 0
+					timer: 0L
+					title: "Find a Shaded Garden"
+					to_observe: "pamhc2crops:shadedgarden"
+					type: "observation"
+				}
+				{
+					icon: "pamhc2crops:soggygarden"
+					id: "37563EC641CB45AD"
+					observe_type: 0
+					timer: 0L
+					title: "Find a Soggy Garden"
+					to_observe: "pamhc2crops:soggygarden"
+					type: "observation"
+				}
+			]
+			title: "Roots of Survival"
+			x: -9.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7C509E846E597284"]
+			description: ["With fire comes food. Use a campfire to cook something edible."]
+			id: "46BE23D4EEE11FE6"
+			rewards: [
+				{
+					count: 8
+					id: "12A23A10F033E4DC"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "100AB202556A8F5B"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "14396BC9DF1B1AB4"
+				item: "minecraft:cooked_beef"
+				type: "item"
+			}]
+			title: "Flickering Hope"
+			x: -7.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["68C1819B4F5AAB6B"]
+			description: ["Only the strongest survive. And the strongest eat Vegemite on toast. A nod to a land down under—where even the apocalypse can’t kill flavor."]
+			id: "07C1736385FD3B98"
+			rewards: [
+				{
+					count: 4
+					id: "5C2A21F045EFED3B"
+					item: "pamhc2foodextended:vegemiteontoastitem"
+					type: "item"
+				}
+				{
+					id: "3C70D89E4030B262"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [{
+				id: "0723A2102998F010"
+				item: "pamhc2foodextended:vegemiteontoastitem"
+				type: "item"
+			}]
+			title: "True Blue Breakfast"
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["57513C2BF8C3A56B"]
+			id: "68C1819B4F5AAB6B"
+			rewards: [
+				{
+					count: 4
+					id: "7144F2EEBF8B3F44"
+					item: "pamhc2foodcore:toastitem"
+					type: "item"
+				}
+				{
+					id: "50D7CA2C69DF1737"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5170F753BAC3CD51"
+					item: "pamhc2foodextended:vegemiteitem"
+					type: "item"
+				}
+				{
+					id: "44FC34E2B81EA42C"
+					item: "pamhc2foodcore:toastitem"
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["46BE23D4EEE11FE6"]
+			description: ["With fire and clean water, you can cook more than just meat. Make basic cookware and rediscover real meals."]
+			id: "57513C2BF8C3A56B"
+			rewards: [
+				{
+					count: 8
+					id: "3CC9C9FF1BAD1620"
+					item: "pamhc2foodcore:freshwateritem"
+					type: "item"
+				}
+				{
+					id: "743C2D8F5E9C2E54"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "25DBA3B20247DF5D"
+					item: "pamhc2foodcore:potitem"
+					type: "item"
+				}
+				{
+					id: "13426460008C0C1C"
+					item: "pamhc2foodcore:saucepanitem"
+					type: "item"
+				}
+				{
+					id: "1F9E10EB15AF1D4F"
+					item: "pamhc2foodcore:cuttingboarditem"
+					type: "item"
+				}
+				{
+					id: "7480041C66BCC1DB"
+					item: "pamhc2foodcore:juiceritem"
+					type: "item"
+				}
+				{
+					id: "415A6F608BE9970D"
+					item: "pamhc2foodcore:bakewareitem"
+					type: "item"
+				}
+			]
+			title: "Echoes of the Kitchen"
+			x: -5.0d
+			y: -0.5d
+		}
+					{
+						dependencies: ["57513C2BF8C3A56B"]
+						description: ["With cookware and water, it's time to start a proper garden. Gather 16 Glowing Mushrooms from the irradiated soil. Life sprouts through ash, but a taste test comes with risk."]
+						id: "7BE70C623C8B75A8"
+						rewards: [
+							{
+								count: 2
+								id: "7AE4E14FB65F9AE4"
+								item: "nuclearcraft:radaway"
+								type: "item"
+							}
+							{
+								id: "104D207292987E8B"
+								type: "xp"
+								xp: 50
+							}
+						]
+						tasks: [{
+							count: 16L
+							id: "5B2C98278E4A13BC"
+							item: "nuclearcraft:glowing_mushroom"
+							type: "item"
+						}]
+						title: "Garden of Ash"
+						x: -5.0d
+						y: 1.0d
+					}
+					{
+						dependencies: [
+							"3FDB63EB060A2B12"
+							"7BE70C623C8B75A8"
+						]
+						subtitle: "More quests being added each update!"
+						id: "1C2D3E4F5A6B7C8D"
+						rewards: [
+							{
+								count: 16
+								id: "745ADC3AD8B0C9B4"
+								item: "minecraft:golden_carrot"
+								type: "item"
+							}
+							{
+								id: "7DFA51E69AFD4379"
+								type: "xp"
+								xp: 100
+							}
+						]
+						tasks: [{
+							id: "595A207383E71B5B"
+							title: "Complete Chapter"
+							type: "checkmark"
+						}]
+						title: "Chapter Complete"
+						x: -7.0d
+						y: 1.0d
+					}
+	]
+	title: "Ashen Harvests"
+}

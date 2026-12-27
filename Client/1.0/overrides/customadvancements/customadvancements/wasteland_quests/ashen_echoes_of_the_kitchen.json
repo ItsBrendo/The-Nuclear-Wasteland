@@ -1,0 +1,99 @@
+{
+  "parent": "customadvancements:wasteland_quests/ashen_flickering_hope",
+  "display": {
+    "icon": {
+      "item": "pamhc2foodcore:potitem"
+    },
+    "title": {
+      "text": "Echoes of the Kitchen"
+    },
+    "description": {
+      "text": "Craft basic cookware."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": -14.0,
+    "y": 5
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "pamhc2foodcore:potitem"
+            ]
+          }
+        ]
+      }
+    },
+    "task_2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "pamhc2foodcore:saucepanitem"
+            ]
+          }
+        ]
+      }
+    },
+    "task_3": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "pamhc2foodcore:cuttingboarditem"
+            ]
+          }
+        ]
+      }
+    },
+    "task_4": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "pamhc2foodcore:juiceritem"
+            ]
+          }
+        ]
+      }
+    },
+    "task_5": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "pamhc2foodcore:bakewareitem"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ],
+    [
+      "task_2"
+    ],
+    [
+      "task_3"
+    ],
+    [
+      "task_4"
+    ],
+    [
+      "task_5"
+    ]
+  ]
+}

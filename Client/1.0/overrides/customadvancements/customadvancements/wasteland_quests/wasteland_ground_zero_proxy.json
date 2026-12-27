@@ -1,0 +1,42 @@
+{
+  "parent": "customadvancements:wasteland_quests/root",
+  "display": {
+    "icon": {
+      "item": "biomesoplenty:dead_log"
+    },
+    "title": {
+      "text": "Ground Zero (Path Marker)"
+    },
+    "description": {
+      "text": "Bridge quest replacing biome-entry detection from FTB Quests."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": -18,
+    "y": 0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "biomesoplenty:dead_log"
+            ],
+            "count": {
+              "min": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/forging_red_meets_iron",
+  "display": {
+    "icon": {
+      "item": "mekanismgenerators:wind_generator"
+    },
+    "title": {
+      "text": "Winds of Change"
+    },
+    "description": {
+      "text": "Build a Wind Generator."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 20,
+    "y": -6.0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanismgenerators:wind_generator"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

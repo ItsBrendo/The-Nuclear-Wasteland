@@ -1,0 +1,10 @@
+{
+  "__comment": "Instructions: https://blakesmods.com/docs/cucumber/tags-config",
+  "forge:ingots/graphite": "null",
+  "forge:ingots/mithril": "null",
+  "forge:ingots/iridium": "nuclearcraft:iridium_ingot",
+  "forge:ingots/platinum": "nuclearcraft:platinum_ingot",
+  "forge:ingots/titanium": "null",
+  "forge:ingots/chrome": "null",
+  "forge:ingots/aluminum": "nuclearcraft:aluminum_ingot"
+}}

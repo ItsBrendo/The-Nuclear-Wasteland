@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/forging_power_from_the_sky",
+  "display": {
+    "icon": {
+      "item": "mekanismgenerators:advanced_solar_generator"
+    },
+    "title": {
+      "text": "Solar Ascension"
+    },
+    "description": {
+      "text": "Upgrade to an Advanced Solar Generator."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 24,
+    "y": -6.0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanismgenerators:advanced_solar_generator"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

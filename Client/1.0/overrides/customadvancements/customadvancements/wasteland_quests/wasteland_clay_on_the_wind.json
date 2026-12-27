@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/wasteland_ashes_and_echoes",
+  "display": {
+    "icon": {
+      "item": "minecraft:clay"
+    },
+    "title": {
+      "text": "Clay on the Wind"
+    },
+    "description": {
+      "text": "Find clay in the broken surface terrain."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": -16.0,
+    "y": 2
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:clay"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

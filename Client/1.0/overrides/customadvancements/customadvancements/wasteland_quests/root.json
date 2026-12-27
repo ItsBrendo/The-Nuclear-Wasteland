@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "mekanismtools:diamond_paxel"
+    },
+    "title": {
+      "text": "FTB Quests - Custom Tab"
+    },
+    "description": {
+      "text": "Questline mirrored from FTB Quests as challenge advancements."
+    },
+    "background": "customadvancements:textures/screenshot.png",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

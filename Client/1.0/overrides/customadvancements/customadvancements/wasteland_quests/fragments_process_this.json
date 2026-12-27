@@ -1,0 +1,84 @@
+{
+  "parent": "customadvancements:wasteland_quests/fragments_strange_circuits",
+  "display": {
+    "icon": {
+      "item": "ae2:printed_calculation_processor"
+    },
+    "title": {
+      "text": "Process This"
+    },
+    "description": {
+      "text": "Craft all printed processor components."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 10,
+    "y": 0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ae2:printed_calculation_processor"
+            ]
+          }
+        ]
+      }
+    },
+    "task_2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ae2:printed_engineering_processor"
+            ]
+          }
+        ]
+      }
+    },
+    "task_3": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ae2:printed_logic_processor"
+            ]
+          }
+        ]
+      }
+    },
+    "task_4": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ae2:printed_silicon"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ],
+    [
+      "task_2"
+    ],
+    [
+      "task_3"
+    ],
+    [
+      "task_4"
+    ]
+  ]
+}

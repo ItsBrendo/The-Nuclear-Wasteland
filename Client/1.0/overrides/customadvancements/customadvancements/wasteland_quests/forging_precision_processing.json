@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/forging_core_frame",
+  "display": {
+    "icon": {
+      "item": "mekanism:enrichment_chamber"
+    },
+    "title": {
+      "text": "Precision Processing"
+    },
+    "description": {
+      "text": "Craft an Enrichment Chamber."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 16,
+    "y": -8.0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism:enrichment_chamber"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

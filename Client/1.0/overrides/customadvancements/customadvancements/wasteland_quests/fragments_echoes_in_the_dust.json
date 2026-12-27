@@ -1,0 +1,54 @@
+{
+  "parent": "customadvancements:wasteland_quests/wasteland_vaulted_strength",
+  "display": {
+    "icon": {
+      "item": "ae2:certus_quartz_dust"
+    },
+    "title": {
+      "text": "Echoes in the Dust"
+    },
+    "description": {
+      "text": "Collect Certus Quartz Dust and Crystal."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 2,
+    "y": 0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ae2:certus_quartz_dust"
+            ]
+          }
+        ]
+      }
+    },
+    "task_2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ae2:certus_quartz_crystal"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ],
+    [
+      "task_2"
+    ]
+  ]
+}

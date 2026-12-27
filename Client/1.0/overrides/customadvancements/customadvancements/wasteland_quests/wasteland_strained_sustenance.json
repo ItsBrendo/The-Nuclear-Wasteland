@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/wasteland_boil_or_die",
+  "display": {
+    "icon": {
+      "item": "pamhc2foodcore:freshmilkitem"
+    },
+    "title": {
+      "text": "Strained Sustenance"
+    },
+    "description": {
+      "text": "Prepare strained milk for safer use."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": -8.0,
+    "y": 6
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "pamhc2foodcore:freshmilkitem"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

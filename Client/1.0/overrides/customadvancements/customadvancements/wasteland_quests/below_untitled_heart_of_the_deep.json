@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/below_city_of_echoes_proxy",
+  "display": {
+    "icon": {
+      "item": "deeperdarker:heart_of_the_deep"
+    },
+    "title": {
+      "text": "Untitled Quest (Heart of the Deep)"
+    },
+    "description": {
+      "text": "Defeat the threat below and obtain the Heart of the Deep."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 22,
+    "y": 0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "deeperdarker:heart_of_the_deep"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

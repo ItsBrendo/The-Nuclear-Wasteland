@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/forging_stored_power",
+  "display": {
+    "icon": {
+      "item": "mekanism:metallurgic_infuser"
+    },
+    "title": {
+      "text": "Heart of the Machines"
+    },
+    "description": {
+      "text": "Build the Metallurgic Infuser."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 6,
+    "y": -6.0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism:metallurgic_infuser"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

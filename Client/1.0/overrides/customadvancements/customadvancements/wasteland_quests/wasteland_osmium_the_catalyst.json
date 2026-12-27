@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/wasteland_cracked_stone_cracked_mind",
+  "display": {
+    "icon": {
+      "item": "mekanism:ingot_osmium"
+    },
+    "title": {
+      "text": "Osmium: The Catalyst"
+    },
+    "description": {
+      "text": "Acquire osmium for machine progression."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": -10.0,
+    "y": -2.0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism:ingot_osmium"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

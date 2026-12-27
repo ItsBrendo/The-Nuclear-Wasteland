@@ -1,0 +1,56 @@
+
+["Resource Chickens"]
+	#Allow resource chickens to breed.  0= no breeding, 1= all can breed, 2= set by individual configs.  Default: 2
+	#Range: 0 ~ 2
+	masterSwitchBreeding = 2
+	#Allow resource chickens to cross-breed.  false= Can only breed with same type.  Default: true
+	allowCrossBreeding = true
+	#Override Vanilla chickens.  Default: true
+	#If Vanilla chickens are spawned via spawn egg, commands or spawners they will be converted to Resource vanilla chickens
+	#The Basher will convert Vanilla chickens to Resource vanilla chickens
+	OverrideVanillaChickens = true
+	#Allow conversion of plain Resource Chickens.  Default: true
+	allowConvertingVanilla = false
+	#% Chance that resource is dropped upon death. 0= No resource dropped.  Default: 80
+	#Range: 0 ~ 100
+	allowDeathDropResource = 80
+	#Allow chickens to drop resources naturally in world.  Default: false
+	#Note: Many dropped items (Item Entities) will start to cause lag
+	allowInWorldDrops = false
+	#Stasis Chamber requires seeds to function.  Default: true
+	seededChamber = true
+	#Stasis Chamber drops items into the world when it is full.  Default: false
+	#Note: Many dropped items (Item Entities) will start to cause lag
+	spurtingChamber = false
+	#% chance chickens/ducks drop feathers.  0= no feather drops
+	#Applies to Stasis Chamber and in-world drops
+	#Range: 0 ~ 100
+	chickenDropFeathers = 20
+	#% chance chickens/ducks drop manure.  0= no manure
+	#Applies to Stasis Chamber and in-world drops
+	#This applies to Vanilla chickens too
+	#Range: 0 ~ 100
+	chickenDropPoop = 20
+	#Allow shearing of chickens/ducks to get feathers.  Default: true
+	#This applies to Vanilla chickens too
+	allowShearingChickens = true
+	#Chickens must be analysed before breeding or laying drops.  Default: false  N/I
+	analyseChickens = false
+	#Maximum energy a Battery Egg can hold.
+	#Strength stat affects the energy value
+	#Range: 1 ~ 100000
+	energyEggMax = 5000
+
+["Chicken Basher"]
+	#Distance to search for Resource Chickens.  0= off
+	#Range: 0 ~ 1000
+	basherFindRange = 150
+	#Only Creative Basher has search feature.  Default: true
+	basherOnlyCreative = true
+
+["Fake Player Interaction"]
+	#Allow Fakeplayer/automation of resource chicken breeding.  Default: true
+	allowFakeplayerBreeding = true
+	#Allow Fakeplayer kills to produce loot drops.  Default: true
+	allowFakeplayerLootDrops = true
+

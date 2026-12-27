@@ -1,0 +1,65 @@
+{
+  "parent": "customadvancements:wasteland_quests/wasteland_ashes_and_echoes",
+  "display": {
+    "icon": {
+      "item": "pamhc2crops:aridgarden"
+    },
+    "title": {
+      "text": "Roots of Survival (Path Marker)"
+    },
+    "description": {
+      "text": "Bridge quest replacing observation tasks from FTB Quests."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": -18,
+    "y": 5
+  },
+  "criteria": {
+    "arid": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "pamhc2crops:aridgarden"
+            ]
+          }
+        ]
+      }
+    },
+    "shaded": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "pamhc2crops:shadedgarden"
+            ]
+          }
+        ]
+      }
+    },
+    "soggy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "pamhc2crops:soggygarden"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "arid",
+      "shaded",
+      "soggy"
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/perimeter_high_voltage_perimeter",
+  "display": {
+    "icon": {
+      "item": "mekanism_turrets:basic_laser_turret"
+    },
+    "title": {
+      "text": "Automated Defense"
+    },
+    "description": {
+      "text": "Build a Basic Laser Turret."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 16,
+    "y": 0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism_turrets:basic_laser_turret"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/forging_heart_of_the_machines",
+  "display": {
+    "icon": {
+      "item": "mekanism:enriched_iron"
+    },
+    "title": {
+      "text": "Refined Foundation"
+    },
+    "description": {
+      "text": "Create Enriched Iron."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 8,
+    "y": -6.0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism:enriched_iron"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}

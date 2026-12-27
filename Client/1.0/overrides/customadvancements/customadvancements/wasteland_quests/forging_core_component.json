@@ -1,0 +1,39 @@
+{
+  "parent": "customadvancements:wasteland_quests/forging_core_frame",
+  "display": {
+    "icon": {
+      "item": "mekanism:basic_control_circuit"
+    },
+    "title": {
+      "text": "Core Component"
+    },
+    "description": {
+      "text": "Create a Basic Control Circuit."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "x": 14,
+    "y": -6.0
+  },
+  "criteria": {
+    "task_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism:basic_control_circuit"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "task_1"
+    ]
+  ]
+}
