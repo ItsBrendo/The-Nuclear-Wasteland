@@ -55,9 +55,9 @@
 [protection]
 	#Whether holding an umbrella, in either hand, keeps a player dry.
 	umbrellaProtects = true
-	#Durability an umbrella loses for each hit it blocks.
-	#Range: 0 ~ 1000
-	umbrellaWear = 1
+	#Durability of the umbrella. It loses 1 for every hit of acid it blocks. 0 = it never wears out.
+	#Range: 0 ~ 100000
+	umbrellaDurability = 30
 	#How well ordinary armour blocks acid, compared with acid-proof armour.
 	#0 = no protection, 1 = as good as acid-proof armour.
 	#Range: 0.0 ~ 1.0
