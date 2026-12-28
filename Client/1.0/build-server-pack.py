@@ -47,7 +47,8 @@ with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as pack:
     for mod in server_mods:
         # Jars are already compressed.
         pack.write(cache / mod["file"], f"mods/{mod['file']}", zipfile.ZIP_STORED)
-    for folder in ("config", "defaultconfigs", "kubejs"):
+    # overrides/mods holds our own mods that have no CurseForge file ID yet.
+    for folder in ("config", "defaultconfigs", "kubejs", "mods"):
         for path in sorted((here / "overrides" / folder).rglob("*")):
             if path.is_file():
                 pack.write(path, path.relative_to(here / "overrides").as_posix())
