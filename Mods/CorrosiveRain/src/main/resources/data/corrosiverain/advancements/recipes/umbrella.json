@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_wool": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "minecraft:wool"
+          }
+        ]
+      }
+    },
+    "has_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "corrosiverain:umbrella"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_wool",
+      "has_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "corrosiverain:umbrella"
+    ]
+  }
+}
