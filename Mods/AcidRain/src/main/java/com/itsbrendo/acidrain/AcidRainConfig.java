@@ -52,7 +52,7 @@ public final class AcidRainConfig {
 
     // Protection
     public static final BooleanValue UMBRELLA_PROTECTS;
-    public static final IntValue UMBRELLA_WEAR;
+    public static final IntValue UMBRELLA_DURABILITY;
     public static final DoubleValue ORDINARY_ARMOR;
     public static final IntValue ARMOR_WEAR;
     public static final DoubleValue HEAD_SHARE;
@@ -127,8 +127,8 @@ public final class AcidRainConfig {
                 "Acid Ward enchantment block all acid for the part of the body they cover.").push("protection");
         UMBRELLA_PROTECTS = b.comment("Whether holding an umbrella, in either hand, keeps a player dry.")
                 .define("umbrellaProtects", true);
-        UMBRELLA_WEAR = b.comment("Durability an umbrella loses for each hit it blocks.")
-                .defineInRange("umbrellaWear", 1, 0, 1000);
+        UMBRELLA_DURABILITY = b.comment("Durability of the umbrella. It loses 1 for every hit of acid it blocks. 0 = it never wears out.")
+                .defineInRange("umbrellaDurability", UmbrellaItem.DEFAULT_DURABILITY, 0, 100000);
         ORDINARY_ARMOR = b.comment("How well ordinary armour blocks acid, compared with acid-proof armour.",
                         "0 = no protection, 1 = as good as acid-proof armour.")
                 .defineInRange("ordinaryArmorProtection", 0.5, 0.0, 1.0);

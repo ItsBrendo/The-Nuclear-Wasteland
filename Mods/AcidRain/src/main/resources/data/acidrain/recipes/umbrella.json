@@ -2,13 +2,13 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "pattern": [
-    "LLL",
-    "LSL",
+    "WWW",
+    " S ",
     " S "
   ],
   "key": {
-    "L": {
-      "item": "minecraft:leather"
+    "W": {
+      "tag": "minecraft:wool"
     },
     "S": {
       "item": "minecraft:stick"

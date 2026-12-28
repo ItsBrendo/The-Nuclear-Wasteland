@@ -20,6 +20,10 @@ minecraft {
         client {
             workingDirectory project.file('run/client')
             if (project.hasProperty('joinServer')) args '--quickPlayMultiplayer', project.joinServer, '--username', 'Tester', '--width', '1280', '--height', '720'
+            if (project.hasProperty('openWorld')) {
+                workingDirectory project.file('run/client2')
+                args '--quickPlaySingleplayer', project.openWorld, '--username', 'Tester', '--width', '1280', '--height', '720'
+            }
         }
         server {
             workingDirectory project.file('run/server')

@@ -36,7 +36,7 @@ public class AcidRain {
     private static final DeferredRegister<SoundEvent> SOUNDS = DeferredRegister.create(ForgeRegistries.SOUND_EVENTS, MODID);
 
     public static final RegistryObject<Item> UMBRELLA =
-            ITEMS.register("umbrella", () -> new UmbrellaItem(new Item.Properties().durability(600)));
+            ITEMS.register("umbrella", () -> new UmbrellaItem(new Item.Properties().durability(UmbrellaItem.DEFAULT_DURABILITY)));
     public static final RegistryObject<Enchantment> ACID_WARD = ENCHANTMENTS.register("acid_ward", AcidWardEnchantment::new);
     public static final RegistryObject<SimpleParticleType> ACID_SPLASH =
             PARTICLES.register("acid_splash", () -> new SimpleParticleType(false));

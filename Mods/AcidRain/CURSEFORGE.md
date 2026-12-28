@@ -12,14 +12,14 @@ Acid Rain turns rain into something you run from. It burns through your health, 
 
 ## How to survive it
 
-- **Umbrella:** hold it in either hand. Craft it from 5 leather and 2 sticks.
+- **Umbrella:** a cheap emergency shield. Hold it in either hand to stay dry, but be quick: it has only 60 durability, and every hit of acid takes 1. Craft it from 3 wool and 2 sticks.
 - **Acid Ward:** an enchantment that makes a piece of armour acid-proof. Four pieces make you immune.
 - **Ordinary armour:** blocks some of the acid, but wears down.
 - **Hazmat, HEV and space suits** from NuclearCraft, Mekanism and Ad Astra count as acid-proof.
 
 ## Everything is configurable
 
-How often rain is acid (from never to always, with a separate chance for thunderstorms), dimensions, biomes, damage, timing, extra effects such as poison, which mobs are hurt, whether anyone can die from it, how much protection helps, which blocks change into what, and every visual effect.
+How often rain is acid (from never to always, with a separate chance for thunderstorms), dimensions, biomes, damage, timing, extra effects such as poison, which mobs are hurt, whether anyone can die from it, how much protection helps, umbrella durability, which blocks change into what, and every visual effect.
 
 World settings are in `serverconfig/acidrain-server.toml` inside your world folder. Looks and sound are in `config/acidrain-client.toml`.
 

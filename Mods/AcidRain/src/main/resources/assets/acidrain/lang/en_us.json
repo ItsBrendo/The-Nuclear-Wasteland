@@ -1,5 +1,6 @@
 {
   "item.acidrain.umbrella": "Umbrella",
+  "item.acidrain.umbrella.tooltip": "Keeps acid rain off, but not for long",
   "enchantment.acidrain.acid_ward": "Acid Ward",
   "enchantment.acidrain.acid_ward.desc": "Makes this armour piece acid-proof, so acid rain cannot burn through it or wear it down.",
   "death.attack.acidrain.acid_rain": "%1$s was dissolved by acid rain",

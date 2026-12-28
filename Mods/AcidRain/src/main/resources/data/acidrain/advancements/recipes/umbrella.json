@@ -1,14 +1,12 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_leather": {
+    "has_wool": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:leather"
-            ]
+            "tag": "minecraft:wool"
           }
         ]
       }
@@ -22,7 +20,7 @@
   },
   "requirements": [
     [
-      "has_leather",
+      "has_wool",
       "has_recipe"
     ]
   ],

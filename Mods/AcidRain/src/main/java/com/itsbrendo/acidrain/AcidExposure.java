@@ -97,7 +97,7 @@ public final class AcidExposure {
         for (InteractionHand hand : InteractionHand.values()) {
             ItemStack stack = player.getItemInHand(hand);
             if (stack.is(AcidRain.UMBRELLAS)) {
-                stack.hurtAndBreak(AcidRainConfig.UMBRELLA_WEAR.get(), player, p -> p.broadcastBreakEvent(hand));
+                stack.hurtAndBreak(1, player, p -> p.broadcastBreakEvent(hand));
                 return true;
             }
         }
