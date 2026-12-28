@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:chest",
+    {
+      "id": "#quark:revertable_chests",
+      "required": false
+    }
+  ]
+}

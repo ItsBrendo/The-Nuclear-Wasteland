@@ -27,6 +27,12 @@
 					type: "item"
 				}
 				{
+					count: 3
+					id: "4B1D77A0C3E25F18"
+					item: "minecraft:white_wool"
+					type: "item"
+				}
+				{
 					id: "1285F05F5CC8F435"
 					type: "xp"
 					xp: 10
@@ -68,9 +74,12 @@
 			]
 			tasks: [
 				{
+					advancement: "tnw:any_chest"
+					criterion: ""
+					icon: "minecraft:chest"
 					id: "77E9249B83BABE9F"
-					item: "minecraft:chest"
-					type: "item"
+					title: "Any chest"
+					type: "advancement"
 				}
 				{
 					count: 16L

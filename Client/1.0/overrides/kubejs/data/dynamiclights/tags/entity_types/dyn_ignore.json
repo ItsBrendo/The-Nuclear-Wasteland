@@ -1,0 +1,374 @@
+{
+  "values": [
+    "minecraft:husk",
+    "minecraft:zombie_villager",
+    "minecraft:stray",
+    "minecraft:cave_spider",
+    "minecraft:spider",
+    "minecraft:bat",
+    "minecraft:mooshroom",
+    "minecraft:slime",
+    "minecraft:glow_squid",
+    "minecraft:tadpole",
+    "minecraft:enderman",
+    {
+      "id": "monsterplus:glow_skeleton",
+      "required": false
+    },
+    {
+      "id": "monsterplus:opalescent_eye",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:spider_pig",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_skeleton",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_enderman",
+      "required": false
+    },
+    {
+      "id": "quark:forgotten",
+      "required": false
+    },
+    {
+      "id": "rats:rat",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:feral_ghoul",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:shattered",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_snapper",
+      "required": false
+    },
+    "minecraft:piglin",
+    "minecraft:hoglin",
+    "minecraft:wither_skeleton",
+    {
+      "id": "resourcechickens:ae_charged_quartz",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:ae_quartz",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:aluminium",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:blaze",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:bone",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:cacti",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:chicken",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:clay",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:coal",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:cobblestone",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:copper",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:creeper",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:diamond",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:dirt",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:draconium",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:draconium_awakened",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:duck",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:duck_mallard",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:dust",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:dye_black",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:dye_blue",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:dye_brown",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:dye_cyan",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:dye_gray",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:dye_green",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:dye_light_blue",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:dye_light_gray",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:dye_lime",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:dye_magenta",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:dye_orange",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:dye_pink",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:dye_purple",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:dye_red",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:dye_white",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:dye_yellow",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:elementium",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:emerald",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:enderium",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:enderman",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:energy",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:flint",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:ghast",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:glass",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:honey",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:inferium",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:iron",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:lapis",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:lava",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:lead",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:leather",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:log",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:magma",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:manasteel",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:netherite",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:netherwart",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:nickel",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:obsidian",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:osmium",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:pcrystal",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:pshard",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:quartz",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:quartz_enriched_iron",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:redstone",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:sand",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:signalum",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:silicon",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:silver",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:slime",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:snowman",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:soulsand",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:spider",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:terrasteel",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:tin",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:uraninite",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:uranium",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:water",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:xp",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:yellorite",
+      "required": false
+    },
+    {
+      "id": "resourcechickens:zinc",
+      "required": false
+    }
+  ]
+}

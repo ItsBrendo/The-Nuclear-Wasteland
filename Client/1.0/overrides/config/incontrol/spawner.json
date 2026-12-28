@@ -5,14 +5,14 @@
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
-      "minimum": 2,
-      "maximum": 4
+      "minimum": 1,
+      "maximum": 2
     },
     "conditions": {
       "dimension": "minecraft:overworld",
-      "mindist": 75,
+      "mindist": 30,
       "minheight": 60,
-      "maxthis": 8
+      "maxthis": 4
     }
   },
   {
@@ -21,46 +21,46 @@
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
+      "minimum": 2,
+      "maximum": 4
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 30,
+      "minheight": 60,
+      "maxthis": 8
+    }
+  },
+  {
+    "phase": "after_day_4",
+    "mob": "minecraft:husk",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
       "minimum": 4,
       "maximum": 8
     },
     "conditions": {
       "dimension": "minecraft:overworld",
-      "mindist": 75,
+      "mindist": 30,
       "minheight": 60,
       "maxthis": 15
     }
   },
   {
-    "phase": "after_day_4",
-    "mob": "minecraft:husk",
-    "persecond": 0.5,
-    "attempts": 20,
-    "amount": {
-      "minimum": 8,
-      "maximum": 16
-    },
-    "conditions": {
-      "dimension": "minecraft:overworld",
-      "mindist": 75,
-      "minheight": 60,
-      "maxthis": 30
-    }
-  },
-  {
     "phase": "after_day_7",
     "mob": "minecraft:husk",
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
-      "minimum": 12,
-      "maximum": 24
+      "minimum": 6,
+      "maximum": 12
     },
     "conditions": {
       "dimension": "minecraft:overworld",
-      "mindist": 75,
+      "mindist": 30,
       "minheight": 60,
-      "maxthis": 50
+      "maxthis": 25
     }
   },
   {
@@ -69,14 +69,14 @@
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
-      "minimum": 4,
-      "maximum": 8
+      "minimum": 2,
+      "maximum": 4
     },
     "conditions": {
       "dimension": "minecraft:overworld",
-      "mindist": 75,
+      "mindist": 30,
       "minheight": 60,
-      "maxthis": 20
+      "maxthis": 10
     }
   },
   {
@@ -85,14 +85,14 @@
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
-      "minimum": 12,
-      "maximum": 24
+      "minimum": 6,
+      "maximum": 12
     },
     "conditions": {
       "dimension": "minecraft:overworld",
-      "mindist": 75,
+      "mindist": 30,
       "minheight": 60,
-      "maxthis": 50
+      "maxthis": 25
     }
   },
   {
@@ -101,14 +101,14 @@
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
-      "minimum": 4,
-      "maximum": 8
+      "minimum": 2,
+      "maximum": 4
     },
     "conditions": {
       "dimension": "minecraft:overworld",
-      "mindist": 75,
+      "mindist": 30,
       "minheight": 60,
-      "maxthis": 20
+      "maxthis": 10
     }
   },
   {
@@ -117,14 +117,14 @@
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
-      "minimum": 12,
-      "maximum": 24
+      "minimum": 6,
+      "maximum": 12
     },
     "conditions": {
       "dimension": "minecraft:overworld",
-      "mindist": 75,
+      "mindist": 30,
       "minheight": 60,
-      "maxthis": 50
+      "maxthis": 25
     }
   },
   {
@@ -138,9 +138,9 @@
     },
     "conditions": {
       "dimension": "minecraft:overworld",
-      "mindist": 75,
+      "mindist": 30,
       "minheight": 60,
-      "maxthis": 3
+      "maxthis": 2
     }
   },
   {
@@ -154,7 +154,7 @@
     },
     "conditions": {
       "dimension": "minecraft:overworld",
-      "mindist": 75,
+      "mindist": 30,
       "minheight": 60,
       "maxthis": 1
     }
@@ -170,7 +170,7 @@
     },
     "conditions": {
       "dimension": "minecraft:overworld",
-      "mindist": 75,
+      "mindist": 30,
       "minheight": 60,
       "maxthis": 1
     }
@@ -181,14 +181,14 @@
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
-      "minimum": 4,
-      "maximum": 8
+      "minimum": 2,
+      "maximum": 4
     },
     "conditions": {
       "dimension": "minecraft:overworld",
-      "mindist": 75,
+      "mindist": 30,
       "minheight": 60,
-      "maxthis": 20
+      "maxthis": 10
     }
   },
   {
@@ -197,18 +197,34 @@
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
-      "minimum": 12,
-      "maximum": 24
+      "minimum": 6,
+      "maximum": 12
     },
     "conditions": {
       "dimension": "minecraft:overworld",
-      "mindist": 75,
+      "mindist": 30,
       "minheight": 60,
-      "maxthis": 50
+      "maxthis": 25
     }
   },
   {
     "phase": "after_day_1",
+    "mob": "minecraft:zombie_villager",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 1,
+      "maximum": 2
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 30,
+      "minheight": 60,
+      "maxthis": 3
+    }
+  },
+  {
+    "phase": "after_day_2",
     "mob": "minecraft:zombie_villager",
     "persecond": 0.5,
     "attempts": 20,
@@ -218,13 +234,13 @@
     },
     "conditions": {
       "dimension": "minecraft:overworld",
-      "mindist": 75,
+      "mindist": 30,
       "minheight": 60,
-      "maxthis": 6
+      "maxthis": 8
     }
   },
   {
-    "phase": "after_day_2",
+    "phase": "after_day_4",
     "mob": "minecraft:zombie_villager",
     "persecond": 0.5,
     "attempts": 20,
@@ -234,25 +250,9 @@
     },
     "conditions": {
       "dimension": "minecraft:overworld",
-      "mindist": 75,
+      "mindist": 30,
       "minheight": 60,
       "maxthis": 15
-    }
-  },
-  {
-    "phase": "after_day_4",
-    "mob": "minecraft:zombie_villager",
-    "persecond": 0.5,
-    "attempts": 20,
-    "amount": {
-      "minimum": 8,
-      "maximum": 16
-    },
-    "conditions": {
-      "dimension": "minecraft:overworld",
-      "mindist": 75,
-      "minheight": 60,
-      "maxthis": 30
     }
   },
   {
@@ -261,14 +261,14 @@
     "persecond": 0.5,
     "attempts": 20,
     "amount": {
-      "minimum": 12,
-      "maximum": 24
+      "minimum": 6,
+      "maximum": 12
     },
     "conditions": {
       "dimension": "minecraft:overworld",
-      "mindist": 75,
+      "mindist": 30,
       "minheight": 60,
-      "maxthis": 50
+      "maxthis": 25
     }
   },
   {

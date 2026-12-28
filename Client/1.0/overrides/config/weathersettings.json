@@ -1,7 +1,7 @@
 {
   "skipWeatherOnSleep": {
     "desc:": "Whether to skip weather after sleeping: default:false",
-    "skipWeatherOnSleep": true
+    "skipWeatherOnSleep": false
   },
   "clearWeatherCommand": {
     "desc:": "Command for clean weather",
