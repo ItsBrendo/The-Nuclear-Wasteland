@@ -18,7 +18,7 @@
 	quests: [
 		{
 			dependencies: ["416498E98AC350EA"]
-			description: ["Gather 8x Dead Logs from the scorched trees to begin rebuilding."]
+			description: ["Gather 8 logs from the scorched trees to begin rebuilding. Any kind of wood will do."]
 			id: "46CDABF18A89C54F"
 			rewards: [
 				{
@@ -34,10 +34,10 @@
 				}
 			]
 			tasks: [{
-				count: 8L
+				icon: "biomesoplenty:dead_log"
 				id: "7CEE4143EBA2FFFD"
-				item: { Count: 8, id: "biomesoplenty:dead_log" }
-				type: "item"
+				title: "8x Logs, any kind"
+				type: "custom"
 			}]
 			title: "Ashes and Echoes"
 			x: -14.5d
@@ -47,7 +47,7 @@
 			description: [
 				"You had been deep underground, mining, when the world ended. The explosion struck without warning—the earth roared, the tunnel shook, and then... silence. Trapped beneath layers of stone, you were spared the blast, the fire, the radiation. Time passed in darkness. When you finally dug your way out, the world you knew was gone."
 				""
-				"Now, the surface lies still and silent, cloaked in a heavy yellow fog. The land is scarred, yet eerily intact. No life stirs. Your first task: gather Dead Logs from the withered trees that stubbornly remain—relics of a broken world. They mark the beginning of your journey through the aftermath. Survive, adapt, and uncover what was left behind."
+				"Now, the surface lies still and silent, cloaked in a heavy yellow fog. The land is scarred, yet eerily intact. No life stirs. Your first task: gather logs from the withered trees that stubbornly remain—relics of a broken world. They mark the beginning of your journey through the aftermath. Survive, adapt, and uncover what was left behind."
 			]
 			id: "416498E98AC350EA"
 			rewards: [
@@ -117,7 +117,11 @@
 		}
 		{
 			dependencies: ["46CDABF18A89C54F"]
-			description: ["The old world may be dust, but stone endures. Break through the cracked earth and gather cobblestone—it’s crude, but it’s the first step toward tools, shelter, and survival."]
+			description: [
+				"The old world may be dust, but stone endures. Break through the cracked earth and gather cobblestone—it’s crude, but it’s the first step toward tools, shelter, and survival."
+				""
+				"Under the grey surface is a thick layer of dried salt. Real stone starts about 25 blocks down. If you break into a red pool, back away: it is blood, and it kills in seconds."
+			]
 			id: "50DBE34EAED999A6"
 			rewards: [
 				{

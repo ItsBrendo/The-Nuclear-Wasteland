@@ -1,9 +1,11 @@
 The rain burns. Get under a roof before it starts.
-Radiation builds up slowly. If you can feel it, get out.
+Radiation builds up slowly. After about 90 minutes without protection, the poison stays.
 Save your RadAway for when the weakness starts.
 A Hazmat Suit blocks most radiation. A HEV Suit, all of it.
 Craft a Dosimeter. Guessing your dose is how people die.
-The water is poisoned. Purify it before you trust it.
+The water is poisoned. Boil it before you trust it.
+Red pools underground are blood. They kill in seconds.
+Most of the dead live underground. Seal your tunnel behind you.
 The first night is quiet. The ones after it are not.
 Build walls before the second night.
 Your body keeps your gear where you fell. Go back for it.
