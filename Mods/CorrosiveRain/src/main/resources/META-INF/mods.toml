@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+issueTrackerURL="https://github.com/ItsBrendo/The-Nuclear-Wasteland-Issues/issues"
+
+[[mods]]
+modId="corrosiverain"
+version="${mod_version}"
+displayName="Corrosive Rain"
+authors="ItsBrendo"
+logoFile="corrosiverain_logo.png"
+description='''Rain is no longer safe. Acid rain burns players, eats armour, withers plants and weathers buildings. Everything is configurable.'''
+
+[[dependencies.corrosiverain]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.corrosiverain]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"

@@ -1,0 +1,10 @@
+{
+  "sizzle": {
+    "subtitle": "subtitles.corrosiverain.sizzle",
+    "sounds": [
+      "corrosiverain:sizzle_1",
+      "corrosiverain:sizzle_2",
+      "corrosiverain:sizzle_3"
+    ]
+  }
+}

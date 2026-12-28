@@ -1,0 +1,16 @@
+{
+  "item.corrosiverain.umbrella": "Umbrella",
+  "item.corrosiverain.umbrella.tooltip": "Keeps acid rain off, but not for long",
+  "enchantment.corrosiverain.acid_ward": "Acid Ward",
+  "enchantment.corrosiverain.acid_ward.desc": "Makes this armour piece acid-proof, so acid rain cannot burn through it or wear it down.",
+  "death.attack.corrosiverain.acid_rain": "%1$s was dissolved by acid rain",
+  "death.attack.corrosiverain.acid_rain.player": "%1$s was dissolved by acid rain while fighting %2$s",
+  "message.corrosiverain.start": "The rain burns. Find shelter!",
+  "subtitles.corrosiverain.sizzle": "Acid sizzles",
+  "commands.corrosiverain.start": "Acid rain started for %s seconds",
+  "commands.corrosiverain.stop": "The rain is no longer acid",
+  "commands.corrosiverain.wrong_dimension": "Acid rain cannot fall in %s. Add it to dimensions in the Corrosive Rain config first.",
+  "commands.corrosiverain.status.clear": "There is no acid rain",
+  "commands.corrosiverain.status.here": "Acid rain is falling here",
+  "commands.corrosiverain.status.sheltered": "Acid rain is falling, but not on this spot"
+}
