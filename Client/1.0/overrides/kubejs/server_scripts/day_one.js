@@ -5,6 +5,8 @@ const HINT_NAME = '§e[Survival]§r '
 // A third of the dose that kills. Weakness starts here.
 const DOSE_WEAK = 110000000
 
+const FTBTeams = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI')
+
 const HintRadiation = Java.loadClass('igentuman.nc.radiation.data.PlayerRadiationProvider')
 
 const HINTS = {
@@ -12,6 +14,7 @@ const HINTS = {
     'New here? Open your inventory and click the book button at the top left. That is the quest book.',
     'Your first reward is already waiting in it: a pickaxe, torches and food.'
   ],
+  party: ['Playing with friends? Open your inventory and click the coloured people at the top left to make a party. Quests then count for everyone in it, and each of you gets the rewards.'],
   rain: ['The rain is acid. Without armour it kills in about 90 seconds. Get under a roof, or dig into the ground and cover the hole.'],
   water: ['The water is poisoned. Get out of it, and boil it in a wooden bucket over a campfire before you drink.'],
   dig: ['Watch your step down here. The red pools are blood, and they kill in seconds. Put a block on top before you walk past.'],
@@ -19,6 +22,11 @@ const HINTS = {
   dusk: ['It is getting dark. The first night is quiet, but the ones after it are not. Close every gap in your shelter tonight.'],
   dose: ['The fog is getting to you. Weakness is close, and after about 90 minutes without protection the poison does not stop.',
     'Raw meat, golden food and Vegemite on Toast take a little off the dose. RadAway takes off a lot.']
+}
+
+function inParty(player) {
+  const team = FTBTeams.api().getManager().getTeamForPlayerID(player.uuid)
+  return team.isPresent() && team.get().isPartyTeam()
 }
 
 function hint(player, key) {
@@ -36,6 +44,9 @@ PlayerEvents.tick(event => {
   if (String(level.dimension) != 'minecraft:overworld') return
   // Wait for the world to finish loading, or the first message scrolls away unread.
   if (player.age >= 200) hint(player, 'book')
+  if (player.age >= 600 && player.server.playerCount > 1 && !player.persistentData.getBoolean('tnw_hint_party') && !inParty(player)) {
+    hint(player, 'party')
+  }
 
   const time = level.dayTime()
   const pos = player.blockPosition()
