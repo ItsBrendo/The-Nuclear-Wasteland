@@ -198,7 +198,7 @@
 		}
 		{
 			dependencies: ["4BFE7E7883ABE8D5"]
-			description: ["The suit slows the dose. RadAway removes it. Glowing Mushrooms and ethanol make the fluid in a Fluid Enricher, then a Fluid Infuser puts it into Bioplastic."]
+			description: ["The suit slows the dose. RadAway removes it. Glowing Mushrooms, which Mooshrooms drop, and ethanol make the fluid in a Fluid Enricher, then a Fluid Infuser puts it into Bioplastic."]
 			id: "51B68DEBE2C66EF6"
 			rewards: [
 				{

@@ -192,7 +192,7 @@
 		}
 					{
 						dependencies: ["57513C2BF8C3A56B"]
-						description: ["With cookware and water, it's time to start a proper garden. Gather 16 Glowing Mushrooms from the irradiated soil. Life sprouts through ash, but a taste test comes with risk."]
+						description: ["With cookware and water, it's time to start a proper garden. Gather 16 Glowing Mushrooms. Nothing glows in this soil on its own, but about one in three Mooshrooms drops a few when you kill it. Life sprouts through ash, but a taste test comes with risk."]
 						id: "7BE70C623C8B75A8"
 						rewards: [
 							{

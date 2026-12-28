@@ -43,8 +43,8 @@ PlayerEvents.tick(event => {
   if (player.age % 20 != 0 || player.creative || player.spectator) return
   if (String(level.dimension) != 'minecraft:overworld') return
   // Wait for the world to finish loading, or the first message scrolls away unread.
-  if (player.age >= 200) hint(player, 'book')
-  if (player.age >= 600 && player.server.playerCount > 1 && !player.persistentData.getBoolean('tnw_hint_party') && !inParty(player)) {
+  if (player.age >= 400) hint(player, 'book')
+  if (player.age >= 800 && player.server.playerCount > 1 && !player.persistentData.getBoolean('tnw_hint_party') && !inParty(player)) {
     hint(player, 'party')
   }
 
