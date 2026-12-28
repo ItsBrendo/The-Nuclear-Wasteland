@@ -319,13 +319,18 @@
 		}
 		{
 			dependencies: ["2411E66549883D62"]
-			description: ["Iron is the blood of the old world, rusted but not forgotten. Extract it, smelt it, and reshape what once was."]
+			description: ["Iron is the blood of the old world, rusted but not forgotten. Extract it, smelt it, and reshape what once was. Keep the RadAway for when the dose starts to show."]
 			id: "6C8D401F04070B5C"
 			rewards: [
 				{
 					count: 18
 					id: "32F731EBF50CCDB6"
 					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "5A1D40C27E93B60F"
+					item: "nuclearcraft:radaway"
 					type: "item"
 				}
 				{
