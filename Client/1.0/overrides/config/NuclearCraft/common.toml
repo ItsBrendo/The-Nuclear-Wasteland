@@ -30,7 +30,7 @@
 
 [Misc]
 	#Debug logging. Enable in case of issues to collect more data
-	debug_logging = true
+	debug_logging = false
 
 [storage_blocks]
 	#Blocks to store items, fluids, etc...
