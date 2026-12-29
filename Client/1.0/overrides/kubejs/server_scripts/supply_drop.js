@@ -139,7 +139,8 @@ ServerEvents.tick(event => {
   const time = level.dayTime() % 24000
 
   if (day >= DROP_FIRST_DAY && time >= DROP_TIME && time < 8000 && day - data.getInt('tnw_drop_last') >= DROP_EVERY_DAYS - (data.contains('tnw_drop_last') ? 0 : DROP_EVERY_DAYS)) {
-    if (dropCall(server)) data.putInt('tnw_drop_last', day)
+    // Looking for a spot can load far-off land, so a failed search waits 30 seconds.
+    if (server.tickCount % 600 == 0 && dropCall(server)) data.putInt('tnw_drop_last', day)
   }
 
   if (!data.contains('tnw_drop')) return
