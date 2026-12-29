@@ -94,6 +94,11 @@ function dropCall(server) {
   return true
 }
 
+// Squared distance. The game's own distanceToSqr only takes one form in this engine.
+function dropDist(player, x, y, z) {
+  return (player.x - x) * (player.x - x) + (player.y - y) * (player.y - y) + (player.z - z) * (player.z - z)
+}
+
 // Takes away a crate nobody opened, and the smoke. Leaves everything a player changed.
 function dropClear(server) {
   const drop = server.persistentData.getCompound('tnw_drop')
@@ -115,7 +120,7 @@ function dropWake(server, drop, near) {
     let angle = Math.random() * 6.28318, far = 5 + Math.random() * 9
     let mx = Math.floor(x + Math.cos(angle) * far), mz = Math.floor(z + Math.sin(angle) * far)
     let my = level.getHeight(DropHeightmap.MOTION_BLOCKING_NO_LEAVES, mx, mz)
-    if (level.getPlayers().some(player => player.distanceToSqr(mx + 0.5, my, mz + 0.5) < 144)) continue
+    if (level.getPlayers().some(player => dropDist(player, mx + 0.5, my, mz + 0.5) < 144)) continue
     if (!level.getBlock(mx, my - 1, mz).blockState.fluidState.isEmpty()) continue
     dropRun(server, 'summon ' + DROP_GUARDS[made % DROP_GUARDS.length] + ' ' + (mx + 0.5) + ' ' + my + ' ' + (mz + 0.5))
     dropRun(server, 'particle minecraft:large_smoke ' + (mx + 0.5) + ' ' + (my + 1) + ' ' + (mz + 0.5) + ' 0.3 0.6 0.3 0.01 20')
@@ -140,7 +145,7 @@ ServerEvents.tick(event => {
   if (!data.contains('tnw_drop')) return
   const drop = data.getCompound('tnw_drop')
   const x = drop.getInt('x'), y = drop.getInt('y'), z = drop.getInt('z')
-  const near = level.getPlayers().filter(player => !player.spectator && player.distanceToSqr(x, y, z) < DROP_WAKE * DROP_WAKE)
+  const near = level.getPlayers().filter(player => !player.spectator && dropDist(player, x, y, z) < DROP_WAKE * DROP_WAKE)
   // Only touch the crate while its chunk is loaded by somebody nearby.
   if (near.length == 0) {
     if (day > drop.getInt('day') && time >= 500) dropClear(server)
@@ -153,6 +158,6 @@ ServerEvents.tick(event => {
   if (crate.id == DROP_CRATE && crate.entityData && crate.entityData.contains('LootTable')) return
   drop.putBoolean('lying', false)
   let first = near[0]
-  near.forEach(player => { if (player.distanceToSqr(x, y, z) < first.distanceToSqr(x, y, z)) first = player })
+  near.forEach(player => { if (dropDist(player, x, y, z) < dropDist(first, x, y, z)) first = player })
   if (server.playerCount > 1) dropTell(server, '§e' + first.username + '§r got to the supply drop first.')
 })
