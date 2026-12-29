@@ -310,7 +310,7 @@ PlayerEvents.tick(event => {
     mineTitle(player, 'The sky is the wrong colour.')
     player.playNotifySound('minecraft:block.bell.resonate', 'ambient', 0.7, 0.5)
   } else if (mine && player.age % 600 == 0) {
-    player.setStatusMessage(Text.of('§eDig up through the loose dirt behind the WAY OUT sign'))
+    player.setStatusMessage(Text.of('§eDig up through the loose dirt next to the WAY OUT sign'))
   }
 })
 
