@@ -184,7 +184,10 @@ function hotThrough(player) {
 function hotTime(seconds) {
   if (seconds >= 300) return Math.round(seconds / 60) + ' min'
   const s = Math.max(5, Math.round(seconds / 5) * 5)
-  return (s < 60 ? '' : Math.floor(s / 60) + ' min ') + (s % 60 == 0 ? '' : s % 60 + ' s')
+  const parts = []
+  if (s >= 60) parts.push(Math.floor(s / 60) + ' min')
+  if (s % 60 != 0) parts.push(s % 60 + ' s')
+  return parts.join(' ')
 }
 
 // What the player reads in a hot place. reading is the Geiger Counter's, or null.
