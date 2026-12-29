@@ -1,0 +1,34 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+}
+
+group = 'com.itsbrendo.playtestlink'
+version = mod_version
+// The name says it on purpose: this jar must never be in a pack that players download.
+base { archivesName = 'PlaytestLink-TESTING-ONLY' }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: minecraft_version
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+processResources {
+    inputs.property 'mod_version', mod_version
+    filesMatching('META-INF/mods.toml') { expand mod_version: mod_version }
+}
+
+jar {
+    manifest { attributes('Implementation-Title': 'Playtest Link', 'Implementation-Version': mod_version) }
+    finalizedBy 'reobfJar'
+}
+
+test { useJUnitPlatform() }
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
