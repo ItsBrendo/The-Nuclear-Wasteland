@@ -18,7 +18,7 @@
 	quests: [
 		{
 			dependencies: ["416498E98AC350EA"]
-			description: ["Gather 8 logs from the scorched trees to begin rebuilding. Any kind of wood will do."]
+			description: ["A few burnt trees are still standing. Gather 8 logs from them to begin rebuilding. Any kind of wood will do."]
 			id: "46CDABF18A89C54F"
 			rewards: [
 				{
@@ -45,23 +45,14 @@
 		}
 		{
 			description: [
-				"You had been deep underground, mining, when the world ended. The explosion struck without warning—the earth roared, the tunnel shook, and then... silence. Trapped beneath layers of stone, you were spared the blast, the fire, the radiation. Time passed in darkness. When you finally dug your way out, the world you knew was gone."
+				"You were underground, mining, when the world ended. The blast came without warning. The earth roared, the tunnel shook, and then there was silence. The rock above you stopped the blast, the fire and the radiation."
 				""
-				"Now, the surface lies still and silent, cloaked in a heavy yellow fog. The land is scarred, yet eerily intact. No life stirs. Your first task: gather logs from the withered trees that stubbornly remain—relics of a broken world. They mark the beginning of your journey through the aftermath. Survive, adapt, and uncover what was left behind."
+				"The tunnel has come down behind you, and the way out is blocked with loose dirt. Dig up through it, next to the sign. You can do it with your hands."
+				""
+				"The surface is not the one you left. It lies silent under a heavy yellow fog. If you die without a bed, you wake up in the mine again."
 			]
 			id: "416498E98AC350EA"
 			rewards: [
-				{
-					id: "3304C8D8314B6543"
-					item: {
-						Count: 1
-						id: "minecraft:stone_pickaxe"
-						tag: {
-							Damage: 90
-						}
-					}
-					type: "item"
-				}
 				{
 					count: 5
 					id: "64B8348BA05D3001"
@@ -80,10 +71,10 @@
 				}
 			]
 			tasks: [{
-				biome: "biomesoplenty:wasteland"
+				icon: "biomesoplenty:dried_salt"
 				id: "2723F17276E0023B"
-				title: "Enter: The Nuclear Wasteland"
-				type: "biome"
+				title: "Reach the surface"
+				type: "custom"
 			}]
 			title: "Ground Zero"
 			x: -16.5d
