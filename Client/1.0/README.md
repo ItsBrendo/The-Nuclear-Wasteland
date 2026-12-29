@@ -15,6 +15,9 @@ Minecraft 1.20.1, Forge 47.4.1. Mod files are not stored here. The CurseForge ap
 - `overrides/config/ftbquests/`: the FTB Quests chapters (213 quests with rewards, in 17 chapters and four sections), shown beside the diary
 - `overrides/kubejs/server_scripts/story.js`: the story events (radio, tapes, the boss at the silo, Wren). What Wren says after each quest is in `story_lines.js`.
 - `overrides/kubejs/server_scripts/mine_start.js`: the start. New worlds get a small sealed mine 40 blocks or more from the world spawn. New players wake up in it, and so do players who die without a bed. Older worlds keep the surface start.
+- `overrides/kubejs/server_scripts/night_spawns.js`: monsters spawn 30 blocks or more from every player (15 in caves), never on lit ground, and on the surface only in the dark.
+- `overrides/kubejs/startup_scripts/no_metal_structures.js`: swaps iron and other metal blocks, anvils, cauldrons, hoppers and blast furnaces in every newly generated structure for plain blocks. `server_scripts/chest_metal.js` cuts the metal in other mods' chests.
+- `overrides/kubejs/server_scripts/tnw_debug.js`: `/tnwdebug`, a log for test servers. Delete it before the release.
 - `overrides/kubejs/server_scripts/storm_siren.js`: when acid storms come (every 35 to 50 minutes of play, counted in the world), and the siren 30 seconds before each one. Weather Settings no longer starts storms.
 - `overrides/kubejs/server_scripts/black_fog.js` and `startup_scripts/black_fog.js`: the black fog night. The first can come on night 5, then about one night in six.
 - `tools/make-sounds.py` makes the siren and fog sounds (needs numpy, scipy and ffmpeg).
