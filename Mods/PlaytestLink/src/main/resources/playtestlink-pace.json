@@ -1,10 +1,11 @@
 {
-  "staleMinutes": 40,
+  "staleMinutes": 45,
   "milestones": [
     {"name": "First iron ingot", "item": "minecraft:iron_ingot", "from": 20, "to": 75},
-    {"name": "Full iron armour", "armor": "minecraft:iron_", "from": 45, "to": 150},
+    {"name": "Full iron armour", "armor": "minecraft:iron_", "from": 40, "to": 150},
     {"name": "First diamond", "item": "minecraft:diamond", "from": 60, "to": 240},
-    {"name": "Hale beaten", "kill": "nuclearcraft:feral_ghoul_boss", "from": 210, "to": 540},
+    {"name": "Full radiation suit", "armor": "(nuclearcraft|mekanism):(hazmat|hev)_", "from": 150, "to": 420},
+    {"name": "Hale beaten", "kill": "nuclearcraft:feral_ghoul_boss", "from": 180, "to": 540},
     {"name": "The Otherside", "dimension": "deeperdarker:otherside", "from": 240, "to": 660},
     {"name": "The Moon", "dimension": "ad_astra:moon", "from": 300, "to": 780}
   ]

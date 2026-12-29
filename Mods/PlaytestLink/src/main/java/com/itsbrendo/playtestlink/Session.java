@@ -179,9 +179,9 @@ final class Session {
             for (int i = 0; i < p.getInventory().getContainerSize(); i++) if (id(p.getInventory().getItem(i)).equals(id)) return true;
         }
         if (m.has("armor")) {
-            String start = m.get("armor").getAsString();
+            var start = java.util.regex.Pattern.compile(m.get("armor").getAsString());
             for (EquipmentSlot slot : EquipmentSlot.values())
-                if (slot.isArmor() && !id(p.getItemBySlot(slot)).startsWith(start)) return false;
+                if (slot.isArmor() && !start.matcher(id(p.getItemBySlot(slot))).lookingAt()) return false;
             return true;
         }
         return m.has("dimension") && p.level().dimension().location().toString().equals(m.get("dimension").getAsString());
