@@ -87,7 +87,7 @@ EntityEvents.death(event => {
   const { entity, level, server, source } = event
   if (!server || !dbgOn(server) || !entity.isPlayer()) return
   const by = source.actual
-  dbgLog('DEATH ' + entity.username + ' at ' + dbgPos(entity) + ' in ' + dbgDim(level) + ' | by ' + source.getMsgId() + (by ? ' from ' + by.type : '') +
+  dbgLog('DEATH ' + entity.username + ' at ' + dbgPos(entity) + ' in ' + dbgDim(level) + ' | by ' + source.getType() + (by ? ' from ' + by.type : '') +
     ' | ' + dbgLightAt(level, entity.blockPosition()) + ' | raining ' + level.isRaining() + ' | ' + dbgTime(server))
 })
 
