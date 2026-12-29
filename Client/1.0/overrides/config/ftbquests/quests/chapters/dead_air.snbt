@@ -325,7 +325,7 @@
 			description: [
 				"&eKill 12 Feral Ghouls. Break their spawners.&r"
 				""
-				"They were the people in here. Their hits give you radiation."
+				"They were the people in here. Every hit is radiation, and ten will make you too weak to fight. Use RadAway before that."
 			]
 			id: "4AE69DC9FCF96F53"
 			rewards: [

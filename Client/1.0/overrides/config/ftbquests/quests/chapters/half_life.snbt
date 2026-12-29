@@ -126,7 +126,7 @@
 		}
 		{
 			dependencies: ["4BFE7E7883ABE8D5"]
-			description: ["You cannot fight what you cannot measure. Turn a raw porkchop into Gelatin in the Manufactory, then build a Dosimeter and watch the number climb."]
+			description: ["You cannot fight what you cannot measure. Spider Pigs carry raw porkchops at night. Grind one into Gelatin in the Manufactory, then build a Dosimeter and watch the number climb."]
 			id: "16B2D43A7AC1D748"
 			rewards: [
 				{

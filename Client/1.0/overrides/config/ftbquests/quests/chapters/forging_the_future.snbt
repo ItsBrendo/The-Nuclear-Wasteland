@@ -237,7 +237,7 @@
 		}
 		{
 			dependencies: ["681850369FCAEEFE"]
-			description: ["Before you get steel, you need Enriched Iron. Infuse your raw iron and watch it evolve."]
+			description: ["Before you get steel, you need Enriched Iron. Put iron ingots and coal in the Metallurgic Infuser and watch the iron evolve."]
 			id: "1F5981FB9950ED02"
 			rewards: [
 				{
@@ -345,7 +345,7 @@
 		}
 		{
 			dependencies: ["1F5981FB9950ED02"]
-			description: ["Smelt Enriched Iron to produce Steel Dust, then fire it. Steel is your gateway to serious machinery."]
+			description: ["Infuse Enriched Iron with coal a second time to get Steel Dust, then fire it in a furnace. Steel is your gateway to serious machinery."]
 			id: "2E9E279C5AB267EF"
 			rewards: [
 				{

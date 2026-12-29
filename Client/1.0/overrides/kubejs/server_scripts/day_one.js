@@ -20,6 +20,8 @@ const HINTS = {
   dig: ['Watch your step down here. The red pools are blood, and they kill in seconds. Put a block on top before you walk past.'],
   crowd: ['Most of the dead hide underground. Dig your own narrow tunnel, light it and block it behind you. Open caves are full.'],
   dusk: ['It is getting dark. The first night is quiet, but the ones after it are not. Close every gap in your shelter tonight.'],
+  lost: ['You are back with nothing, and it is dark. Do not fight. Run from the dead, dig straight down four blocks and cover your head.',
+    'Your things are safe in your body until you fetch them. Go in daylight, with a new pickaxe and food.'],
   dose: ['The fog is getting to you. Weakness is close, and after about 90 minutes without protection the poison does not stop.',
     'Raw meat, golden food and Vegemite on Toast take a little off the dose. RadAway takes off a lot.']
 }
@@ -62,6 +64,14 @@ PlayerEvents.tick(event => {
     const radiation = player.getCapability(HintRadiation.PLAYER_RADIATION).orElse(null)
     if (radiation && radiation.getRadiation() > DOSE_WEAK * 0.8) hint(player, 'dose')
   }
+})
+
+// Dying at night without a bed drops you in the open among the husks, and most players die again there.
+PlayerEvents.respawned(event => {
+  const { player, level } = event
+  const time = level.dayTime() % 24000
+  if (time < 12500 || time > 23800 || player.creative || player.spectator) return
+  if (player.armorValue == 0) hint(player, 'lost')
 })
 
 // "Ashes and Echoes": 8 logs of any kind, because the nearest trees are often not dead ones.

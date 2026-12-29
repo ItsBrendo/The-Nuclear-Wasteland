@@ -400,6 +400,48 @@
       "minecraft:stray",
       "minecraft:cave_spider"
     ],
+    "persecond": 0.1,
+    "attempts": 20,
+    "amount": {
+      "minimum": 4,
+      "maximum": 8
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 15,
+      "maxheight": 49,
+      "minheight": -100,
+      "maxthis": 33
+    }
+  },
+  {
+    "phase": "after_day_4",
+    "mob": [
+      "monsterplus:glow_skeleton",
+      "minecraft:stray",
+      "minecraft:cave_spider"
+    ],
+    "persecond": 0.25,
+    "attempts": 20,
+    "amount": {
+      "minimum": 8,
+      "maximum": 16
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 15,
+      "maxheight": 49,
+      "minheight": -100,
+      "maxthis": 66
+    }
+  },
+  {
+    "phase": "after_day_7",
+    "mob": [
+      "monsterplus:glow_skeleton",
+      "minecraft:stray",
+      "minecraft:cave_spider"
+    ],
     "persecond": 0.5,
     "attempts": 20,
     "amount": {

@@ -144,7 +144,7 @@
 		}
 		{
 			dependencies: ["19D62393A4F19924"]
-			description: ["The old world ran on oil and it burned for it. Refine what is left into something that burns hotter. Grime Balls from the Otherside can be melted down into oil."]
+			description: ["The old world ran on oil and it burned for it. Refine what is left into something that burns hotter. Melt Grime Balls from the Otherside into oil in a Magma Crucible. Thirty of them fuel one launch."]
 			id: "764BC467280F9C2A"
 			rewards: [
 				{
