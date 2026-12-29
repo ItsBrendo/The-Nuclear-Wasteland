@@ -1,3 +1,4 @@
 # Mod downloads and the built server pack are too big for GitHub
 Client/1.0/.mod-cache/
 *-server.zip
+__pycache__/
