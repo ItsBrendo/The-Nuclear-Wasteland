@@ -1,0 +1,12 @@
+{
+  "feral_ghoul_charge": {
+    "replace": true,
+    "sounds": [{ "name": "nuclearcraft:entity/feral_ghoul_charge", "volume": 0.35 }],
+    "subtitle": "sound_event.nuclearcraft.feral_ghoul.idle"
+  },
+  "feral_ghoul_death": {
+    "replace": true,
+    "sounds": [{ "name": "nuclearcraft:entity/feral_ghoul_death", "volume": 0.5 }],
+    "subtitle": "sound_event.nuclearcraft.feral_ghoul.death"
+  }
+}

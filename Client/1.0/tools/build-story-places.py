@@ -55,12 +55,13 @@ class Build:
         self.set(x, y, z, f"minecraft:chest[facing={facing}]",
                  f'{{id:"minecraft:chest",LootTable:"tnw:chests/{table}"}}')
 
-    def ghouls(self, x, y, z, count=2, cap=5):
+    def ghouls(self, x, y, z, count=1, cap=2):
+        """A slow spawner: one ghoul every 30 to 60 seconds, two at a time at most."""
         entity = ('{entity:{id:"nuclearcraft:feral_ghoul"},'
                   "custom_spawn_rules:{block_light_limit:{min_inclusive:0,max_inclusive:15},"
                   "sky_light_limit:{min_inclusive:0,max_inclusive:15}}}")
         self.set(x, y, z, "minecraft:spawner",
-                 '{id:"minecraft:mob_spawner",Delay:40s,MinSpawnDelay:300s,MaxSpawnDelay:700s,'
+                 '{id:"minecraft:mob_spawner",Delay:40s,MinSpawnDelay:600s,MaxSpawnDelay:1200s,'
                  f"SpawnCount:{count}s,MaxNearbyEntities:{cap}s,RequiredPlayerRange:14s,SpawnRange:4s,"
                  f"SpawnData:{entity},SpawnPotentials:[{{weight:1,data:{entity}}}]}}")
 
@@ -208,7 +209,7 @@ def shelter():
         for z in (4, 5, 6, 7):
             b.set(x, f + 1, z, "minecraft:spruce_fence")
             b.set(x, f + 2, z, "minecraft:spruce_pressure_plate")
-    b.ghouls(29, f + 1, 3)
+    b.set(29, f + 1, 3, "minecraft:cobweb")
     b.set(30, f + 1, 10, "minecraft:barrel[facing=up]", '{id:"minecraft:barrel",LootTable:"tnw:chests/supplies"}')
     for z in (2, 4, 6):
         b.set(30, f + 1, z, "minecraft:smoker[facing=west]")
@@ -223,7 +224,7 @@ def shelter():
     b.ghouls(9, f + 1, 23)
     # generator room
     for x in (22, 25, 28):
-        b.fill(x, f + 1, 21, x, f + 3, 23, "minecraft:iron_block")
+        b.fill(x, f + 1, 21, x, f + 3, 23, "minecraft:polished_basalt[axis=y]")
         b.set(x, f + 2, 20, "minecraft:redstone_lamp[lit=false]")
     b.fill(20, f + 4, 18, 30, f + 4, 18, "minecraft:chain[axis=x]")
     b.chest(30, f + 1, 26, "north", "machines")
@@ -251,7 +252,6 @@ def shelter():
     for x, z in ((4, 13), (22, 15), (28, 13), (15, 4), (17, 22)):
         b.set(x, f + 1, z, "minecraft:cobweb")
     b.set(10, f + 1, 15, "minecraft:skeleton_skull[rotation=3]")
-    b.ghouls(1, f + 1, 14, 1, 3)
     # stairwell up to the hut: x 29..31, z 13..15 is the landing, ladder on the far wall
     b.fill(29, f + 5, 12, 33, top, 16, wall)
     b.fill(30, f + 1, 13, 32, top + 3, 15, "minecraft:air")
@@ -334,8 +334,7 @@ def silo():
         "Under it, in pencil:\n\nTHE FOREMAN WAS STILL DOWN THERE."])
     for x in (c + r + 3, c + r + 7):
         b.set(x, y0 + 4, c, "minecraft:soul_lantern[hanging=true]")
-    b.ghouls(c + 6, 28, c + 5, 2, 4)
-    b.ghouls(c - 5, 19, c - 6, 2, 4)
+    b.ghouls(c - 5, 19, c - 6)
     # surface: ring, half-open blast doors, a way in to the ladder
     for x in range(c - r - 3, c + r + 4):
         for z in range(c - r - 3, c + r + 4):
@@ -348,7 +347,7 @@ def silo():
             elif d <= r + 0.5:
                 b.fill(x, top + 1, z, x, top + 4, z, "minecraft:air")
                 if x > c + 3 and d <= r - 1.0:
-                    b.set(x, top + 1, z, "minecraft:iron_block" if b.rng.random() < 0.3 else "minecraft:light_gray_concrete")
+                    b.set(x, top + 1, z, "minecraft:white_concrete" if b.rng.random() < 0.3 else "minecraft:light_gray_concrete")
     return b
 
 
@@ -452,9 +451,9 @@ GLACIO = ["ad_astra:glacio_snowy_barrens", "ad_astra:glacio_ice_peaks"]
 
 # name: (builder, biomes, spacing, separation, salt, terrain adaptation, map title)
 PLACES = {
-    "relay": (relay, OVERWORLD, 26, 10, 751104101, "beard_thin", "Map to the Radio Mast"),
-    "shelter": (shelter, OVERWORLD, 32, 12, 751104102, "none", "Map to the Shelter"),
-    "silo": (silo, OVERWORLD, 38, 16, 751104103, "none", "Map to the Silo"),
+    "relay": (relay, OVERWORLD, 44, 18, 751104101, "beard_thin", "Map to the Radio Mast"),
+    "shelter": (shelter, OVERWORLD, 54, 22, 751104102, "none", "Map to the Shelter"),
+    "silo": (silo, OVERWORLD, 64, 28, 751104103, "none", "Map to the Silo"),
     "station": (station, MOON, 22, 8, 751104104, "beard_thin", "Map to Wren's Station"),
     "camp": (camp, GLACIO, 22, 8, 751104105, "beard_thin", "Map to Wren's Fire"),
 }
@@ -470,13 +469,19 @@ def write(path, value):
 
 for name, (make, biomes, spacing, separation, salt, adapt, title) in PLACES.items():
     lowest = make().save(name)
+    element = {"element_type": "minecraft:single_pool_element", "location": f"tnw:story/{name}",
+               "projection": "rigid", "processors": "minecraft:empty"}
+    if (DATA / f"structures/story/{name}_dry.nbt").exists():
+        # placed first: air wherever a block would hold water, so a build under a lake stays dry
+        element = {"element_type": "minecraft:list_pool_element", "projection": "rigid",
+                   "elements": [{**element, "location": f"tnw:story/{name}_dry"}, element]}
     write(f"worldgen/template_pool/story/{name}.json", {
         "fallback": "minecraft:empty",
-        "elements": [{"weight": 1, "element": {
-            "element_type": "minecraft:single_pool_element", "location": f"tnw:story/{name}",
-            "projection": "rigid", "processors": "minecraft:empty"}}]})
+        "elements": [{"weight": 1, "element": element}]})
     write(f"worldgen/structure/story/{name}.json", {
-        "type": "minecraft:jigsaw", "biomes": biomes, "step": "surface_structures", "spawn_overrides": {},
+        "type": "minecraft:jigsaw", "biomes": biomes, "step": "surface_structures",
+        # no wild monsters inside, only what the spawners make
+        "spawn_overrides": {"monster": {"bounding_box": "piece", "spawns": []}} if name in ("shelter", "silo") else {},
         "terrain_adaptation": adapt, "start_pool": f"tnw:story/{name}", "size": 1,
         "start_height": {"absolute": lowest - GROUND[name]},
         "project_start_to_heightmap": "WORLD_SURFACE_WG", "max_distance_from_center": 80,
@@ -515,19 +520,19 @@ LOOT = {
                  item("minecraft:string", 2, 6, 4), item("minecraft:leather", 2, 5, 4), item("minecraft:coal", 4, 12, 5))],
     "relay": [pool(1, 1, item("minecraft:compass")), pool(3, 5, *FOOD),
               pool(3, 5, item("minecraft:redstone", 6, 16, 5), item("minecraft:copper_ingot", 6, 14, 5),
-                   item("mekanism:ingot_osmium", 2, 6, 4), item("minecraft:iron_ingot", 3, 8, 5),
+                   item("mekanism:ingot_osmium", 2, 6, 4), item("minecraft:iron_ingot", 1, 3, 3),
                    item("nuclearcraft:radaway", 1, 1, 3), VEIN_BOOK)],
     "infirmary": [pool(2, 3, item("nuclearcraft:radaway", 1, 2)), pool(2, 4, item("minecraft:golden_apple", 1, 2, 4),
                   item("minecraft:golden_carrot", 2, 6, 5), item("minecraft:glass_bottle", 1, 4, 3),
                   item("minecraft:paper", 2, 6, 3), item("nuclearcraft:rad_x", 1, 1, 3))],
-    "machines": [pool(4, 7, item("mekanism:ingot_steel", 4, 10, 6), item("mekanism:alloy_infused", 2, 6, 5),
+    "machines": [pool(4, 7, item("mekanism:ingot_steel", 1, 4, 4), item("mekanism:alloy_infused", 2, 6, 5),
                  item("mekanism:basic_control_circuit", 1, 3, 4), item("minecraft:redstone", 8, 20, 5),
                  item("nuclearcraft:lead_ingot", 4, 12, 5), item("mekanism:energy_tablet", 1, 2, 3),
                  item("mekanism:basic_universal_cable", 4, 8, 4))],
-    "overseer": [pool(1, 1, item("minecraft:golden_apple", 1, 3)), pool(3, 5, item("minecraft:diamond", 1, 4, 4),
+    "overseer": [pool(1, 1, item("minecraft:golden_apple", 1, 3)), pool(3, 5, item("minecraft:diamond", 1, 2, 2),
                  item("minecraft:emerald", 2, 6, 5), item("minecraft:gold_ingot", 4, 10, 5),
                  item("nuclearcraft:radaway", 1, 2, 4), item("minecraft:experience_bottle", 2, 6, 4), VEIN_BOOK)],
-    "silo": [pool(4, 6, item("mekanism:alloy_reinforced", 2, 5, 4), item("minecraft:diamond", 2, 5, 4),
+    "silo": [pool(4, 6, item("mekanism:alloy_reinforced", 2, 5, 4), item("minecraft:diamond", 1, 3, 3),
              item("mekanism:advanced_control_circuit", 1, 3, 4), item("nuclearcraft:plate_basic", 2, 6, 4),
              item("nuclearcraft:radaway", 1, 3, 4), item("minecraft:netherite_scrap", 1, 2, 1), VEIN_BOOK)],
     "station": [pool(4, 6, item("ad_astra:desh_ingot", 2, 6, 5), item("ad_astra:steel_plate", 4, 10, 5),

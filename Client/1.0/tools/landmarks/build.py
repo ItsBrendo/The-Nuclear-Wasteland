@@ -73,7 +73,7 @@ if "town" not in SKIP:
     structure("landmarks/town", "town/square", lowest, size=3, adapt="beard_box")
     entries.append({"structure": "tnw:landmarks/town", "weight": WEIGHTS["town"]})
 write("worldgen/structure_set/landmarks.json", {"structures": entries, "placement": {
-    "type": "minecraft:random_spread", "spacing": 16, "separation": 6, "salt": 751104106}})
+    "type": "minecraft:random_spread", "spacing": 36, "separation": 14, "salt": 751104106}})
 for name in ("ruins", "story_relay", "story_shelter", "story_silo"):
     path = DATA / f"worldgen/structure_set/{name}.json"
     value = json.loads(path.read_text())
@@ -107,6 +107,7 @@ for lowest, items in deep.items():
     sets.append({"structure": f"tnw:{n}", "weight": sum(w for _, w in items)})
 value = json.loads((DATA / "worldgen/structure_set/ruins.json").read_text())
 value["structures"] = sets
+value["placement"].update(spacing=15, separation=7)
 write("worldgen/structure_set/ruins.json", value)
 
 
@@ -189,7 +190,7 @@ WATER = item("pamhc2foodcore:freshwateritem", 1, 3, 6)
 TOAST = item("pamhc2foodextended:vegemiteontoastitem", 1, 2, 4)
 SNACKS = [WATER, TOAST, item("bread", 1, 3, 6), item("dried_kelp", 2, 6, 3), item("baked_potato", 1, 3, 4)]
 RADAWAY = item("nuclearcraft:radaway", weight=1)
-SCRAP = [item("iron_nugget", 4, 12, 6), item("copper_ingot", 2, 6, 5), item("redstone", 2, 6, 3), item("string", 1, 4, 4),
+SCRAP = [item("iron_nugget", 2, 6, 4), item("copper_ingot", 2, 6, 5), item("redstone", 2, 6, 3), item("string", 1, 4, 4),
          item("leather", 1, 3, 4), item("coal", 2, 6, 5), item("torch", 3, 9, 6)]
 LOOT = {
     "wreck": [rolls(1, 2, *SNACKS), rolls(2, 3, *SCRAP)],
@@ -197,20 +198,20 @@ LOOT = {
              item("flint_and_steel", weight=2), item("leather_boots", weight=2), item("clock", weight=1), item("cookie", 2, 6, 3),
              item("string", 1, 4, 3), item("paper", 1, 4, 3), RADAWAY)],
     "shop": [rolls(3, 5, *SNACKS, item("cookie", 3, 8, 4), item("pumpkin_pie", 1, 2, 3), item("golden_carrot", 1, 2, 1)),
-             rolls(1, 2, item("torch", 4, 12, 5), item("bucket", weight=2), item("shears", weight=2), item("coal", 3, 8, 4))],
+             rolls(1, 2, item("torch", 4, 12, 5), item("bucket", weight=1), item("shears", weight=1), item("coal", 3, 8, 4))],
     "luggage": [rolls(1, 2, *SNACKS), rolls(2, 4, item("leather_chestplate", weight=3), item("leather_leggings", weight=3),
                 item("compass", weight=3), item("map", weight=2), item("spyglass", weight=1), item("gold_nugget", 3, 9, 4),
                 item("book", 1, 2, 4), item("name_tag", weight=1), RADAWAY)],
-    "cargo": [rolls(3, 5, item("iron_ingot", 1, 4, 4), item("copper_ingot", 4, 10, 5), item("coal", 4, 12, 5), item("glass", 4, 12, 3),
+    "cargo": [rolls(3, 5, item("iron_ingot", 1, 1, 2), item("copper_ingot", 4, 10, 5), item("coal", 4, 12, 5), item("glass", 4, 12, 3),
               item("slime_ball", 1, 4, 2), item("rail", 4, 10, 2), item("redstone", 3, 8, 3), item("wheat_seeds", 2, 6, 3)),
               rolls(1, 2, *SNACKS)],
-    "works": [rolls(1, 1, item("nuclearcraft:radaway")), rolls(3, 5, item("iron_ingot", 2, 5, 5), item("redstone", 4, 10, 5),
+    "works": [rolls(1, 1, item("nuclearcraft:radaway")), rolls(3, 5, item("iron_ingot", 1, 2, 2), item("redstone", 4, 10, 5),
               item("nuclearcraft:lead_ingot", 2, 6, 4), item("mekanism:ingot_osmium", 1, 4, 3), item("copper_ingot", 4, 10, 4),
               item("nuclearcraft:rad_x", weight=2))],
-    "army": [rolls(2, 3, *SNACKS), rolls(2, 4, item("arrow", 6, 16, 6), item("bow", weight=2), item("shield", weight=2),
-             item("chainmail_helmet", weight=2), item("chainmail_boots", weight=2), item("iron_ingot", 1, 3, 3),
+    "army": [rolls(2, 3, *SNACKS), rolls(2, 4, item("arrow", 6, 16, 6), item("bow", weight=2), item("shield", weight=1),
+             item("chainmail_helmet", weight=1), item("chainmail_boots", weight=1), item("iron_ingot", 1, 1, 2),
              item("gunpowder", 1, 4, 3), RADAWAY)],
-    "stash": [rolls(3, 4, *SNACKS, item("golden_carrot", 1, 3, 3)), rolls(2, 4, item("torch", 6, 16, 5), item("iron_ingot", 1, 4, 4),
+    "stash": [rolls(3, 4, *SNACKS, item("golden_carrot", 1, 3, 3)), rolls(2, 4, item("torch", 6, 16, 5), item("iron_ingot", 1, 1, 2),
               item("golden_apple", weight=1), item("arrow", 4, 12, 4), item("experience_bottle", 1, 3, 2), item("nuclearcraft:radaway", weight=2))],
 }
 for name, pools in LOOT.items():

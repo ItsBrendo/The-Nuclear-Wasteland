@@ -14,6 +14,8 @@
 			description: [
 				"&eBuild a Field Radio.&r"
 				""
+				"It needs Nether Quartz. Dig for quartz ore below y=48 with a stone pickaxe or better. It is common down there."
+				""
 				"Something repeats under the static every night. Right-click the radio to hear the last message again."
 			]
 			id: "232F2990085A4016"
@@ -164,11 +166,14 @@
 		{
 			dependencies: ["2DF208E8E4F6F2AE"]
 			description: [
-				"&eBring an Energy Tablet to power the mast.&r"
+				"&eBring an Energy Tablet to power the mast. It must be at least half charged.&r"
+				""
+				"That is 200,000 FE. Put the tablet in the power slot of a Heat Generator that is burning coal and wait about two minutes."
 				""
 				"Whoever is calling cannot hear you yet."
 			]
 			id: "2CCF6FF4AF3F186B"
+			require_sequential_tasks: true
 			rewards: [
 				{
 					count: 4
@@ -190,12 +195,20 @@
 			]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				consume_items: true
-				id: "239523D8716FD1CA"
-				item: "mekanism:energy_tablet"
-				type: "item"
-			}]
+			tasks: [
+				{
+					icon: "mekanism:energy_tablet"
+					id: "3A5C17E94B20D86F"
+					title: "Charge an Energy Tablet to 200,000 FE"
+					type: "custom"
+				}
+				{
+					consume_items: true
+					id: "239523D8716FD1CA"
+					item: "mekanism:energy_tablet"
+					type: "item"
+				}
+			]
 			title: "Wake the Mast"
 			x: 6.0d
 			y: 0.0d
@@ -323,7 +336,7 @@
 		{
 			dependencies: ["102A7D2F06CA27E5"]
 			description: [
-				"&eKill 12 Feral Ghouls. Break their spawners.&r"
+				"&eKill 5 Feral Ghouls. Break their spawners.&r"
 				""
 				"They were the people in here. Every hit is radiation, and ten will make you too weak to fight. Use RadAway before that."
 			]
@@ -350,7 +363,7 @@
 				entity: "nuclearcraft:feral_ghoul"
 				id: "17455FBD4B8F89A3"
 				type: "kill"
-				value: 12L
+				value: 5L
 			}]
 			title: "The Ones Who Stayed"
 			x: 12.0d

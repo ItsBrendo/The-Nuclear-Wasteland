@@ -1,4 +1,5 @@
 The rain burns. Get under a roof before it starts.
+Acid rain eats wooden roofs, block by block. Cobblestone lasts.
 Radiation builds up slowly. After about 90 minutes without protection, the poison stays.
 Save your RadAway for when the weakness starts.
 A Hazmat Suit blocks most radiation. A HEV Suit, all of it.

@@ -18,7 +18,8 @@ const HINTS = {
     'Your first reward is already waiting in it: torches and food.'
   ],
   party: ['Playing with friends? Open your inventory and click the coloured people at the top left to make a party. Quests then count for everyone in it, and each of you gets the rewards.'],
-  rain: ['The rain is acid. Without armour it kills in about 90 seconds. Get under a roof, or dig into the ground and cover the hole.'],
+  rain: ['The rain is acid. Without armour it kills in about 90 seconds. Get under a roof, or dig into the ground and cover the hole.',
+    'It also eats wood and wool that stand in the open, a block at a time. Patch your roof after a storm, or build it from cobblestone.'],
   siren: ['That siren means acid rain in 30 seconds. Drop everything and get under a roof, or dig in and cover the hole.'],
   fog: ['This is the black fog. It lifts after about six minutes, and nobody can sleep until it does.',
     'Get inside and light it up. If you are caught outside, stay together and listen: you will hear them before you see them.'],
