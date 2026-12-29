@@ -310,7 +310,7 @@
 		}
 		{
 			dependencies: ["2411E66549883D62"]
-			description: ["Iron is the blood of the old world, rusted but not forgotten. Extract it, smelt it, and reshape what once was. Keep the RadAway for when the dose starts to show."]
+			description: ["Iron is the blood of the old world, rusted but not forgotten. Dig for it around y=15. Above y=40 there is very little. Smelt it, and keep the RadAway for when the dose starts to show."]
 			id: "6C8D401F04070B5C"
 			rewards: [
 				{
