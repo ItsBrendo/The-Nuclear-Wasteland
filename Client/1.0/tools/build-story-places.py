@@ -160,7 +160,9 @@ def relay():
                 for x, z in ((11 + i, 4 - w), (11 + i, 4 + w), (11 - w, 4 + i), (11 + w, 4 + i)):
                     b.set(x, y, z, "minecraft:red_concrete" if y % 12 else "minecraft:white_concrete")
         b.set(11, y, 4, "minecraft:chain[axis=y]")
-    b.set(11, 30, 4, "minecraft:redstone_lamp[lit=false]")
+    # The block below keeps the lamp lit, so the mast can be seen at night.
+    b.set(11, 29, 4, "minecraft:redstone_block")
+    b.set(11, 30, 4, "minecraft:redstone_lamp[lit=true]")
     b.set(11, 31, 4, "minecraft:lightning_rod")
     for x, y, z in ((9, 18, 4), (13, 21, 4)):
         b.set(x, y, z, "minecraft:white_concrete")
