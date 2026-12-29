@@ -1,0 +1,158 @@
+// Supply drops: an old army drone still flies its route. Every few days it leaves
+// one crate out in the open, with a column of smoke over it. Everybody hears where
+// it came down, and so do the dead. The loot is medicine and food, never metal, so
+// a drop keeps players alive without skipping the mining.
+
+// Days count from 0, so 2 is the morning of the third day.
+const DROP_FIRST_DAY = 2
+const DROP_EVERY_DAYS = 3
+// When it comes, in ticks after sunrise. Late enough to have finished breakfast,
+// early enough to be back before dark.
+const DROP_TIME = 2000
+// Distance from the player it is aimed at. Far enough to be a trip.
+const DROP_NEAREST = 110
+const DROP_FARTHEST = 190
+// The dead wait until somebody is this close, then rise around the crate.
+const DROP_WAKE = 26
+const DROP_GUARDS = ['minecraft:husk', 'minecraft:husk', 'minecraft:zombie_villager', 'minecraft:stray']
+const DROP_NAME = '§6[Radio]§r '
+const DROP_CRATE = 'minecraft:barrel'
+
+const DropHeightmap = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types')
+const DROP_WAYS = ['east', 'south-east', 'south', 'south-west', 'west', 'north-west', 'north', 'north-east']
+
+function dropWay(dx, dz) {
+  return DROP_WAYS[(Math.round(Math.atan2(dz, dx) / 0.785398) + 8) % 8]
+}
+
+// Rough ground is fine, water and blood are not.
+function dropSpot(level, x, z) {
+  const y = level.getHeight(DropHeightmap.MOTION_BLOCKING_NO_LEAVES, x, z)
+  if (y < 55 || y > 200) return null
+  for (let dx = -1; dx <= 2; dx++) {
+    for (let dz = -1; dz <= 1; dz++) {
+      let ground = level.getBlock(x + dx, y - 1, z + dz).blockState
+      if (!ground.fluidState.isEmpty() || !level.getBlock(x + dx, y, z + dz).blockState.fluidState.isEmpty()) return null
+    }
+  }
+  return level.getBlock(x, y - 1, z).blockState.isSolidRender(level, level.getBlock(x, y - 1, z).pos) ? y : null
+}
+
+function dropRun(server, command) {
+  return server.runCommandSilent('execute in minecraft:overworld run ' + command)
+}
+
+function dropTell(server, text) {
+  server.overworld().getPlayers().forEach(player => player.tell(Text.of(DROP_NAME + text)))
+}
+
+// The crate, and a smoke signal next to it: a campfire on hay smokes 24 blocks high.
+function dropLand(server, target) {
+  const level = server.overworld()
+  for (let i = 0; i < 12; i++) {
+    let angle = Math.random() * 6.28318
+    let far = DROP_NEAREST + Math.random() * (DROP_FARTHEST - DROP_NEAREST)
+    let x = Math.floor(target.x + Math.cos(angle) * far), z = Math.floor(target.z + Math.sin(angle) * far)
+    let y = dropSpot(level, x, z)
+    if (y === null) continue
+    dropRun(server, 'setblock ' + x + ' ' + y + ' ' + z + ' ' + DROP_CRATE + '[facing=up]{LootTable:"tnw:chests/supply_drop",CustomName:\'{"text":"Supply Drop"}\'}')
+    dropRun(server, 'setblock ' + (x + 1) + ' ' + (y - 1) + ' ' + z + ' minecraft:hay_block')
+    dropRun(server, 'setblock ' + (x + 1) + ' ' + y + ' ' + z + ' minecraft:campfire[lit=true,signal_fire=true]')
+    let drop = server.persistentData.getCompound('tnw_drop')
+    drop.putInt('x', x)
+    drop.putInt('y', y)
+    drop.putInt('z', z)
+    drop.putInt('day', Math.floor(level.dayTime() / 24000))
+    drop.putBoolean('lying', true)
+    drop.putBoolean('awake', false)
+    server.persistentData.put('tnw_drop', drop)
+    return drop
+  }
+  return null
+}
+
+function dropCall(server) {
+  const level = server.overworld()
+  const players = level.getPlayers().filter(player => !player.spectator)
+  if (players.length == 0) return false
+  dropClear(server)
+  const drop = dropLand(server, players[Math.floor(Math.random() * players.length)])
+  if (!drop) return false
+  const x = drop.getInt('x'), z = drop.getInt('z')
+  players.forEach(player => {
+    const dx = x - player.x, dz = z - player.z
+    const far = Math.round(Math.sqrt(dx * dx + dz * dz) / 10) * 10
+    // A low engine overhead, going the way the crate went.
+    const at = (player.x + dx * 0.15).toFixed(1) + ' ' + (player.y + 20).toFixed(1) + ' ' + (player.z + dz * 0.15).toFixed(1)
+    server.runCommandSilent('execute as ' + player.username + ' at @s run playsound minecraft:item.elytra.flying ambient @s ' + at + ' 1.4 0.5')
+    player.tell(Text.of(DROP_NAME + 'A supply drone just passed over. Its crate came down about §e' + far + ' blocks ' + dropWay(dx, dz) + '§r of you, at §e' + x + ', ' + z + '§r. Look for the smoke.'))
+    if (!player.persistentData.getBoolean('tnw_hint_drop')) {
+      player.persistentData.putBoolean('tnw_hint_drop', true)
+      player.tell(Text.of(DROP_NAME + 'It holds food and medicine for one, and it is gone by tomorrow. The dead heard it too.'))
+    }
+  })
+  return true
+}
+
+// Takes away a crate nobody opened, and the smoke. Leaves everything a player changed.
+function dropClear(server) {
+  const drop = server.persistentData.getCompound('tnw_drop')
+  if (!drop.contains('x')) return
+  const x = drop.getInt('x'), y = drop.getInt('y'), z = drop.getInt('z')
+  const level = server.overworld()
+  if (drop.getBoolean('lying') && level.getBlock(x, y, z).id == DROP_CRATE) level.getBlock(x, y, z).set('minecraft:air')
+  if (level.getBlock(x + 1, y, z).id == 'minecraft:campfire') level.getBlock(x + 1, y, z).set('minecraft:air')
+  if (level.getBlock(x + 1, y - 1, z).id == 'minecraft:hay_block') level.getBlock(x + 1, y - 1, z).set('minecraft:coarse_dirt')
+  server.persistentData.remove('tnw_drop')
+}
+
+// More friends, more dead. They rise in a ring, never right beside anybody.
+function dropWake(server, drop, near) {
+  const level = server.overworld()
+  const x = drop.getInt('x'), z = drop.getInt('z')
+  const count = 3 + 2 * Math.min(near.length, 5)
+  for (let i = 0, made = 0; i < count * 5 && made < count; i++) {
+    let angle = Math.random() * 6.28318, far = 5 + Math.random() * 9
+    let mx = Math.floor(x + Math.cos(angle) * far), mz = Math.floor(z + Math.sin(angle) * far)
+    let my = level.getHeight(DropHeightmap.MOTION_BLOCKING_NO_LEAVES, mx, mz)
+    if (level.getPlayers().some(player => player.distanceToSqr(mx + 0.5, my, mz + 0.5) < 144)) continue
+    if (!level.getBlock(mx, my - 1, mz).blockState.fluidState.isEmpty()) continue
+    dropRun(server, 'summon ' + DROP_GUARDS[made % DROP_GUARDS.length] + ' ' + (mx + 0.5) + ' ' + my + ' ' + (mz + 0.5))
+    dropRun(server, 'particle minecraft:large_smoke ' + (mx + 0.5) + ' ' + (my + 1) + ' ' + (mz + 0.5) + ' 0.3 0.6 0.3 0.01 20')
+    made++
+  }
+  dropRun(server, 'playsound minecraft:entity.zombie_villager.ambient hostile @a ' + x + ' ' + drop.getInt('y') + ' ' + z + ' 2 0.6')
+  drop.putBoolean('awake', true)
+}
+
+ServerEvents.tick(event => {
+  const { server } = event
+  if (server.tickCount % 20 != 0) return
+  const level = server.overworld()
+  const data = server.persistentData
+  const day = Math.floor(level.dayTime() / 24000)
+  const time = level.dayTime() % 24000
+
+  if (day >= DROP_FIRST_DAY && time >= DROP_TIME && time < 8000 && day - data.getInt('tnw_drop_last') >= DROP_EVERY_DAYS - (data.contains('tnw_drop_last') ? 0 : DROP_EVERY_DAYS)) {
+    if (dropCall(server)) data.putInt('tnw_drop_last', day)
+  }
+
+  if (!data.contains('tnw_drop')) return
+  const drop = data.getCompound('tnw_drop')
+  const x = drop.getInt('x'), y = drop.getInt('y'), z = drop.getInt('z')
+  const near = level.getPlayers().filter(player => !player.spectator && player.distanceToSqr(x, y, z) < DROP_WAKE * DROP_WAKE)
+  // Only touch the crate while its chunk is loaded by somebody nearby.
+  if (near.length == 0) {
+    if (day > drop.getInt('day') && time >= 500) dropClear(server)
+    return
+  }
+  if (!drop.getBoolean('lying')) return
+  if (!drop.getBoolean('awake') && near.some(player => !player.creative)) dropWake(server, drop, near)
+  const crate = level.getBlock(x, y, z)
+  // The loot table leaves the crate when somebody opens or breaks it.
+  if (crate.id == DROP_CRATE && crate.entityData && crate.entityData.contains('LootTable')) return
+  drop.putBoolean('lying', false)
+  let first = near[0]
+  near.forEach(player => { if (player.distanceToSqr(x, y, z) < first.distanceToSqr(x, y, z)) first = player })
+  if (server.playerCount > 1) dropTell(server, '§e' + first.username + '§r got to the supply drop first.')
+})
