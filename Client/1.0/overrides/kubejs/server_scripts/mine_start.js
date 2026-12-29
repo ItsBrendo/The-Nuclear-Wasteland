@@ -36,6 +36,9 @@ function isSolidGround(block) {
   return state.fluidState.isEmpty() && state.isSolidRender(block.level, block.pos)
 }
 
+// What the ground is made of where nothing was built.
+const MINE_NATURAL = /^(biomesoplenty:dried_salt|minecraft:(dirt|coarse_dirt|rooted_dirt|grass_block|gravel|clay|stone|granite|diorite|andesite|tuff|calcite|dripstone_block)|.*_ore)$/
+
 // The top block of the ground at a column, or null where there is water, a tree or a building.
 function groundAt(level, x, z) {
   const y = level.getHeight(MineHeightmap.MOTION_BLOCKING_NO_LEAVES, x, z) - 1
@@ -73,11 +76,12 @@ function tryMine(level, exitX, exitZ, dir, strict) {
     if (mine.y + i > g) mine.steps = i
   }
   if (mine.steps < 6) return null
-  // No caves, blood or water next to the room or the way out.
+  // No caves, blood or water next to the room or the way out, and no ruins or their footings.
   let holes = 0
   const look = (x, y, z) => {
     const block = mineBlock(level, mine, x, y, z)
     if (!block.blockState.fluidState.isEmpty()) holes += 1000
+    else if (!MINE_NATURAL.test(String(block.id)) && String(block.id) != 'minecraft:air' && String(block.id) != 'minecraft:cave_air') holes += 1000
     else if (!isSolidGround(block)) holes++
   }
   for (let x = -2; x <= ROOM_X + 2; x++) {

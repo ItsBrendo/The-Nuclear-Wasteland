@@ -51,7 +51,9 @@ PlayerEvents.tick(event => {
   if (player.persistentData.getBoolean('tnw_in_mine')) return
   // Wait for the world to finish loading, or the first message scrolls away unread.
   // After the mine, let the player look around first.
-  if (player.age >= 400 && player.age - player.persistentData.getInt('tnw_out_at') >= 160) hint(player, 'book')
+  // The age starts again at every login, so a time ahead of it is an old one.
+  const outAt = player.persistentData.getInt('tnw_out_at')
+  if (player.age >= 400 && (player.age < outAt || player.age - outAt >= 160)) hint(player, 'book')
   if (player.age >= 800 && player.server.playerCount > 1 && !player.persistentData.getBoolean('tnw_hint_party') && !inParty(player)) {
     hint(player, 'party')
   }
