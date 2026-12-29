@@ -1,4 +1,5 @@
 {
+  "geiger_tick": { "subtitle": "subtitles.tnw.geiger_tick", "sounds": ["nuclearcraft:player/geiger_tick"] },
   "storm_siren": { "subtitle": "subtitles.tnw.storm_siren", "sounds": ["tnw:storm_siren"] },
   "storm_siren_inside": { "subtitle": "subtitles.tnw.storm_siren", "sounds": ["tnw:storm_siren_inside"] },
   "fog_in": { "subtitle": "subtitles.tnw.fog_in", "sounds": ["tnw:fog_in"] },

@@ -17,7 +17,7 @@
 			description: [
 				"&eBuild a Geiger Counter.&r"
 				""
-				"The silo is still radioactive. This shows how bad the ground is."
+				"The silo is still radioactive. This shows how bad the ground is, and it hears hot places from further away than your badge."
 			]
 			id: "21FA1D2F54107C97"
 			rewards: [

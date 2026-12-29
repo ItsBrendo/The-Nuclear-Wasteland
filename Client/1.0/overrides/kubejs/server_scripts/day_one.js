@@ -23,6 +23,8 @@ const HINTS = {
   siren: ['That siren means acid rain in 30 seconds. Drop everything and get under a roof, or dig in and cover the hole.'],
   fog: ['This is the black fog. It lifts after about six minutes, and nobody can sleep until it does.',
     'Get inside and light it up. If you are caught outside, stay together and listen: you will hear them before you see them.'],
+  hot: ['Hear that ticking? It is your radiation badge. The faster it ticks, the closer you are to something hot.',
+    'Be quick or stay out. A hazmat suit slows the dose, and RadAway takes it off again.'],
   water: ['The water is poisoned. Get out of it, and boil it in a wooden bucket over a campfire before you drink.'],
   dig: ['Watch your step down here. The red pools are blood, and they kill in seconds. Put a block on top before you walk past.'],
   crowd: ['Most of the dead hide underground. Dig your own narrow tunnel, light it and block it behind you. Open caves are full.'],
