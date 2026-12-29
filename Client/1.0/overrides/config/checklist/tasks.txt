@@ -7,10 +7,11 @@ CurseForge Link: [https://www.curseforge.com/minecraft/modpacks/the-nuclear-wast
 Rent a server with BisectHosting (partner link, it supports the pack): [https://url-shortener.curseforge.com/lkZBi](https://url-shortener.curseforge.com/lkZBi)
 ===
 #Day 1
-#I came to consciousness face-down in the dirt.\nNo memory of before. No idea how long I was out.\n \nThe sky was the color of ash.\nThe air smelled of burning metal and something worse.\nMouth tasting of copper. Lungs burning with every breath.\n \nI needed to move.\nStanding still out here means dying.
+#I came to consciousness face-down in the dirt.\nNo memory of before. No idea how long I was out.\n \nThe tunnel had come down behind me.\nThe only way left was up.\n \nThe sky was the wrong color when I got there.\nThe air smelled of burning metal and something worse.\nMouth tasting of copper. Lungs burning with every breath.\n \nI needed to move.\nStanding still out here means dying.
 ===
 #Survive the First Day
-Open your inventory, click the book button at the top left and claim the free pickaxe, torches and food
+Dig up out of the mine through the loose dirt
+Open your inventory, click the book button at the top left and claim the free torches and food
 Get under a roof when it rains, the rain kills in 90 seconds
 Stay out of the water, it is poisoned
 Find something to eat

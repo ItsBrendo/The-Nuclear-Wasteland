@@ -10,9 +10,12 @@ const FTBTeams = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI')
 const HintRadiation = Java.loadClass('igentuman.nc.radiation.data.PlayerRadiationProvider')
 
 const HINTS = {
+  wake: ['The tunnel came down behind you, and the way out is blocked. Dig up through the loose dirt next to the WAY OUT sign. Your hands are enough.'],
+  mine: ['You are back in the mine, and the way out has caved in again. The dead cannot get in here, so at night it is safest to wait for daylight.',
+    'Your things are safe in your body until you fetch them.'],
   book: [
     'New here? Open your inventory and click the book button at the top left. That is the quest book.',
-    'Your first reward is already waiting in it: a pickaxe, torches and food.'
+    'Your first reward is already waiting in it: torches and food.'
   ],
   party: ['Playing with friends? Open your inventory and click the coloured people at the top left to make a party. Quests then count for everyone in it, and each of you gets the rewards.'],
   rain: ['The rain is acid. Without armour it kills in about 90 seconds. Get under a roof, or dig into the ground and cover the hole.'],
@@ -44,8 +47,13 @@ PlayerEvents.tick(event => {
   const { player, level } = event
   if (player.age % 20 != 0 || player.creative || player.spectator) return
   if (String(level.dimension) != 'minecraft:overworld') return
+  // Still in the mine where the game starts (see mine_start.js).
+  if (player.persistentData.getBoolean('tnw_in_mine')) return
   // Wait for the world to finish loading, or the first message scrolls away unread.
-  if (player.age >= 400) hint(player, 'book')
+  // After the mine, let the player look around first.
+  // The age starts again at every login, so a time ahead of it is an old one.
+  const outAt = player.persistentData.getInt('tnw_out_at')
+  if (player.age >= 400 && (player.age < outAt || player.age - outAt >= 160)) hint(player, 'book')
   if (player.age >= 800 && player.server.playerCount > 1 && !player.persistentData.getBoolean('tnw_hint_party') && !inParty(player)) {
     hint(player, 'party')
   }
@@ -64,14 +72,6 @@ PlayerEvents.tick(event => {
     const radiation = player.getCapability(HintRadiation.PLAYER_RADIATION).orElse(null)
     if (radiation && radiation.getRadiation() > DOSE_WEAK * 0.8) hint(player, 'dose')
   }
-})
-
-// Dying at night without a bed drops you in the open among the husks, and most players die again there.
-PlayerEvents.respawned(event => {
-  const { player, level } = event
-  const time = level.dayTime() % 24000
-  if (time < 12500 || time > 23800 || player.creative || player.spectator) return
-  if (player.armorValue == 0) hint(player, 'lost')
 })
 
 // "Ashes and Echoes": 8 logs of any kind, because the nearest trees are often not dead ones.

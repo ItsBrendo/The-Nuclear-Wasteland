@@ -14,6 +14,7 @@ Minecraft 1.20.1, Forge 47.4.1. Mod files are not stored here. The CurseForge ap
 - `overrides/kubejs/`: recipes, loot, radiation and Otherside scripts
 - `overrides/config/ftbquests/`: the FTB Quests chapters (213 quests with rewards, in 17 chapters and four sections), shown beside the diary
 - `overrides/kubejs/server_scripts/story.js`: the story events (radio, tapes, the boss at the silo, Wren). What Wren says after each quest is in `story_lines.js`.
+- `overrides/kubejs/server_scripts/mine_start.js`: the start. New worlds get a small sealed mine 40 blocks or more from the world spawn. New players wake up in it, and so do players who die without a bed. Older worlds keep the surface start.
 - `overrides/kubejs/data/tnw/`: the ruins, plus the five story places with their loot and maps. `tools/build-story-places.py` makes the story places (needs `pip install nbtlib`).
 - `mods.json`: the file name of every mod, and whether the server needs it
 - `overrides/config/bhmenu-client.toml`: the BisectHosting entry on the multiplayer screen. `pack_id` is the pack's number at BisectHosting, and `partner_id` is the partner number that orders are credited to.
