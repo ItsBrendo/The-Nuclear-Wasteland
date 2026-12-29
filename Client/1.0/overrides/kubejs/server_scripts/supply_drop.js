@@ -105,7 +105,11 @@ function dropClear(server) {
   if (!drop.contains('x')) return
   const x = drop.getInt('x'), y = drop.getInt('y'), z = drop.getInt('z')
   const level = server.overworld()
-  if (drop.getBoolean('lying') && level.getBlock(x, y, z).id == DROP_CRATE) level.getBlock(x, y, z).set('minecraft:air')
+  if (drop.getBoolean('lying') && level.getBlock(x, y, z).id == DROP_CRATE) {
+    // Without this, the crate would spill its loot on the ground as it goes.
+    level.getBlock(x, y, z).entity.setLootTable(new ResourceLocation('minecraft:empty'), 0)
+    level.getBlock(x, y, z).set('minecraft:air')
+  }
   if (level.getBlock(x + 1, y, z).id == 'minecraft:campfire') level.getBlock(x + 1, y, z).set('minecraft:air')
   if (level.getBlock(x + 1, y - 1, z).id == 'minecraft:hay_block') level.getBlock(x + 1, y - 1, z).set('minecraft:coarse_dirt')
   server.persistentData.remove('tnw_drop')
