@@ -115,7 +115,7 @@ function dropClear(server) {
 function dropWake(server, drop, near) {
   const level = server.overworld()
   const x = drop.getInt('x'), z = drop.getInt('z')
-  const count = 3 + 2 * Math.min(near.length, 5)
+  const count = 2 + 2 * Math.min(near.length, 5)
   for (let i = 0, made = 0; i < count * 5 && made < count; i++) {
     let angle = Math.random() * 6.28318, far = 5 + Math.random() * 9
     let mx = Math.floor(x + Math.cos(angle) * far), mz = Math.floor(z + Math.sin(angle) * far)
