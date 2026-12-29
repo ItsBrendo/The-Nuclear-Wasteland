@@ -1,0 +1,15 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "biomesoplenty:wasteland"
+  ],
+  "features": [
+    "tnw:plants/toxic",
+    "tnw:plants/sulphur",
+    "tnw:plants/blue_glow",
+    "tnw:plants/burnt",
+    "tnw:plants/rust",
+    "tnw:plants/salt"
+  ],
+  "step": "top_layer_modification"
+}

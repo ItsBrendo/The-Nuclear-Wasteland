@@ -1,0 +1,87 @@
+{
+  "name": "tnw:town/houses",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:town/cottage",
+        "projection": "rigid",
+        "processors": "tnw:keep_water"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:town/blue_house",
+        "projection": "rigid",
+        "processors": "tnw:keep_water"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:town/terrace",
+        "projection": "rigid",
+        "processors": "tnw:keep_water"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:town/shop",
+        "projection": "rigid",
+        "processors": "tnw:keep_water"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:town/fuel_station",
+        "projection": "rigid",
+        "processors": "tnw:keep_water"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:town/flats",
+        "projection": "rigid",
+        "processors": "tnw:keep_water"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:town/chapel",
+        "projection": "rigid",
+        "processors": "tnw:keep_water"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:town/playground",
+        "projection": "rigid",
+        "processors": "tnw:keep_water"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:town/diner",
+        "projection": "rigid",
+        "processors": "tnw:keep_water"
+      }
+    }
+  ]
+}

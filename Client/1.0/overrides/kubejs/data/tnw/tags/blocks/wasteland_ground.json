@@ -1,0 +1,14 @@
+{
+  "values": [
+    "biomesoplenty:dried_salt",
+    "minecraft:gravel",
+    "minecraft:sand",
+    "minecraft:dirt",
+    "minecraft:coarse_dirt",
+    "minecraft:grass_block",
+    {
+      "id": "nuclearcraft:wasteland_earth",
+      "required": false
+    }
+  ]
+}

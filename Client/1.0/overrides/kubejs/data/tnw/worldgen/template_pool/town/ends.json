@@ -1,0 +1,24 @@
+{
+  "name": "tnw:town/ends",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:town/end_bus",
+        "projection": "rigid",
+        "processors": "tnw:keep_water"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:town/end_sign",
+        "projection": "rigid",
+        "processors": "tnw:keep_water"
+      }
+    }
+  ]
+}

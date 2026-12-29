@@ -9,6 +9,10 @@
     "type": "minecraft:random_spread",
     "spacing": 38,
     "separation": 16,
-    "salt": 751104103
+    "salt": 751104103,
+    "exclusion_zone": {
+      "other_set": "tnw:landmarks",
+      "chunk_count": 3
+    }
   }
 }
