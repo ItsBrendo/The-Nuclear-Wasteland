@@ -76,7 +76,7 @@
       "dimension": "minecraft:overworld",
       "mindist": 30,
       "minheight": 60,
-      "maxthis": 10
+      "maxlocal": 10
     }
   },
   {
@@ -92,7 +92,7 @@
       "dimension": "minecraft:overworld",
       "mindist": 30,
       "minheight": 60,
-      "maxthis": 25
+      "maxlocal": 25
     }
   },
   {
@@ -108,7 +108,7 @@
       "dimension": "minecraft:overworld",
       "mindist": 30,
       "minheight": 60,
-      "maxthis": 10
+      "maxlocal": 10
     }
   },
   {
@@ -124,7 +124,7 @@
       "dimension": "minecraft:overworld",
       "mindist": 30,
       "minheight": 60,
-      "maxthis": 25
+      "maxlocal": 25
     }
   },
   {
@@ -188,7 +188,7 @@
       "dimension": "minecraft:overworld",
       "mindist": 30,
       "minheight": 60,
-      "maxthis": 10
+      "maxlocal": 10
     }
   },
   {
@@ -204,7 +204,7 @@
       "dimension": "minecraft:overworld",
       "mindist": 30,
       "minheight": 60,
-      "maxthis": 25
+      "maxlocal": 25
     }
   },
   {
