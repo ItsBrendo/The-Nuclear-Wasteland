@@ -96,11 +96,7 @@ PlayerEvents.loggedOut(event => { if (dbgOn(event.server)) dbgLog('LEAVE ' + eve
 
 ServerEvents.tick(event => {
   const server = event.server
-  if (dbgQueue.length > 0) {
-    const queue = dbgQueue
-    dbgQueue = []
-    queue.forEach(e => dbgSpawnLine(server, e))
-  }
+  if (dbgQueue.length > 0) dbgQueue.splice(0, dbgQueue.length).forEach(e => dbgSpawnLine(server, e))
   if (server.tickCount % 20 != 0 || !dbgOn(server)) return
   const over = server.overworld()
   const weather = over.isThundering() ? 'thunderstorm' : over.isRaining() ? 'rain' : 'clear'
