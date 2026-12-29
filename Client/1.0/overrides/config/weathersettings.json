@@ -20,7 +20,7 @@
         },
         "thunder": {
           "command": "weather thunder",
-          "weight": 100,
+          "weight": 0,
           "duration": 200,
           "clearDuration": 3600
         }
