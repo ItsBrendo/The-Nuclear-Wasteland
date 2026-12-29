@@ -1,4 +1,4 @@
-# Mods in 1.0 (153)
+# Mods in 1.0 (154)
 
 Installed automatically from `manifest.json` when the pack is imported.
 
@@ -40,6 +40,7 @@ Installed automatically from `manifest.json` when the pack is imported.
 - Configured Defaults (`ConfiguredDefaults-v8.0.4-1.20.1-Forge.jar`)
 - Controlling (`Controlling-forge-1.20.1-12.0.2.jar`)
 - CoroUtil (`coroutil-forge-1.20.1-1.3.7.jar`)
+- Corrosive Rain (`corrosiverain-forge-1.20.1-1.0.0.jar`)
 - Corpse (`corpse-forge-1.20.1-1.0.23.jar`)
 - Corpse x Curios API Compat (`corpsecurioscompat-1.20.1-Forge-3.1.3.jar`)
 - CraterLib (`CraterLib-Forge-1.20-3.1.1.jar`)

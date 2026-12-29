@@ -151,5 +151,6 @@
   {"projectID": 536660, "fileID": 4769518, "file": "YungsBridges-1.20-Forge-4.0.3.jar", "server": true},
   {"projectID": 480006, "fileID": 4769514, "file": "YungsExtras-1.20-Forge-4.0.3.jar", "server": true},
   {"projectID": 968868, "fileID": 7335229, "file": "Zeta-1.0-31.jar", "server": true},
-  {"projectID": 585546, "fileID": 8394683, "file": "BHMenu-Forge-1.20.1-2.4.4.jar", "server": false}
+  {"projectID": 585546, "fileID": 8394683, "file": "BHMenu-Forge-1.20.1-2.4.4.jar", "server": false},
+  {"projectID": 1912156, "fileID": 10675308, "file": "corrosiverain-forge-1.20.1-1.0.0.jar", "server": true}
 ]
