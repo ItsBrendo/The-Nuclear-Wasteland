@@ -10,7 +10,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["Near the depths of the wasteland, dark seams of strange ore cling to the stone. Resistant to time and decay, these fragments—Ancient Debris—can be refined into scrap. Combine it with gold to forge an ingot worthy of legends."]
+			description: ["Near the depths of the wasteland, dark seams of strange ore cling to the stone. Resistant to time and decay, these fragments—Ancient Debris—can be refined into scrap. Combine it with gold to forge an ingot worthy of legends. It is very rare. Piglins in the Overcast Columns, a part of the Otherside, sometimes carry a finished ingot."]
 			id: "799ECA59655E3539"
 			rewards: [
 				{
@@ -168,7 +168,7 @@
 			description: [
 				"The Warden’s Heart pulses even after death—its purpose unclear, its pull undeniable. Somewhere within the ancient city's ruins, deep structures respond to its presence. Use it wisely... and the path to the Otherside may open."
 				"{@pagebreak}"
-				"Find a Portal Frame in the Ancient City (it's massive and near the centre) and activate it by right clicking with the Heart of the Deep... Make sure to clear any sculk that has spread on the frame... The portal will then light up. HINT: The Nether and The End are replaced with this dimension."
+				"Find a Portal Frame in the Ancient City (it's massive and near the centre), stand inside it and right click the bottom edge with the Heart of the Deep... Make sure to clear any sculk that has spread on the frame... The portal will then light up. HINT: The Nether and The End are replaced with this dimension."
 			]
 			id: "5F9FD9D630F62045"
 			rewards: [

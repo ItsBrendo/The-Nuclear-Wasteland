@@ -115,7 +115,7 @@
 		}
 		{
 			dependencies: ["19D62393A4F19924"]
-			description: ["A rocket needs solid ground beneath it, and there is little of that left. Lay nine launch pads in a three by three square, out in the open, with nothing but fog above."]
+			description: ["A rocket needs solid ground beneath it, and there is little of that left. One launch pad unfolds into a three by three square. Lay it out in the open, with nothing but fog above."]
 			id: "57996403646F4F4D"
 			rewards: [
 				{
@@ -132,9 +132,8 @@
 			]
 			tasks: [
 				{
-					count: 9L
 					id: "1B2BA285C92D9A0E"
-					item: { Count: 9, id: "ad_astra:launch_pad" }
+					item: "ad_astra:launch_pad"
 					type: "item"
 				}
 			]
@@ -172,7 +171,7 @@
 		}
 		{
 			dependencies: ["19D62393A4F19924"]
-			description: ["There is no air up there, poisoned or otherwise. Build an Oxygen Loader, fill your suit before you leave, and check the seals twice."]
+			description: ["There is no air up there, poisoned or otherwise. Build an Oxygen Loader and fill your suit before you leave. A full suit lasts about 12 minutes. Fill a few Gas Tanks too, and right click one to refill your suit."]
 			id: "7FD5ABE6D0C14FB6"
 			rewards: [
 				{
@@ -224,7 +223,7 @@
 				"764BC467280F9C2A"
 				"7FD5ABE6D0C14FB6"
 			]
-			description: ["Below you, the wasteland shrinks to a yellow smear. For the first time since the blast, the sky is clear. Pack another launch pad and enough fuel for the trip home."]
+			description: ["Below you, the wasteland shrinks to a yellow smear. For the first time since the blast, the sky is clear. Pack another launch pad and three buckets of fuel for the trip home."]
 			id: "5B47548382DC17BB"
 			rewards: [
 				{
@@ -396,7 +395,7 @@
 		}
 		{
 			dependencies: ["3961912137957501"]
-			description: ["The inner planets are closer to the fire than Earth ever was. Your third rocket has to survive what the wasteland never threw at you."]
+			description: ["The inner planets are closer to the fire than Earth ever was. &eYour Space Suit burns away there in seconds.&r Build the Netherite Space Suit from Ostrum and netherite armour before you fly."]
 			id: "59A31754B49F9B94"
 			rewards: [
 				{
@@ -415,6 +414,26 @@
 				{
 					id: "1B2B3A478D589AE0"
 					item: "ad_astra:tier_3_rocket"
+					type: "item"
+				}
+				{
+					id: "4D1C7A90E35B2F01"
+					item: "ad_astra:netherite_space_helmet"
+					type: "item"
+				}
+				{
+					id: "4D1C7A90E35B2F02"
+					item: "ad_astra:netherite_space_suit"
+					type: "item"
+				}
+				{
+					id: "4D1C7A90E35B2F03"
+					item: "ad_astra:netherite_space_pants"
+					type: "item"
+				}
+				{
+					id: "4D1C7A90E35B2F04"
+					item: "ad_astra:netherite_space_boots"
 					type: "item"
 				}
 			]
