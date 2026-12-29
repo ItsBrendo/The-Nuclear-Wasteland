@@ -94,7 +94,7 @@
 	plantRules = ["#minecraft:crops=wither", "#minecraft:leaves=minecraft:air", "#minecraft:saplings=minecraft:dead_bush", "#minecraft:small_flowers=minecraft:dead_bush", "#minecraft:tall_flowers=minecraft:dead_bush", "minecraft:sweet_berry_bush=minecraft:dead_bush", "minecraft:tall_grass=minecraft:grass", "minecraft:large_fern=minecraft:fern", "minecraft:grass=minecraft:air", "minecraft:fern=minecraft:air", "minecraft:lily_pad=minecraft:air", "minecraft:moss_carpet=minecraft:air", "minecraft:moss_block=minecraft:dirt", "minecraft:grass_block=minecraft:dirt", "minecraft:mycelium=minecraft:dirt"]
 	#Chance that a tested building block changes. Lower = buildings last longer.
 	#Range: 0.0 ~ 1.0
-	buildCorrosionChance = 0.25
+	buildCorrosionChance = 1.0
 	#What acid rain does to building blocks. Plants have their own setting, witherPlants.
 	#OFF = nothing.
 	#COSMETIC = blocks look worn but stay: copper turns green and bricks crack. Waxed copper is safe.
@@ -104,5 +104,5 @@
 	#Rules for building blocks, used by COSMETIC and FULL.
 	cosmeticRules = ["minecraft:copper_block=minecraft:exposed_copper", "minecraft:exposed_copper=minecraft:weathered_copper", "minecraft:weathered_copper=minecraft:oxidized_copper", "minecraft:cut_copper=minecraft:exposed_cut_copper", "minecraft:exposed_cut_copper=minecraft:weathered_cut_copper", "minecraft:weathered_cut_copper=minecraft:oxidized_cut_copper", "minecraft:cut_copper_stairs=minecraft:exposed_cut_copper_stairs", "minecraft:exposed_cut_copper_stairs=minecraft:weathered_cut_copper_stairs", "minecraft:weathered_cut_copper_stairs=minecraft:oxidized_cut_copper_stairs", "minecraft:cut_copper_slab=minecraft:exposed_cut_copper_slab", "minecraft:exposed_cut_copper_slab=minecraft:weathered_cut_copper_slab", "minecraft:weathered_cut_copper_slab=minecraft:oxidized_cut_copper_slab", "minecraft:stone_bricks=minecraft:cracked_stone_bricks", "minecraft:deepslate_bricks=minecraft:cracked_deepslate_bricks", "minecraft:deepslate_tiles=minecraft:cracked_deepslate_tiles", "minecraft:nether_bricks=minecraft:cracked_nether_bricks", "minecraft:polished_blackstone_bricks=minecraft:cracked_polished_blackstone_bricks"]
 	#Extra rules for building blocks, used only by FULL.
-	fullRules = ["#minecraft:planks=minecraft:air", "#minecraft:wooden_stairs=minecraft:air", "#minecraft:wooden_slabs=minecraft:air", "#minecraft:wooden_fences=minecraft:air", "#minecraft:wool=minecraft:air", "#minecraft:wool_carpets=minecraft:air", "minecraft:iron_bars=minecraft:air", "minecraft:chain=minecraft:air", "minecraft:cracked_stone_bricks=minecraft:cobblestone", "minecraft:smooth_stone=minecraft:stone"]
+	fullRules = ["#minecraft:planks=minecraft:air", "#minecraft:wooden_stairs=minecraft:air", "#minecraft:wooden_slabs=minecraft:air", "#minecraft:wooden_fences=minecraft:air", "#minecraft:wool=minecraft:air", "#minecraft:wool_carpets=minecraft:air", "minecraft:cracked_stone_bricks=minecraft:cobblestone", "minecraft:smooth_stone=minecraft:stone"]
 
