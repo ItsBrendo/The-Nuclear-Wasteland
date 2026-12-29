@@ -4,6 +4,8 @@
 ItemEvents.entityInteracted('minecraft:bowl', event => {
   if (String(event.target.type) != 'minecraft:mooshroom') return
   if (String(event.hand) == 'MAIN_HAND') event.player.statusMessage = Text.of('Its milk is not safe to eat. Cook a stew instead: mushrooms and Fresh Water.').yellow()
+  // The player's own game has already shown a stew, so send the real inventory again.
+  event.server.scheduleInTicks(1, () => event.player.containerMenu.sendAllDataToRemote())
   event.cancel()
 })
 
