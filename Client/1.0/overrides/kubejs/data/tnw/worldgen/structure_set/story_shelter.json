@@ -7,8 +7,8 @@
   ],
   "placement": {
     "type": "minecraft:random_spread",
-    "spacing": 32,
-    "separation": 12,
+    "spacing": 54,
+    "separation": 22,
     "salt": 751104102,
     "exclusion_zone": {
       "other_set": "tnw:landmarks",

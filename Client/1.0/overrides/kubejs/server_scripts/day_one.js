@@ -18,7 +18,8 @@ const HINTS = {
     'Your first reward is already waiting in it: torches and food.'
   ],
   party: ['Playing with friends? Open your inventory and click the coloured people at the top left to make a party. Quests then count for everyone in it, and each of you gets the rewards.'],
-  rain: ['The rain is acid. Without armour it kills in about 90 seconds. Get under a roof, or dig into the ground and cover the hole.'],
+  rain: ['The rain is acid. Without armour it kills in about 90 seconds. Get under a roof, or dig into the ground and cover the hole.',
+    'It also eats wood and wool that stand in the open, a block at a time. Patch your roof after a storm, or build it from cobblestone.'],
   water: ['The water is poisoned. Get out of it, and boil it in a wooden bucket over a campfire before you drink.'],
   dig: ['Watch your step down here. The red pools are blood, and they kill in seconds. Put a block on top before you walk past.'],
   crowd: ['Most of the dead hide underground. Dig your own narrow tunnel, light it and block it behind you. Open caves are full.'],
