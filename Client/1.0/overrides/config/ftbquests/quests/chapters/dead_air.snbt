@@ -444,7 +444,7 @@
 			description: [
 				"&eClose the shelter door.&r"
 				""
-				"Hale went back to the missile silo. You have the second key. Get much better gear before you follow him."
+				"Hale went back to the missile silo. You have the second key. Get much better gear before you follow him. The launch console only works for someone in a full radiation suit."
 			]
 			id: "4A51F0E49897D904"
 			rewards: [

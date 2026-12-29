@@ -163,6 +163,12 @@ EntityEvents.hurt('minecraft:player', event => {
 // is gone, so every team can fight him, but only once every 20 minutes.
 const HALE_WAIT = 24000
 
+// The silo can be found by accident. In a playtest with friends Hale was dead after
+// 1 h 43, without the suit that the quests ask for, so the console checks for one.
+function wearsSuit(player) {
+  return [player.headArmorItem, player.chestArmorItem, player.legsArmorItem, player.feetArmorItem].every(stack => /hazmat|hev_|mekasuit/.test(String(stack.id)))
+}
+
 function isNear(player, spot) {
   const x = player.x - spot.x, y = player.y - spot.y, z = player.z - spot.z
   return x * x + y * y + z * z < 64 * 64
@@ -188,6 +194,10 @@ BlockEvents.rightClicked('kubejs:launch_console', event => {
   if (String(event.hand) != 'MAIN_HAND' || busy(player, 'console', 20)) return
   if (event.item.id != 'kubejs:launch_key') {
     player.tell(Text.of('§7Two keyholes. One key is still in it, turned to FIRE. You need the Launch Key.'))
+    return
+  }
+  if (!player.creative && !wearsSuit(player)) {
+    player.tell(Text.of('§7The key turns halfway and stops. A red light blinks: §cNO PROTECTIVE SUIT.§7 It only works for someone in a full radiation suit.'))
     return
   }
   const deck = findDeck(level, block)
@@ -235,6 +245,19 @@ BlockEvents.rightClicked('kubejs:launch_console', event => {
     if (isNear(p, block)) {
       p.tell(Text.of('§4[Hale]§r "You\'re late, foreman. I kept your key warm."'))
     }
+  })
+})
+
+// Dying must not wear him down: he gets a third of his health back for every player
+// he outlives, and all of it when nobody is left standing near him.
+EntityEvents.death('minecraft:player', event => {
+  const { entity, level } = event
+  const hale = level.getEntitiesWithin(AABB.of(entity.x - 48, entity.y - 32, entity.z - 48, entity.x + 48, entity.y + 32, entity.z + 48)).filter(e => String(e.type) == 'nuclearcraft:feral_ghoul_boss' && e.persistentData.getBoolean('tnw_hale') && e.alive)[0]
+  if (!hale) return
+  const others = level.players.filter(p => String(p.uuid) != String(entity.uuid) && p.alive && !p.spectator && !p.creative && isNear(p, hale))
+  hale.health = others.length > 0 ? Math.min(hale.maxHealth, hale.health + hale.maxHealth / 3) : hale.maxHealth
+  level.players.forEach(p => {
+    if (isNear(p, hale)) p.tell(Text.of('§7Hale stands up straighter. His wounds are closing.'))
   })
 })
 
