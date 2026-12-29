@@ -1,0 +1,9 @@
+{
+  "storm_siren": { "subtitle": "subtitles.tnw.storm_siren", "sounds": ["tnw:storm_siren"] },
+  "storm_siren_inside": { "subtitle": "subtitles.tnw.storm_siren", "sounds": ["tnw:storm_siren_inside"] },
+  "fog_in": { "subtitle": "subtitles.tnw.fog_in", "sounds": ["tnw:fog_in"] },
+  "fog_breath": { "subtitle": "subtitles.tnw.fog_breath", "sounds": ["tnw:fog_breath1", "tnw:fog_breath2", "tnw:fog_breath3"] },
+  "fog_call": { "subtitle": "subtitles.tnw.fog_call", "sounds": ["tnw:fog_call1", "tnw:fog_call2", "tnw:fog_call3"] },
+  "fog_whisper": { "subtitle": "subtitles.tnw.fog_whisper", "sounds": ["tnw:fog_whisper1", "tnw:fog_whisper2"] },
+  "fog_metal": { "subtitle": "subtitles.tnw.fog_metal", "sounds": ["tnw:fog_metal"] }
+}
