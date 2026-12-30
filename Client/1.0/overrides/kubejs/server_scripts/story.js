@@ -47,6 +47,12 @@ function voiceEnd(player) {
   return end > now && end - now < 2400 ? end : now
 }
 
+// The count starts again with the server, so what is left from before would hold every
+// voice back for up to two minutes.
+PlayerEvents.loggedIn(event => {
+  event.player.persistentData.remove('tnw_voice_end')
+})
+
 function talking(player) {
   return voiceEnd(player) > player.server.tickCount
 }
