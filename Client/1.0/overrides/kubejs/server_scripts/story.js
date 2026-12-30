@@ -111,7 +111,8 @@ FTBQuestsEvents.completed(event => {
 
 ItemEvents.rightClicked('kubejs:field_radio', event => {
   const player = event.player
-  if (talking(player)) return
+  // Sneaking asks for the forecast instead: radio_forecast.js
+  if (player.crouching || talking(player)) return
   const lines = global.tnwRadioLines[String(player.persistentData.getString('tnw_last_radio'))]
   if (lines) play(player, RADIO_NAME, lines, RADIO_SOUND)
   else player.tell(Text.of('§7Static. Something is under it, but it is too far away.'))
