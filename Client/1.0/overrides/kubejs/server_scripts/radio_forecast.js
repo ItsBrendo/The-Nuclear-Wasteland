@@ -22,7 +22,7 @@ function forecastNight(data, day) {
   const dead = night == 1 ? 'A quiet night.' : night < 3 ? 'A few of the dead tonight.' : night < 5 ? 'Groups of the dead tonight.' :
     night < 8 ? 'Strays and worse tonight.' : 'All of them are out tonight.'
   const fog = day >= FOG_FIRST_DAY && day - data.getInt('tnw_fog_last') > FOG_QUIET_NIGHTS
-  return dead + (fog ? ' §8Black fog is possible.' : '')
+  return dead + (fog ? ' §7Black fog is possible.' : '')
 }
 
 function forecastDrop(data, day, time) {

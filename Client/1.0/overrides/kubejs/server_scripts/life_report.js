@@ -43,7 +43,7 @@ PlayerEvents.respawned(event => {
     target.tell(Text.of(line))
     // No fanfare for the very first death.
     if (best <= 0) return
-    target.tell(Text.of(record ? '§6Your longest life so far. The old one was ' + lifeTime(best) + '.' : '§8Your longest is still ' + lifeTime(best) + '.'))
+    target.tell(Text.of(record ? '§6Your longest life so far. The old one was ' + lifeTime(best) + '.' : '§7Your longest is still ' + lifeTime(best) + '.'))
     if (record) target.playNotifySound('minecraft:block.bell.use', 'players', 0.6, 1.2)
   })
 })
