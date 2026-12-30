@@ -1,0 +1,214 @@
+// Safe room: a closed room with a powered Air Filter cleans the people in it.
+// Prototype, not part of 1.0. Delete this file to take it out. Nothing is left behind:
+// the filter is NuclearCraft's own Gas Scrubber with a cheaper recipe, and the rooms
+// are worked out again every few seconds instead of being saved.
+const SAFE_FILTER = 'nuclearcraft:gas_scrubber'
+// Largest room one filter can clean, in blocks of air. 600 is about 12 x 12 x 4.
+const SAFE_ROOM_MAX = 600
+// Power per second. A Mekanism Heat Generator on coal makes about 1,600.
+const SAFE_POWER = 800
+// How much the dose drops per second. The fog adds about 42,000 per second, so
+// a minute in here makes up for a minute outside.
+const SAFE_CLEAN = 42000
+// How much new radiation per second the filter can stop. Enough for the fog, not for
+// a hotspot: nobody can live next to the silo with one of these.
+const SAFE_BLOCKS = 60000
+// Seconds the air stays good after a door opens.
+const SAFE_GRACE = 8
+const SAFE_WEAK = 110000000
+
+const SafeRadiation = Java.loadClass('igentuman.nc.radiation.data.PlayerRadiationProvider')
+const SafeEnergy = Java.loadClass('net.minecraftforge.common.capabilities.ForgeCapabilities').ENERGY
+const SafePos = Java.loadClass('net.minecraft.core.BlockPos')
+const SafeDirections = Java.loadClass('net.minecraft.core.Direction').values()
+
+// Filters near players: where they are, the air they reach, and what is wrong if anything.
+const safeRooms = {}
+// Each player's dose one second ago, while they are in filtered air.
+const safeLast = {}
+
+function safeKey(x, y, z) {
+  return x + ',' + y + ',' + z
+}
+
+// Spreads out from the filter like air would. A block stops it if the side it would
+// pass through is completely covered, so closed doors and trapdoors seal and open ones
+// do not. Returns { air, count, leak }, where leak is the first spot under the open sky.
+function safeSpread(level, x, y, z) {
+  const states = {}
+  const look = pos => {
+    const key = safeKey(pos.x, pos.y, pos.z)
+    return states[key] || (states[key] = level.getBlockState(pos))
+  }
+  const start = new SafePos(x, y, z)
+  const air = {}
+  const queue = []
+  let count = 0
+  const visit = (from, first) => {
+    for (let i = 0; i < 6; i++) {
+      let side = SafeDirections[i]
+      let to = from.relative(side)
+      let key = safeKey(to.x, to.y, to.z)
+      if (air[key] || to.equals(start)) continue
+      if (!first && look(from).isFaceSturdy(level, from, side)) continue
+      if (look(to).isFaceSturdy(level, to, side.opposite)) continue
+      air[key] = true
+      count++
+      queue.push(to)
+    }
+  }
+  visit(start, true)
+  for (let i = 0; i < queue.length; i++) {
+    if (level.canSeeSky(queue[i])) return { air: null, count: count, leak: queue[i] }
+    if (count > SAFE_ROOM_MAX) return { air: null, count: count, leak: null }
+    visit(queue[i], false)
+  }
+  return { air: air, count: count, leak: null }
+}
+
+function safeStore(level, room) {
+  const entity = level.getBlockEntity(new SafePos(room.x, room.y, room.z))
+  return entity ? entity.getCapability(SafeEnergy).orElse(null) : null
+}
+
+// The machine's own code only takes power in, so the filter uses it up through the block's data.
+function safeDrain(level, room) {
+  const entity = level.getBlockEntity(new SafePos(room.x, room.y, room.z))
+  const store = entity ? entity.energyStorage() : null
+  if (!store || store.getEnergyStored() < SAFE_POWER) return false
+  store.setEnergy(store.getEnergyStored() - SAFE_POWER)
+  entity.setChanged()
+  return true
+}
+
+function safeCheck(level, room, now) {
+  const found = safeSpread(level, room.x, room.y, room.z)
+  room.checked = now
+  room.count = found.count
+  room.leak = found.leak
+  if (found.air) {
+    room.air = found.air
+    room.sealedAt = now
+  } else if (now - room.sealedAt > SAFE_GRACE * 20) room.air = null
+}
+
+function safeFind(level, player, now) {
+  const cx = Math.floor(player.x / 16), cz = Math.floor(player.z / 16), dimension = String(level.dimension)
+  for (let x = cx - 1; x <= cx + 1; x++) {
+    for (let z = cz - 1; z <= cz + 1; z++) {
+      let chunk = level.chunkSource.getChunkNow(x, z)
+      if (!chunk) continue
+      chunk.blockEntities.keySet().forEach(pos => {
+        if (String(level.getBlock(pos).id) != SAFE_FILTER) return
+        const key = dimension + ' ' + safeKey(pos.x, pos.y, pos.z)
+        if (!safeRooms[key]) safeRooms[key] = { x: pos.x, y: pos.y, z: pos.z, dimension: dimension, air: null, count: 0, leak: null, checked: -999, sealedAt: -999, seen: now, on: false }
+        safeRooms[key].seen = now
+      })
+    }
+  }
+}
+
+// Shows the light on the front of the machine. The state goes back to off by itself
+// when the block is broken or replaced.
+function safeLight(level, room, on) {
+  if (room.on == on) return
+  room.on = on
+  const pos = new SafePos(room.x, room.y, room.z)
+  const block = level.getBlock(pos)
+  if (block.id == SAFE_FILTER) level.setBlock(pos, block.blockState.cycle(block.blockState.properties.stream().filter(p => p.name == 'powered').findFirst().get()), 2)
+}
+
+function safePuff(level, room) {
+  const at = (room.x + 0.5) + ' ' + (room.y + 0.6) + ' ' + (room.z + 0.5)
+  level.server.runCommandSilent('execute in ' + room.dimension + ' run particle minecraft:white_ash ' + at + ' 1.6 0.9 1.6 0.01 24')
+  if (level.time % 80 == 0) level.server.runCommandSilent('execute in ' + room.dimension + ' run playsound minecraft:block.beacon.ambient block @a[distance=..10] ' + at + ' 0.35 1.6')
+}
+
+// Marks the hole, so nobody has to search the whole wall for it.
+function safeShowLeak(level, room) {
+  if (!room.leak || room.air) return
+  level.server.runCommandSilent('execute in ' + room.dimension + ' run particle minecraft:flame ' + (room.leak.x + 0.5) + ' ' + (room.leak.y + 0.5) + ' ' + (room.leak.z + 0.5) + ' 0.25 0.25 0.25 0.01 12')
+}
+
+function safeProblem(room, energy) {
+  if (!room.air && room.leak) return 'Air is getting out at ' + room.leak.x + ' ' + room.leak.y + ' ' + room.leak.z + '. Look for the flames.'
+  if (!room.air) return 'The room has more than ' + SAFE_ROOM_MAX + ' blocks of air. Close it off, or look for a gap into a cave.'
+  if (energy < SAFE_POWER) return 'No power. Connect a generator, a Heat Generator is enough.'
+  return null
+}
+
+function safeMinutes(dose) {
+  const minutes = Math.floor((SAFE_WEAK - dose) / 42000 / 60)
+  return minutes <= 0 ? 'You are still sick, keep resting.' : 'You could spend ' + minutes + ' min outside before you get sick.'
+}
+
+function safeClean(player, uuid) {
+  const radiation = player.getCapability(SafeRadiation.PLAYER_RADIATION).orElse(null)
+  if (!radiation) return
+  const dose = radiation.getRadiation()
+  const last = safeLast[uuid] ? safeLast[uuid].dose : dose
+  const next = Math.max(0, Math.floor(dose - Math.min(SAFE_BLOCKS, Math.max(0, dose - last)) - SAFE_CLEAN))
+  const seconds = safeLast[uuid] ? safeLast[uuid].seconds + 1 : 0
+  if (!player.creative) radiation.setRadiation(next)
+  safeLast[uuid] = { dose: player.creative ? dose : next, seconds: seconds }
+  if (seconds == 0) player.playNotifySound('minecraft:block.iron_door.close', 'blocks', 0.4, 0.7)
+  // Often enough to notice, rare enough to leave the screen alone.
+  if (seconds % 15 < 3) player.setStatusMessage(Text.of('§a☢ Filtered air. Your radiation is dropping. §7' + safeMinutes(next)))
+}
+
+ServerEvents.tick(event => {
+  const server = event.server
+  if (server.tickCount % 20 != 7) return
+  const now = server.tickCount
+  const inside = {}
+  if (now % 40 == 7) server.playerList.players.forEach(player => safeFind(player.level, player, now))
+
+  for (let key in safeRooms) {
+    let room = safeRooms[key]
+    let level = server.getLevel(room.dimension)
+    if (now - room.seen > 100 || !level || String(level.getBlock(room.x, room.y, room.z).id) != SAFE_FILTER) {
+      delete safeRooms[key]
+      continue
+    }
+    // An open room is looked at more often, so closing the door helps quickly.
+    if (now - room.checked >= (room.air && !room.leak ? 60 : 20)) safeCheck(level, room, now)
+    let people = room.air ? level.players.filter(p => p.alive && !p.spectator && room.air[safeKey(p.blockX, p.blockY, p.blockZ)]) : []
+    // It only runs, and only uses power, while somebody is in the room.
+    let running = people.length > 0 && safeDrain(level, room)
+    safeLight(level, room, running)
+    if (running) safePuff(level, room)
+    else safeShowLeak(level, room)
+    if (running) people.forEach(p => { inside[String(p.uuid)] = p })
+  }
+  for (let uuid in inside) safeClean(inside[uuid], uuid)
+  for (let uuid in safeLast) if (!inside[uuid]) delete safeLast[uuid]
+})
+
+// An empty hand asks the filter how it is doing. Sneaking still opens the machine.
+BlockEvents.rightClicked(SAFE_FILTER, event => {
+  const { player, block, level } = event
+  if (String(event.hand) != 'MAIN_HAND' || player.crouching || !player.mainHandItem.isEmpty()) return
+  const room = safeRooms[String(level.dimension) + ' ' + safeKey(block.x, block.y, block.z)]
+  if (!room) return
+  safeCheck(level, room, level.server.tickCount)
+  const store = safeStore(level, room)
+  const energy = store ? store.getEnergyStored() : 0
+  const problem = safeProblem(room, energy)
+  if (problem) player.tell(Text.of('§6[Air Filter]§r ' + problem))
+  else player.tell(Text.of('§6[Air Filter]§r §aThe room is sealed§r (' + room.count + ' of ' + SAFE_ROOM_MAX + ' blocks). Power for ' + Math.floor(energy / SAFE_POWER / 60) + ' min ' + Math.floor(energy / SAFE_POWER % 60) + ' s.'))
+  event.cancel()
+})
+
+ServerEvents.recipes(event => {
+  event.shaped(Item.of(SAFE_FILTER, '{display:{Name:\'{"text":"Air Filter","italic":false}\',Lore:[\'{"text":"Cleans radiation off everyone in a sealed room.","color":"gray","italic":false}\',\'{"text":"Needs power. Right-click to check the room.","color":"gray","italic":false}\']}}'), [
+    'IBI',
+    'CWC',
+    'IRI'
+  ], {
+    I: 'minecraft:iron_ingot',
+    B: 'minecraft:iron_bars',
+    C: 'minecraft:charcoal',
+    W: '#minecraft:wool',
+    R: 'minecraft:redstone'
+  }).id('tnw:air_filter')
+})
