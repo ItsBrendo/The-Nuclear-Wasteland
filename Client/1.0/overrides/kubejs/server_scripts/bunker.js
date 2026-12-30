@@ -1,3 +1,4 @@
+// priority: 10
 // Bunker: ties the safe room, the survivors and the mutations together.
 //  - Fallout dust sticks to you outside. Carried in, it keeps the filter busy. An airlock
 //    washes it off: a small closed space with iron trapdoors for a floor.
@@ -52,8 +53,8 @@ function bunkWash(level, player, dust) {
   const left = Math.max(0, dust - DUST_WASH), x = player.x, y = player.y, z = player.z
   player.persistentData.putInt('tnw_dust', left)
   const run = c => level.server.runCommandSilent('execute in ' + level.dimension + ' run ' + c)
-  run('particle minecraft:falling_water ' + x + ' ' + (y + 2.3) + ' ' + z + ' 0.5 0.1 0.5 0 40')
-  run('particle minecraft:cloud ' + x + ' ' + (y + 0.3) + ' ' + z + ' 0.5 0.2 0.5 0.03 14')
+  run('particle minecraft:falling_water ' + x + ' ' + (y + 2.3) + ' ' + z + ' 1 0.1 1 0 150')
+  run('particle minecraft:cloud ' + x + ' ' + (y + 0.3) + ' ' + z + ' 1 0.2 1 0.03 30')
   level.playSound(null, x, y, z, 'minecraft:block.fire.extinguish', 'blocks', 0.4, 1.5)
   player.setStatusMessage(Text.of(left > 0 ? '§bWashing off the dust...' : '§aClean. You can go in.'))
 }
@@ -146,7 +147,7 @@ ServerEvents.tick(event => {
   bunkSurvivors(server.overworld(), now)
 })
 
-// RadAway cures a sick survivor.
+// RadAway cures a sick survivor. (The priority at the top lets this run before survivors.js.)
 ItemEvents.entityInteracted(event => {
   const { player, target, item } = event
   if (String(event.hand) != 'MAIN_HAND' || String(item.id) != CURE_ITEM) return

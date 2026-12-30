@@ -1,3 +1,4 @@
+// priority: 10
 // Ghoul: the last mutation. Two changes and one more very heavy dose, and the dead take
 // you for one of their own. Radiation stops hurting you, but daylight burns, survivors
 // will not talk to you and normal food is worth half.

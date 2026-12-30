@@ -1,3 +1,4 @@
+// priority: 10
 // Raiders: living people who come to your gate at dusk and want something. Pay, bluff or
 // fight. A group that was paid comes back sooner and asks for more.
 // Prototype, not part of 1.0. Needs survivors.js. Delete this file to take it out. Raiders
