@@ -34,4 +34,4 @@ After changing anything, run `python build-pack.py` to rebuild the zip.
 
 ## Server pack
 
-Run `python build-server-pack.py` to build the server zip (about 490 MB, so it is not stored here). It leaves out the 16 mods that only do something in the game client. When a mod is added or updated in `manifest.json`, update `mods.json` too. Upload the zip on CurseForge as the server pack of the matching client file.
+Run `python build-server-pack.py` to build the server zip (about 490 MB, so it is not stored here). It leaves out the 18 mods that only do something in the game client. When a mod is added or updated in `manifest.json`, update `mods.json` too. Upload the zip on CurseForge as the server pack of the matching client file.

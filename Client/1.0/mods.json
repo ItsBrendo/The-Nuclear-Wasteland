@@ -153,5 +153,6 @@
   {"projectID": 968868, "fileID": 7335229, "file": "Zeta-1.0-31.jar", "server": true},
   {"projectID": 585546, "fileID": 8394683, "file": "BHMenu-Forge-1.20.1-2.4.4.jar", "server": false},
   {"projectID": 1912156, "fileID": 10675308, "file": "corrosiverain-forge-1.20.1-1.0.0.jar", "server": true},
-  {"projectID": 535489, "fileID": 6352920, "file": "sound-physics-remastered-forge-1.20.1-1.4.10.jar", "server": false}
+  {"projectID": 535489, "fileID": 6352920, "file": "sound-physics-remastered-forge-1.20.1-1.4.10.jar", "server": false},
+  {"projectID": 1729883, "fileID": 10299084, "file": "munch-forge-1.0.6-mc1.20.1.jar", "server": false}
 ]
