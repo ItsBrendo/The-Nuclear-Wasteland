@@ -20,7 +20,7 @@ const SURV_BAD_FOOD = /rotten|spider_eye|poison|pufferfish|contaminated|golden_a
 const SURV_RAID_BASE = 0.2
 const SURV_RAID_EACH = 0.15
 const SURV_RAIDERS = ['minecraft:husk', 'minecraft:husk', 'minecraft:zombie_villager', 'minecraft:stray']
-const SURV_GUARD_REACH = 14
+const SURV_GUARD_REACH = 18
 const SURV_FARM_REACH = 8
 
 // What a trader sells each day. Medicine, food and light, never metal.
@@ -74,10 +74,12 @@ function survSpawn(level, x, y, z) {
   const who = level.createEntity('minecraft:villager')
   const name = SURV_NAMES[Math.floor(Math.random() * SURV_NAMES.length)]
   who.setPosition(x, y, z)
-  who.mergeNbt({ VillagerData: { profession: 'minecraft:nitwit', level: 1, type: 'minecraft:snow' }, PersistenceRequired: true, CanPickUpLoot: false })
+  who.mergeNbt({ VillagerData: { profession: 'minecraft:none', level: 1, type: 'minecraft:snow' }, PersistenceRequired: true, CanPickUpLoot: false })
   who.customName = Text.of(name)
   who.setAttributeBaseValue('minecraft:generic.max_health', SURV_HEALTH)
   who.health = SURV_HEALTH / 2
+  // They stay in their hiding place until somebody comes for them.
+  who.setAttributeBaseValue('minecraft:generic.movement_speed', 0)
   who.tags.add('tnw_survivor')
   who.persistentData.putString('tnw_name', name)
   who.persistentData.putString('tnw_state', 'lost')
@@ -162,16 +164,28 @@ function survFollow(who) {
 
 // --- Work ---
 
+// A guard stays exactly where they were hired, so the player picks the post: a roof,
+// a tower, behind a fence. Standing still also stops them running from the dead.
+function survPost(who) {
+  const data = who.persistentData
+  const post = { x: data.getDouble('tnw_px'), y: data.getDouble('tnw_py'), z: data.getDouble('tnw_pz') }
+  const there = survFar(who, post) < 2
+  who.setAttributeBaseValue('minecraft:generic.movement_speed', there ? 0 : 0.5)
+  if (!there) survWalkTo(who, post.x, post.y, post.z, 0.7)
+}
+
 function survGuard(who) {
   if (who.mainHandItem.isEmpty()) who.setItemSlot('mainhand', 'minecraft:bow')
   const reach = SURV_GUARD_REACH
-  const box = AABB.of(who.x - reach, who.y - 6, who.z - reach, who.x + reach, who.y + 6, who.z + reach)
+  const box = AABB.of(who.x - reach, who.y - 10, who.z - reach, who.x + reach, who.y + 6, who.z + reach)
   let target = null
   who.level.getEntitiesWithin(box).forEach(e => {
     if (!(e instanceof SurvEnemy) || !e.alive || !who.hasLineOfSight(e)) return
     if (!target || survFar(who, e) < survFar(who, target)) target = e
   })
-  if (target) survShoot(who, target)
+  if (!target) return
+  who.lookControl.setLookAt(target.x, target.y + 1, target.z)
+  survShoot(who, target)
 }
 
 function survShoot(who, target) {
@@ -180,8 +194,8 @@ function survShoot(who, target) {
   const flat = Math.sqrt(dx * dx + dz * dz)
   arrow.setPosition(who.x, who.y + 1.5, who.z)
   arrow.setOwner(who)
-  arrow.setBaseDamage(2.5)
-  arrow.shoot(dx, target.y + 0.9 - (who.y + 1.5) + flat * 0.12, dz, 1.7, 3)
+  arrow.setBaseDamage(1.8)
+  arrow.shoot(dx, target.y + 0.9 - (who.y + 1.5) + flat * 0.13, dz, 1.7, 1)
   arrow.spawn()
   who.level.playSound(null, who.x, who.y, who.z, 'minecraft:entity.arrow.shoot', 'neutral', 0.7, 1)
 }
@@ -267,10 +281,11 @@ function survMorning(who) {
 function survAtHome(who, second) {
   const home = survHome(who)
   const job = String(who.persistentData.getString('tnw_job'))
-  if (survFar(who, home) > 14 * 14) survWalkTo(who, home.x, home.y, home.z, 0.7)
+  if (job == 'guard') survPost(who)
+  else if (survFar(who, home) > 14 * 14) survWalkTo(who, home.x, home.y, home.z, 0.7)
   if (who.level.dayTime() % 24000 > 500) survMorning(who)
   if (!who.alive || who.persistentData.getInt('tnw_hungry') >= 2) return
-  if (job == 'guard' && second % 2 == 0) survGuard(who)
+  if (job == 'guard') survGuard(who)
   if (job == 'farmer' && second % 2 == 0) survFarm(who)
 }
 
@@ -346,7 +361,6 @@ ServerEvents.tick(event => {
 
 // Calls out once to each player who comes near.
 function survCall(who) {
-  who.navigation.stop()
   who.level.players.forEach(player => {
     const flag = 'tnw_heard_' + who.uuid
     if (survFar(player, who) > 22 * 22 || who.persistentData.getBoolean(flag + player.uuid)) return
@@ -358,19 +372,23 @@ function survCall(who) {
 
 // --- Talking to them ---
 
+// The nearest chest or barrel within 10 blocks, also on the floor below or above.
 function survChest(who) {
-  const at = who.blockPosition()
-  for (let far = 1; far <= 8; far++) {
-    for (let y = -2; y <= 2; y++) {
-      for (let x = -far; x <= far; x++) {
-        for (let z = -far; z <= far; z++) {
-          let block = who.level.getBlock(at.x + x, at.y + y, at.z + z)
-          if (/chest$|barrel$/.test(String(block.id)) && block.inventory) return block
-        }
-      }
+  const cx = Math.floor(who.x / 16), cz = Math.floor(who.z / 16)
+  let best = null
+  for (let x = cx - 1; x <= cx + 1; x++) {
+    for (let z = cz - 1; z <= cz + 1; z++) {
+      let chunk = who.level.chunkSource.getChunkNow(x, z)
+      if (!chunk) continue
+      chunk.blockEntities.keySet().forEach(pos => {
+        const far = survFar(who, pos)
+        if (far > 100 || (best && far >= survFar(who, best))) return
+        const block = who.level.getBlock(pos)
+        if (/chest$|barrel$/.test(String(block.id)) && block.inventory) best = block
+      })
     }
   }
-  return null
+  return best
 }
 
 function survJob(stack) {
@@ -382,7 +400,7 @@ function survJob(stack) {
 }
 
 const SURV_HIRED = {
-  guard: 'I will keep watch. Nothing gets past me.',
+  guard: 'I will keep watch from right here. Nothing gets past me.',
   farmer: 'I grew wheat once, before. Leave the field to me.',
   trader: 'I know what things are worth now. Bring me what the dead drop.'
 }
@@ -397,6 +415,9 @@ function survSettle(player, who, job, stack) {
   data.putInt('tnw_hx', chest.x)
   data.putInt('tnw_hy', chest.y)
   data.putInt('tnw_hz', chest.z)
+  data.putDouble('tnw_px', who.x)
+  data.putDouble('tnw_py', who.y)
+  data.putDouble('tnw_pz', who.z)
   data.putInt('tnw_ate', Math.floor(who.level.dayTime() / 24000))
   data.putInt('tnw_hungry', 0)
   if (job == 'trader') survStock(who)
@@ -418,6 +439,7 @@ function survTalk(player, who, stack) {
     data.putString('tnw_state', 'follow')
     data.putUUID('tnw_leader', player.uuid)
     who.heal(SURV_HEALTH)
+    who.setAttributeBaseValue('minecraft:generic.movement_speed', 0.5)
     who.level.playSound(null, who.x, who.y, who.z, 'minecraft:entity.generic.eat', 'neutral', 1, 1)
     survTell(player, who, 'Thank you. I thought I was the last one. Take me with you?')
     return player.tell(Text.of('§7At home, stand near a chest and give them a §fsword§7 to guard, a §fhoe§7 to farm, or an §femerald§7 or §fgold ingot§7 to trade.'))
@@ -426,6 +448,7 @@ function survTalk(player, who, stack) {
     if (player.crouching) {
       if (data.getString('tnw_job') != 'trader') player.give(who.mainHandItem.copy())
       who.setItemSlot('mainhand', 'minecraft:air')
+      who.setAttributeBaseValue('minecraft:generic.movement_speed', 0.5)
       data.putString('tnw_state', 'follow')
       data.putUUID('tnw_leader', player.uuid)
       return survTell(player, who, 'Moving again? All right. Lead the way.')

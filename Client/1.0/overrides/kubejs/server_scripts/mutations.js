@@ -12,7 +12,7 @@ const MUT_CALM = 110000000
 const MUT_MOST = 2
 
 const MUTATIONS = {
-  night_eyes: { name: 'Night Eyes', good: 'You see in the dark.', bad: 'Daylight blinds and weakens you.' },
+  night_eyes: { name: 'Night Eyes', good: 'You see in the dark.', bad: 'Daylight makes you hit weaker.' },
   thick_hide: { name: 'Thick Hide', good: 'Your skin is armour (+4).', bad: 'You are slower (-12% speed).' },
   hollow_bones: { name: 'Hollow Bones', good: 'You jump higher and fall softly.', bad: 'You lose two hearts.' },
   ghoul_stomach: { name: 'Ghoul Stomach', good: 'Rotten flesh feeds you like steak.', bad: 'Other food gives you half as much.' }
@@ -108,14 +108,15 @@ ItemEvents.foodEaten(event => {
   if (!player || !player.isPlayer() || !mutHas(player, 'ghoul_stomach')) return
   const food = item.item.foodProperties
   if (!food) return
-  const before = player.foodData.foodLevel
-  if (/rotten_flesh/.test(String(item.id))) {
-    player.foodData.eat(8, 0.8)
-    player.server.scheduleInTicks(1, () => player.removeEffect('minecraft:hunger'))
-  } else {
-    // The meal itself is added around this event, so take half back on the next tick.
-    player.server.scheduleInTicks(1, () => {
-      player.foodData.foodLevel = Math.max(0, player.foodData.foodLevel - Math.floor(food.nutrition / 2))
-    })
-  }
+  const flesh = /rotten_flesh/.test(String(item.id))
+  // Rotten flesh gives 4, steak 8. Other food loses half of what it gives.
+  const change = flesh ? 4 : -Math.floor(food.nutrition / 2)
+  // The meal itself is added around this event, so correct it on the next tick.
+  player.server.scheduleInTicks(1, () => {
+    const hunger = player.foodData
+    hunger.foodLevel = Math.max(0, Math.min(20, hunger.foodLevel + change))
+    if (!flesh) return
+    hunger.setSaturation(Math.min(hunger.foodLevel, hunger.saturationLevel + 10))
+    player.removeEffect('minecraft:hunger')
+  })
 })
