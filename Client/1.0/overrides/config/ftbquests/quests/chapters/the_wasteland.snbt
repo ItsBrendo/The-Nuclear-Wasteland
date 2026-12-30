@@ -367,7 +367,7 @@
 		}
 		{
 			dependencies: ["6C8D401F04070B5C"]
-			description: ["Steel yourself against the world. Craft a full set of iron armor and combine some new iron tools into a paxel (minus the hoe—you’re not farming that much)."]
+			description: ["Steel yourself against the world. Craft a full set of iron armor and combine some new iron tools into a paxel (minus the hoe—you’re not farming that much). Anything as good as iron or better counts too, such as osmium, steel or diamond."]
 			id: "702E9F11A3CD73E8"
 			rewards: [
 				{
@@ -397,6 +397,7 @@
 							Damage: 0
 						}
 					}
+					title: "Iron Paxel or better"
 					type: "item"
 				}
 				{
@@ -408,6 +409,7 @@
 							Damage: 0
 						}
 					}
+					title: "Iron Helmet or better"
 					type: "item"
 				}
 				{
@@ -419,6 +421,7 @@
 							Damage: 0
 						}
 					}
+					title: "Iron Chestplate or better"
 					type: "item"
 				}
 				{
@@ -430,6 +433,7 @@
 							Damage: 0
 						}
 					}
+					title: "Iron Leggings or better"
 					type: "item"
 				}
 				{
@@ -441,6 +445,7 @@
 							Damage: 0
 						}
 					}
+					title: "Iron Boots or better"
 					type: "item"
 				}
 			]

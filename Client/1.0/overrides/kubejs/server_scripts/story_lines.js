@@ -39,9 +39,17 @@ global.tnwRadioLines = {
   "4A51F0E49897D904": [
     "Get machines running. Get a radiation suit. I'll look for the silo from up here."
   ],
+  // protocol_ash.one
+  "29BCF8C15CDBCD8E": [
+    "Found the silo. I'm marking it on a map for you."
+  ],
+  // protocol_ash.scout
+  "63058B1594AB1501": [
+    "The ground around it is burned black. Come back when you can stay longer."
+  ],
   // protocol_ash.count
   "21FA1D2F54107C97": [
-    "Found the silo. The ground around it is burned black."
+    "I can hear it clicking from here. When it gets fast, don't stand still."
   ],
   // protocol_ash.echo
   "143BB4E5AA068662": [

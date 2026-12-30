@@ -10,6 +10,160 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["4A51F0E49897D904"]
+			description: [
+				"&eMake one piece of a radiation suit and put it on.&r"
+				""
+				"The Half-Life chapter shows you how. Your reward is a map to the silo."
+			]
+			icon: "nuclearcraft:hazmat_boots"
+			id: "29BCF8C15CDBCD8E"
+			rewards: [
+				{
+					command: "/loot give {p} loot tnw:maps/silo"
+					elevate_perms: true
+					icon: "minecraft:filled_map"
+					id: "296701305A50EEA1"
+					silent: true
+					title: "Map to the Silo"
+					type: "command"
+				}
+				{
+					id: "4C6B8CE84A849185"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "3C768BD557F2FE67"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				icon: "nuclearcraft:hazmat_boots"
+				id: "1BFC1E26BDDC7AF9"
+				title: "Wear 1 piece of a radiation suit"
+				type: "custom"
+			}]
+			title: "One Piece at a Time"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["29BCF8C15CDBCD8E"]
+			description: [
+				"&eFollow the map to the silo. Stand on the edge, look down, then leave.&r"
+				""
+				"Your badge will tick. The bottom makes you sick in two minutes without a suit."
+			]
+			icon: "minecraft:spyglass"
+			id: "63058B1594AB1501"
+			rewards: [
+				{
+					count: 4
+					id: "1CE2376166AF8467"
+					item: "nuclearcraft:bioplastic"
+					type: "item"
+				}
+				{
+					id: "1D914445178EB0B3"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "1E2BEE9C82A16D59"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "3E79EF791E6D5A29"
+				structure: "tnw:story/silo"
+				title: "Stand on the edge of the silo"
+				type: "structure"
+			}]
+			title: "Look, Do Not Touch"
+			x: -4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["29BCF8C15CDBCD8E"]
+			description: [
+				"&eWear three pieces of a radiation suit.&r"
+				""
+				"Only one to go. Every piece keeps more of the radiation out."
+			]
+			icon: "nuclearcraft:hazmat_pants"
+			id: "1301D861E1C22C80"
+			rewards: [
+				{
+					count: 4
+					id: "1468EDB03AF0AE28"
+					item: "nuclearcraft:light"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6D7622FC012D63DD"
+					item: "nuclearcraft:bioplastic"
+					type: "item"
+				}
+				{
+					id: "28637EAC60A0CEE4"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				icon: "nuclearcraft:hazmat_pants"
+				id: "122BD686ACF3D23B"
+				title: "Wear 3 pieces of a radiation suit"
+				type: "custom"
+			}]
+			title: "Almost Covered"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1301D861E1C22C80"]
+			description: [
+				"&eGo back to the middle of an Ancient City in a full radiation suit.&r"
+				""
+				"The portal to the Otherside stands there, and so does the radiation. The suit gives you three times as long."
+			]
+			icon: "nuclearcraft:hazmat_chest"
+			id: "1DD4397908DFFE96"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "297187748D6B575B"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3F6C1B912A8476CF"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "79A18C249A3DD3C3"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				icon: "nuclearcraft:hazmat_chest"
+				id: "48757D049D1DA842"
+				title: "Stand by the portal frame in a full radiation suit"
+				type: "custom"
+			}]
+			title: "Back Through the Door"
+			x: -2.0d
+			y: 1.5d
+		}
+		{
 			dependencies: [
 				"4A51F0E49897D904"
 				"21C7443421E3B67C"
@@ -82,9 +236,9 @@
 		{
 			dependencies: ["21FA1D2F54107C97"]
 			description: [
-				"&eGet diamond armour, golden apples and arrows.&r"
+				"&eGet diamond armour or something as good, golden apples and arrows.&r"
 				""
-				"You get the map to the silo when you are ready."
+				"You get a second map to the silo, in case you lost the first."
 			]
 			id: "31BCAFFF147706D4"
 			rewards: [
@@ -113,6 +267,7 @@
 				{
 					id: "723A6C91BB622F4D"
 					item: "minecraft:diamond_chestplate"
+					title: "Diamond Chestplate or better"
 					type: "item"
 				}
 				{
