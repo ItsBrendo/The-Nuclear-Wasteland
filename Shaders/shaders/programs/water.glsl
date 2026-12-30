@@ -48,6 +48,6 @@ void main() {
 #endif
     float glow = id > 10009.5 && id < 10012.5 ? 0.5 * smoothstep(0.4, 0.9, max(c.r, max(c.g, c.b))) : 0.0;
     color = vec4(lit(toLinear(c.rgb), n, lm, sh, 1.0, M_SOLID, glow, l), c.a);
-    data = packData(n, lm, M_GLASS, c.a < 0.98 ? 0.8 : 0.0, 0.0);
+    data = packData(n, lm, M_GLASS, c.a < 0.98 ? 0.8 : 0.0, c.a); // how much it hides, for the fog behind it
 }
 #endif

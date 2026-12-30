@@ -16,7 +16,7 @@ vec3 skyBase(float up, float h) { // without sun glow
     vec3 hor = mix(vec3(0.0115, 0.0165, 0.0120) * NIGHT_LIGHT, vec3(0.545, 0.385, 0.082), day);
     vec3 zen = mix(vec3(0.0030, 0.0050, 0.0055) * NIGHT_LIGHT, vec3(0.135, 0.118, 0.048), day);
     hor = mix(hor, vec3(0.78, 0.235, 0.050) * (0.15 + 0.85 * day), dusk * 0.85);
-    zen = mix(zen, vec3(0.125, 0.082, 0.060) * (0.2 + 0.8 * day), dusk * 0.7);
+    zen = mix(zen, vec3(0.115, 0.080, 0.074) * (0.2 + 0.8 * day), dusk * 0.7);
     // acid storm
     float s = rainStrength; vec3 lit = vec3(0.035 + 0.965 * day);
     hor = mix(hor, vec3(0.118, 0.158, 0.017) * lit, s * 0.92); zen = mix(zen, vec3(0.017, 0.024, 0.006) * lit, s * 0.95);
@@ -30,6 +30,7 @@ vec3 skyFull(vec3 d, vec3 s, bool detail) {
     float h = s.y, up = d.y, mu = dot(d, s);
     vec3 c = skyBase(up, h);
     vec3 sc = mix(vec3(1.0, 0.36, 0.075), vec3(1.0, 0.74, 0.36), smoothstep(0.0, 0.4, h)) * smoothstep(-0.16, 0.06, h) * (1.0 - 0.8 * rainStrength);
+    c *= mix(vec3(1.0), vec3(0.62, 0.74, 1.18), duskAmount(h) * smoothstep(0.55, -0.7, mu) * 0.75 * (1.0 - rainStrength)); // cooler away from a low sun
     float haze = exp(-max(up, 0.0) * 3.0);
     c += sc * (0.30 * pow(sat(mu * 0.5 + 0.5), 7.0) * haze + 0.65 * pow(sat(mu), 34.0) + 0.8 * pow(sat(mu), 320.0));
     if (!detail) return c;

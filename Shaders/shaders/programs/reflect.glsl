@@ -43,6 +43,17 @@ void main() {
     float z = texture(depthtex0, uv).r; color = texture(colortex0, uv); vec3 v = viewFromDepth(uv, z);
     if (z < 1.0) {
         vec4 data = texture(colortex1, uv); vec2 ks = unpack2(data.b), lm = unpack2(data.g); float kind = floor(ks.x * 16.0 + 0.5), shine = ks.y;
+        if (kind == M_GLASS && isEyeInWater == 0) { // the air is measured to the glass, so add what lies behind it
+            float z1 = texture(depthtex1, uv).r, a = length(v), b = length(viewFromDepth(uv, z1)), f = 0.0; vec3 far1 = vec3(0.0020, 0.0023, 0.0027);
+            if (z1 > z) {
+#ifdef WASTELAND
+                float e = max(fogEnd, 1.0), k = blackFog(); f = 1.0 - (1.0 - k * (z1 >= 1.0 ? 1.0 : sat(b / e))) / max(1.0 - k * sat(a / e), 0.02);
+#else
+                if (z1 < 1.0) { f = 1.0 - (1.0 - fogAmount(b)) / max(1.0 - fogAmount(a), 0.02); far1 = fogTint(); }
+#endif
+                color.rgb = mix(color.rgb, far1, sat(f) * (1.0 - data.a));
+            }
+        }
         if (shine > 0.02 && kind != M_DONE && kind != M_HAND) {
             vec3 n = unpackNormal(unpack2(data.r)), p = toWorld(v), d = normalize(p);
             if (rainStrength > 0.05 && n.y > 0.8 && lm.y > 0.9) { vec2 w = (p.xz + cameraPosition.xz) * 2.2; float a = ripple(w) + ripple(w * 1.7 + 5.3), fade = smoothstep(34.0, 6.0, length(p)) * rainStrength; n = normalize(n + vec3(a, 0.0, ripple(w + 0.13) - a) * 0.10 * fade); }
