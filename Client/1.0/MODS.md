@@ -1,4 +1,4 @@
-# Mods in 1.0 (154)
+# Mods in 1.0 (155)
 
 Installed automatically from `manifest.json` when the pack is imported.
 
@@ -133,6 +133,7 @@ Installed automatically from `manifest.json` when the pack is imported.
 - Sleeping Bags (`sleeping-bags-forge-1.20.1-1.0.9.jar`)
 - Sophisticated Backpacks (`sophisticatedbackpacks-1.20.1-3.24.38.1738.jar`)
 - Sophisticated Core (`sophisticatedcore-1.20.1-1.3.34.1844.jar`)
+- Sound Physics Remastered (`sound-physics-remastered-forge-1.20.1-1.4.10.jar`)
 - spark (`spark-1.10.53-forge.jar`)
 - TerraBlender (Forge) (`TerraBlender-forge-1.20.1-3.0.1.10.jar`)
 - The Aether (`aether-1.20.1-1.5.2-neoforge.jar`)
