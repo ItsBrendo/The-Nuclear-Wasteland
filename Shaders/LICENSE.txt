@@ -1,0 +1,5 @@
+The Nuclear Wasteland Shaders. Copyright (c) 2026 the author of The Nuclear Wasteland modpack.
+All code in this pack was written from scratch for the modpack. It contains no code or textures from other shader packs.
+You may use it, change it for yourself, and show it in videos and streams, paid or not.
+Please do not upload it or parts of it elsewhere without permission.
+Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.

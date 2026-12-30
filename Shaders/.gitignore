@@ -1,0 +1,5 @@
+# written by build.py
+/shaders/*.vsh
+/shaders/*.fsh
+/shaders/world0/
+__pycache__/
