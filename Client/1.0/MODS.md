@@ -1,4 +1,4 @@
-# Mods in 1.0 (155)
+# Mods in 1.0 (156)
 
 Installed automatically from `manifest.json` when the pack is imported.
 
@@ -100,6 +100,7 @@ Installed automatically from `manifest.json` when the pack is imported.
 - Monster Plus (`MonsterPlus-Forge1.20.1-v1.1.6.1.jar`)
 - MoreJS (`morejs-forge-1.20.1-0.10.1.jar`)
 - Mouse Tweaks (`MouseTweaks-forge-mc1.20.1-2.25.1.jar`)
+- Munch (`munch-forge-1.0.6-mc1.20.1.jar`)
 - Mutant Monsters (`MutantMonsters-v8.0.8-1.20.1-Forge.jar`)
 - My Server Is Compatible (`MyServerIsCompatible-1.20-1.0.jar`)
 - Mystical Agriculture (`MysticalAgriculture-1.20.1-7.0.24.jar`)
