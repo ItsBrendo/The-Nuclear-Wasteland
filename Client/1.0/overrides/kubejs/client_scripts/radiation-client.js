@@ -77,4 +77,10 @@ ItemEvents.tooltip(event => {
     Text.gold('Removes half of a lethal radiation dose'),
     Text.yellow('Please use the recipe from NuclearCraft (Create does not support this item)')
   ]);
+
+  // See server_scripts/rad_x.js
+  event.add('nuclearcraft:rad_x', [
+    Text.gold('Take it before you go near something hot: lets in half the radiation for 5 minutes'),
+    Text.yellow('It does not remove radiation. RadAway does that.')
+  ]);
 });
