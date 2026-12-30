@@ -166,9 +166,9 @@
 		{
 			dependencies: ["2DF208E8E4F6F2AE"]
 			description: [
-				"&eBring an Energy Tablet to power the mast. It must be at least half charged.&r"
+				"&eBring an Energy Tablet to power the mast. It needs a charge of at least 100,000 FE.&r"
 				""
-				"That is 200,000 FE. Put the tablet in the power slot of a Heat Generator that is burning coal and wait about two minutes."
+				"That is a quarter of a full tablet. Put it in the power slot of a Heat Generator that is burning coal and wait about a minute."
 				""
 				"Whoever is calling cannot hear you yet."
 			]
@@ -199,7 +199,7 @@
 				{
 					icon: "mekanism:energy_tablet"
 					id: "3A5C17E94B20D86F"
-					title: "Charge an Energy Tablet to 200,000 FE"
+					title: "Charge an Energy Tablet to 100,000 FE"
 					type: "custom"
 				}
 				{

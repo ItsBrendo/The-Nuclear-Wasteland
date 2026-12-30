@@ -129,7 +129,7 @@
 		}
 		{
 			dependencies: ["6D6B9FA39EDFD14C"]
-			description: ["A flexible core of stored energy. The Energy Tablet is used in countless machines—compact, reliable, and just the beginning. Charge it at least half full, 200,000 FE: put it in the power slot of a Heat Generator that is burning coal and wait about two minutes."]
+			description: ["A flexible core of stored energy. The Energy Tablet is used in countless machines—compact, reliable, and just the beginning. Charge it to at least 100,000 FE, a quarter full: put it in the power slot of a Heat Generator that is burning coal and wait about a minute."]
 			id: "241D5E73B3F476F7"
 			rewards: [
 				{
@@ -148,7 +148,7 @@
 			tasks: [{
 				icon: "mekanism:energy_tablet"
 				id: "215F795E258B5119"
-				title: "Energy Tablet with at least 200,000 FE"
+				title: "Energy Tablet with at least 100,000 FE"
 				type: "custom"
 			}]
 			title: "Power in Your Hands"

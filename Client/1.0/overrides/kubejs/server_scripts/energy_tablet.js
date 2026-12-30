@@ -1,7 +1,8 @@
-// The Energy Tablet quests need a charged tablet: at least half full, which a
-// Heat Generator on coal does in about two minutes. More charge counts too.
-// Mekanism stores Joules: 500,000 J is 200,000 FE, out of 400,000 FE.
-const TABLET_JOULES = 500000
+// The Energy Tablet quests need a charged tablet: at least a quarter full, which a
+// Heat Generator on coal does in about a minute. More charge counts too.
+// Mekanism stores Joules: 250,000 J is 100,000 FE, out of 400,000 FE.
+// One charge finishes both quests. The amount was Brendan's choice, 2026-12-30.
+const TABLET_JOULES = 250000
 
 function tabletCharge(stack) {
   const data = stack.nbt ? stack.nbt.getCompound('mekData') : null
