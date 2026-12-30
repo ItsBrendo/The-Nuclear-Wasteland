@@ -14,6 +14,9 @@ const DROP_TIME = 2000
 // Distance from the player it is aimed at. Far enough to be a trip.
 const DROP_NEAREST = 110
 const DROP_FARTHEST = 190
+// The same, when a green flare marks the spot (flares.js).
+const DROP_MARK_NEAREST = 6
+const DROP_MARK_FARTHEST = 16
 // The dead wait until somebody is this close, then rise around the crate.
 const DROP_WAKE = 26
 const DROP_GUARDS = ['minecraft:husk', 'minecraft:husk', 'minecraft:zombie_villager', 'minecraft:stray']
@@ -79,11 +82,12 @@ function dropTell(server, text) {
 }
 
 // The crate, and a smoke signal next to it: a campfire on hay smokes 24 blocks high.
-function dropLand(server, target, number) {
+function dropLand(server, target, number, marked) {
   const level = server.overworld()
+  const nearest = marked ? DROP_MARK_NEAREST : DROP_NEAREST, farthest = marked ? DROP_MARK_FARTHEST : DROP_FARTHEST
   for (let i = 0; i < 12; i++) {
     let angle = Math.random() * 6.28318
-    let far = DROP_NEAREST + Math.random() * (DROP_FARTHEST - DROP_NEAREST)
+    let far = nearest + Math.random() * (farthest - nearest)
     let x = Math.floor(target.x + Math.cos(angle) * far), z = Math.floor(target.z + Math.sin(angle) * far)
     let y = dropSpot(level, x, z)
     if (y === null) continue
@@ -110,8 +114,14 @@ function dropCall(server, number) {
   const players = level.getPlayers().filter(player => !player.spectator)
   if (players.length == 0) return false
   dropClear(server)
-  const drop = dropLand(server, players[Math.floor(Math.random() * players.length)], number)
+  const target = players[Math.floor(Math.random() * players.length)]
+  const mark = server.persistentData.getCompound('tnw_drop_mark')
+  const marked = server.persistentData.contains('tnw_drop_mark')
+  let drop = marked ? dropLand(server, { x: mark.getInt('x'), z: mark.getInt('z') }, number, true) : null
+  if (!drop) drop = dropLand(server, target, number, false)
   if (!drop) return false
+  server.persistentData.remove('tnw_drop_mark')
+  rodSky(server)
   const x = drop.getInt('x'), z = drop.getInt('z')
   players.forEach(player => {
     const dx = x - player.x, dz = z - player.z

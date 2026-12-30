@@ -67,7 +67,7 @@
 	dimensions = ["minecraft:overworld"]
 	#Biomes, such as "minecraft:plains", or biome tags, such as "#minecraft:is_forest".
 	#How the list is used depends on biomesIsBlocklist.
-	biomes = []
+	biomes = ["tnw:living_land"]
 	#true = acid rain falls everywhere except the biomes listed above.
 	#false = acid rain falls only in the biomes listed above.
 	biomesIsBlocklist = true

@@ -273,10 +273,14 @@ EntityEvents.death('nuclearcraft:feral_ghoul_boss', event => {
   })
 })
 
-function talkToWren(player) {
+function talkToWren(player, home) {
+  const offer = player.persistentData.getInt('tnw_land_offer')
   if (player.persistentData.getBoolean('tnw_met_wren') && has(player, 'kubejs:wren_photo')) {
     if (talking(player)) return
-    const line = WREN_AGAIN[Math.floor(Math.random() * WREN_AGAIN.length)]
+    // Asked once, by radio, and here again for whoever said no or missed it (living_land.js).
+    if (offer == 1 || offer == 2) return landAsk(player)
+    let lines = home ? WREN_HOME : WREN_AGAIN
+    let line = lines[Math.floor(Math.random() * lines.length)]
     play(player, RADIO_NAME, [line], WREN_SOUND)
     return
   }
@@ -287,7 +291,7 @@ function talkToWren(player) {
 
 ItemEvents.entityInteracted(event => {
   if (!event.target.tags.contains('tnw_wren')) return
-  if (String(event.hand) == 'MAIN_HAND') talkToWren(event.player)
+  if (String(event.hand) == 'MAIN_HAND') talkToWren(event.player, event.target.tags.contains('tnw_wren_home'))
   // cancel() ends the handler, so it comes last. It keeps the trade screen shut.
   event.cancel()
 })

@@ -159,6 +159,16 @@ function hotLook(player, reach) {
   const cx = Math.floor(player.x / 16), cz = Math.floor(player.z / 16)
   let best = null, bestRank = 0
   hotSeen.budget = HOT_NEW_CHUNKS
+  // Wrecks are no structures, so they come from their own list (falling_satellite.js).
+  if (dimension == 'minecraft:overworld ') {
+    fallPlaces(level).forEach(place => {
+      const share = 1 - hotDistance(player, place) / (place.spot.ticks * reach)
+      if (share > 0 && share + 1 > bestRank) {
+        best = place
+        bestRank = share + 1
+      }
+    })
+  }
   for (let x = cx - HOT_CHUNKS; x <= cx + HOT_CHUNKS; x++) {
     for (let z = cz - HOT_CHUNKS; z <= cz + HOT_CHUNKS; z++) {
       let places = hotChunk(level, dimension, x, z)
