@@ -25,7 +25,16 @@ function dropWay(dx, dz) {
   return DROP_WAYS[(Math.round(Math.atan2(dz, dx) / 0.785398) + 8) % 8]
 }
 
-// Rough ground is fine, water and blood are not.
+// Whether there is room to stand. The height the game gives is the ground below a tree, so
+// without this the dead and the crate could end up inside its leaves.
+function dropFree(level, x, y, z) {
+  return [y, y + 1].every(h => {
+    const block = level.getBlock(x, h, z)
+    return block.blockState.getCollisionShape(level, block.pos).isEmpty()
+  })
+}
+
+// Rough ground is fine, water, blood and leaves are not.
 function dropSpot(level, x, z) {
   const y = level.getHeight(DropHeightmap.MOTION_BLOCKING_NO_LEAVES, x, z)
   if (y < 55 || y > 200) return null
@@ -35,6 +44,7 @@ function dropSpot(level, x, z) {
       if (!ground.fluidState.isEmpty() || !level.getBlock(x + dx, y, z + dz).blockState.fluidState.isEmpty()) return null
     }
   }
+  if (!dropFree(level, x, y, z) || !dropFree(level, x + 1, y, z)) return null
   return level.getBlock(x, y - 1, z).blockState.isSolidRender(level, level.getBlock(x, y - 1, z).pos) ? y : null
 }
 
@@ -125,7 +135,7 @@ function dropWake(server, drop, near) {
     let mx = Math.floor(x + Math.cos(angle) * far), mz = Math.floor(z + Math.sin(angle) * far)
     let my = level.getHeight(DropHeightmap.MOTION_BLOCKING_NO_LEAVES, mx, mz)
     if (level.getPlayers().some(player => dropDist(player, mx + 0.5, my, mz + 0.5) < 144)) continue
-    if (!level.getBlock(mx, my - 1, mz).blockState.fluidState.isEmpty()) continue
+    if (!level.getBlock(mx, my - 1, mz).blockState.fluidState.isEmpty() || !dropFree(level, mx, my, mz)) continue
     dropRun(server, 'summon ' + DROP_GUARDS[made % DROP_GUARDS.length] + ' ' + (mx + 0.5) + ' ' + my + ' ' + (mz + 0.5))
     dropRun(server, 'particle minecraft:large_smoke ' + (mx + 0.5) + ' ' + (my + 1) + ' ' + (mz + 0.5) + ' 0.3 0.6 0.3 0.01 20')
     made++
