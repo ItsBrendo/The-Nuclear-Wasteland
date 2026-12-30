@@ -22,6 +22,7 @@ const SAFE_WEAK = 110000000
 const SafeRadiation = Java.loadClass('igentuman.nc.radiation.data.PlayerRadiationProvider')
 const SafeEnergy = Java.loadClass('net.minecraftforge.common.capabilities.ForgeCapabilities').ENERGY
 const SafePos = Java.loadClass('net.minecraft.core.BlockPos')
+const SafeHeights = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types')
 const SafeDirections = Java.loadClass('net.minecraft.core.Direction').values()
 
 // Filters near players: where they are, the air they reach, and what is wrong if anything.
@@ -31,6 +32,11 @@ const safeLast = {}
 
 function safeKey(x, y, z) {
   return x + ',' + y + ',' + z
+}
+
+// Nothing above it, not even glass, which lets the light of the sky through.
+function safeOutside(level, at) {
+  return level.getHeight(SafeHeights.MOTION_BLOCKING, at.x, at.z) <= at.y
 }
 
 // The first spot under the open sky is either the floor below a hole in the roof, or
@@ -81,7 +87,7 @@ function safeStep(level, search, steps) {
   for (let end = search.next + steps; search.next < end; search.next++) {
     if (search.next >= search.queue.length) return { air: search.air, count: search.count, leak: null }
     let at = search.queue[search.next]
-    if (search.next > 0 && level.canSeeSky(at)) return { air: null, count: search.count, leak: safeHole(level, at, search.parents[search.next]) }
+    if (search.next > 0 && safeOutside(level, at)) return { air: null, count: search.count, leak: safeHole(level, at, search.parents[search.next]) }
     if (search.count > SAFE_ROOM_MAX) return { air: null, count: search.count, leak: null }
     safeVisit(level, search, at)
   }
@@ -205,10 +211,15 @@ ServerEvents.tick(event => {
     }
     let people = room.air ? level.players.filter(p => p.alive && !p.spectator && room.air[safeKey(p.blockX, p.blockY, p.blockZ)] === true) : []
     // It only runs, and only uses power, while somebody is in the room.
-    let running = people.length > 0 && safeDrain(level, room)
+    // bunker.js marks a room as lived in while survivors eat from a chest in it.
+    let lived = now - (room.lived || -999) < 100
+    let running = !!room.air && (people.length > 0 || lived) && safeDrain(level, room)
+    if (running) room.ran = now
     if (running) safePuff(level, room)
     if (room.open) safeShowLeak(level, room)
-    if (running) people.forEach(p => { inside[String(p.uuid)] = p })
+    // Dust that somebody carried in (bunker.js) has to go first.
+    if (running && room.dust > 0) room.dust--
+    else if (running) people.forEach(p => { inside[String(p.uuid)] = p })
   }
   for (let uuid in inside) safeClean(inside[uuid], uuid)
   for (let uuid in safeLast) if (!inside[uuid]) delete safeLast[uuid]

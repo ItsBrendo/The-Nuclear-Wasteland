@@ -180,7 +180,7 @@ function survGuard(who) {
   const box = AABB.of(who.x - reach, who.y - 10, who.z - reach, who.x + reach, who.y + 6, who.z + reach)
   let target = null
   who.level.getEntitiesWithin(box).forEach(e => {
-    if (!(e instanceof SurvEnemy) || !e.alive || !who.hasLineOfSight(e)) return
+    if (!(e instanceof SurvEnemy) || !e.alive || e.tags.contains('tnw_parley') || !who.hasLineOfSight(e)) return
     if (!target || survFar(who, e) < survFar(who, target)) target = e
   })
   if (!target) return

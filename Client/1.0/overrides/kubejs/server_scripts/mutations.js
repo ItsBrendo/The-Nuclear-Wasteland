@@ -15,7 +15,9 @@ const MUTATIONS = {
   night_eyes: { name: 'Night Eyes', good: 'You see in the dark.', bad: 'Daylight makes you hit weaker.' },
   thick_hide: { name: 'Thick Hide', good: 'Your skin is armour (+4).', bad: 'You are slower (-12% speed).' },
   hollow_bones: { name: 'Hollow Bones', good: 'You jump higher and fall softly.', bad: 'You lose two hearts.' },
-  ghoul_stomach: { name: 'Ghoul Stomach', good: 'Rotten flesh feeds you like steak.', bad: 'Other food gives you half as much.' }
+  ghoul_stomach: { name: 'Ghoul Stomach', good: 'Rotten flesh feeds you like steak.', bad: 'Other food gives you half as much.' },
+  // Only through ghoul.js, never by chance.
+  ghoul: { name: 'Ghoul', good: 'The dead ignore you, and radiation cannot hurt you.', bad: 'Daylight burns without a helmet, people fear you, food is worth half.', last: true }
 }
 
 const MutRadiation = Java.loadClass('igentuman.nc.radiation.data.PlayerRadiationProvider')
@@ -47,7 +49,7 @@ function mutGive(player, id) {
 }
 
 function mutRoll(player) {
-  const free = Object.keys(MUTATIONS).filter(id => !mutHas(player, id))
+  const free = Object.keys(MUTATIONS).filter(id => !mutHas(player, id) && !MUTATIONS[id].last)
   if (free.length > 0) mutGive(player, free[Math.floor(Math.random() * free.length)])
 }
 
