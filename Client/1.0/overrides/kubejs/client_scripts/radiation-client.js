@@ -80,7 +80,7 @@ ItemEvents.tooltip(event => {
 
   // See server_scripts/rad_x.js
   event.add('nuclearcraft:rad_x', [
-    Text.gold('Take it before you go near something hot: lets in half the radiation for 5 minutes'),
+    Text.gold('Take it before you go near something hot: lets in half as much radiation for 5 minutes, with or without a suit'),
     Text.yellow('It does not remove radiation. RadAway does that.')
   ]);
 });
