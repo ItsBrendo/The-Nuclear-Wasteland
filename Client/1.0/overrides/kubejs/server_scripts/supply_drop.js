@@ -1,11 +1,13 @@
-// Supply drops: an old army drone still flies its route. Every few days it leaves
+// Supply drops: an old army drone still flies its route. Now and then it leaves
 // one crate out in the open, with a column of smoke over it. Everybody hears where
 // it came down, and so do the dead. The loot is medicine and food, never metal, so
 // a drop keeps players alive without skipping the mining.
 
 // Days count from 0, so 2 is the morning of the third day.
 const DROP_FIRST_DAY = 2
-const DROP_EVERY_DAYS = 3
+// Days until the next one after the first, second, third drop and so on. The last number
+// repeats, so drops come on days 3, 6, 10, 15, 21, 28 and then once a week.
+const DROP_GAPS = [3, 4, 5, 6, 7]
 // When it comes, in ticks after sunrise. Late enough to have finished breakfast,
 // early enough to be back before dark.
 const DROP_TIME = 2000
@@ -15,11 +17,31 @@ const DROP_FARTHEST = 190
 // The dead wait until somebody is this close, then rise around the crate.
 const DROP_WAKE = 26
 const DROP_GUARDS = ['minecraft:husk', 'minecraft:husk', 'minecraft:zombie_villager', 'minecraft:stray']
+// One more of the dead for every drop there has been, up to this many.
+const DROP_EXTRA_MOST = 6
 const DROP_NAME = '§6[Radio]§r '
 const DROP_CRATE = 'minecraft:barrel'
 
 const DropHeightmap = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types')
 const DROP_WAYS = ['east', 'south-east', 'south', 'south-west', 'west', 'north-west', 'north', 'north-east']
+
+// How many drops there have been. Worlds from before drops were counted had one every 3 days.
+function dropCount(data) {
+  if (data.contains('tnw_drop_count')) return data.getInt('tnw_drop_count')
+  if (!data.contains('tnw_drop_last')) return 0
+  return Math.max(1, Math.floor((data.getInt('tnw_drop_last') - DROP_FIRST_DAY) / 3) + 1)
+}
+
+function dropDue(data, day) {
+  if (day < DROP_FIRST_DAY) return false
+  const count = dropCount(data)
+  return count == 0 || day - data.getInt('tnw_drop_last') >= DROP_GAPS[Math.min(count, DROP_GAPS.length) - 1]
+}
+
+// Harder drops carry more: the first two, the next two, and all after that.
+function dropLoot(number) {
+  return 'tnw:chests/supply_drop' + (number > 4 ? '_late' : number > 2 ? '_mid' : '')
+}
 
 function dropWay(dx, dz) {
   return DROP_WAYS[(Math.round(Math.atan2(dz, dx) / 0.785398) + 8) % 8]
@@ -57,7 +79,7 @@ function dropTell(server, text) {
 }
 
 // The crate, and a smoke signal next to it: a campfire on hay smokes 24 blocks high.
-function dropLand(server, target) {
+function dropLand(server, target, number) {
   const level = server.overworld()
   for (let i = 0; i < 12; i++) {
     let angle = Math.random() * 6.28318
@@ -65,7 +87,7 @@ function dropLand(server, target) {
     let x = Math.floor(target.x + Math.cos(angle) * far), z = Math.floor(target.z + Math.sin(angle) * far)
     let y = dropSpot(level, x, z)
     if (y === null) continue
-    dropRun(server, 'setblock ' + x + ' ' + y + ' ' + z + ' ' + DROP_CRATE + '[facing=up]{LootTable:"tnw:chests/supply_drop",CustomName:\'{"text":"Supply Drop"}\'}')
+    dropRun(server, 'setblock ' + x + ' ' + y + ' ' + z + ' ' + DROP_CRATE + '[facing=up]{LootTable:"' + dropLoot(number) + '",CustomName:\'{"text":"Supply Drop"}\'}')
     dropRun(server, 'setblock ' + (x + 1) + ' ' + (y - 1) + ' ' + z + ' minecraft:hay_block')
     dropRun(server, 'setblock ' + (x + 1) + ' ' + y + ' ' + z + ' minecraft:campfire[lit=true,signal_fire=true]')
     let drop = server.persistentData.getCompound('tnw_drop')
@@ -73,6 +95,7 @@ function dropLand(server, target) {
     drop.putInt('y', y)
     drop.putInt('z', z)
     drop.putInt('day', Math.floor(level.dayTime() / 24000))
+    drop.putInt('number', number)
     drop.putBoolean('lying', true)
     drop.putBoolean('awake', false)
     server.persistentData.put('tnw_drop', drop)
@@ -81,12 +104,13 @@ function dropLand(server, target) {
   return null
 }
 
-function dropCall(server) {
+// Number 1 is the first drop. It sets the guards and the loot.
+function dropCall(server, number) {
   const level = server.overworld()
   const players = level.getPlayers().filter(player => !player.spectator)
   if (players.length == 0) return false
   dropClear(server)
-  const drop = dropLand(server, players[Math.floor(Math.random() * players.length)])
+  const drop = dropLand(server, players[Math.floor(Math.random() * players.length)], number)
   if (!drop) return false
   const x = drop.getInt('x'), z = drop.getInt('z')
   players.forEach(player => {
@@ -99,6 +123,7 @@ function dropCall(server) {
     if (!player.persistentData.getBoolean('tnw_hint_drop')) {
       player.persistentData.putBoolean('tnw_hint_drop', true)
       player.tell(Text.of(DROP_NAME + 'It holds food and medicine for one, and it is gone by tomorrow. The dead heard it too.'))
+      player.tell(Text.of(DROP_NAME + 'Every drop draws more of them, and the drone comes less and less often.'))
     }
   })
   return true
@@ -125,12 +150,12 @@ function dropClear(server) {
   server.persistentData.remove('tnw_drop')
 }
 
-// More friends, more dead. They rise in a ring, never right beside anybody.
+// More friends, more dead, and more with every drop. They rise in a ring, never right beside anybody.
 function dropWake(server, drop, near) {
   const level = server.overworld()
   const x = drop.getInt('x'), z = drop.getInt('z')
-  const count = 2 + 2 * Math.min(near.length, 5)
-  for (let i = 0, made = 0; i < count * 5 && made < count; i++) {
+  const count = 2 + 2 * Math.min(near.length, 5) + Math.min(Math.max(drop.getInt('number'), 1), DROP_EXTRA_MOST)
+  for (let i = 0, made = 0; i < count * 12 && made < count; i++) {
     let angle = Math.random() * 6.28318, far = 5 + Math.random() * 9
     let mx = Math.floor(x + Math.cos(angle) * far), mz = Math.floor(z + Math.sin(angle) * far)
     let my = level.getHeight(DropHeightmap.MOTION_BLOCKING_NO_LEAVES, mx, mz)
@@ -152,9 +177,15 @@ ServerEvents.tick(event => {
   const day = Math.floor(level.dayTime() / 24000)
   const time = level.dayTime() % 24000
 
-  if (day >= DROP_FIRST_DAY && time >= DROP_TIME && time < 8000 && day - data.getInt('tnw_drop_last') >= DROP_EVERY_DAYS - (data.contains('tnw_drop_last') ? 0 : DROP_EVERY_DAYS)) {
+  if (time >= DROP_TIME && time < 8000 && dropDue(data, day)) {
     // Looking for a spot can load far-off land, so a failed search waits 30 seconds.
-    if (server.tickCount % 600 == 0 && dropCall(server)) data.putInt('tnw_drop_last', day)
+    if (server.tickCount % 600 == 0) {
+      let number = dropCount(data) + 1
+      if (dropCall(server, number)) {
+        data.putInt('tnw_drop_last', day)
+        data.putInt('tnw_drop_count', number)
+      }
+    }
   }
 
   if (!data.contains('tnw_drop')) return
