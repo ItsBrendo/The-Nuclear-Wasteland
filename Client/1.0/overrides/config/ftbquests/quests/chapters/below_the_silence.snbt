@@ -36,7 +36,7 @@
 		}
 		{
 			dependencies: ["799ECA59655E3539"]
-			description: ["With this equipment, you’re ready for the dark beneath. The echoes from below grow louder—an ancient city waits, and with it, something that was never meant to wake. Steel yourself; the real fight begins soon."]
+			description: ["With this equipment, you’re ready for the dark beneath. The echoes from below grow louder—an ancient city waits, and with it, something that was never meant to wake. Steel yourself; the real fight begins soon. If you don't know the way, throw an Eye of Ender: it flies towards the nearest Ancient City."]
 			id: "5115D6F2C46B302C"
 			rewards: [
 				{
