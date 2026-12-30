@@ -158,15 +158,21 @@ function safeMinutes(dose) {
   return minutes <= 0 ? 'You are still sick, keep resting.' : 'You could spend ' + minutes + ' min outside before you get sick.'
 }
 
+// NuclearCraft adds the fog's dose in lumps and by the clock, also when the server lags.
+// So this goes by the clock too, and what the filter did not need yet is kept for the
+// next lump.
 function safeClean(player, uuid) {
   const radiation = player.getCapability(SafeRadiation.PLAYER_RADIATION).orElse(null)
   if (!radiation) return
-  const dose = radiation.getRadiation()
-  const last = safeLast[uuid] ? safeLast[uuid].dose : dose
-  const next = Math.max(0, Math.floor(dose - Math.min(SAFE_BLOCKS, Math.max(0, dose - last)) - SAFE_CLEAN))
-  const seconds = safeLast[uuid] ? safeLast[uuid].seconds + 1 : 0
+  const dose = radiation.getRadiation(), now = Date.now()
+  const last = safeLast[uuid] || { dose: dose, seconds: -1, at: now - 1000, spare: 0 }
+  const passed = Math.min(5, (now - last.at) / 1000)
+  const spare = Math.min(SAFE_BLOCKS * 5, last.spare + SAFE_BLOCKS * passed)
+  const stopped = Math.min(spare, Math.max(0, dose - last.dose))
+  const next = Math.max(0, Math.floor(dose - stopped - SAFE_CLEAN * passed))
+  const seconds = last.seconds + 1
   if (!player.creative) radiation.setRadiation(next)
-  safeLast[uuid] = { dose: player.creative ? dose : next, seconds: seconds }
+  safeLast[uuid] = { dose: player.creative ? dose : next, seconds: seconds, at: now, spare: spare - stopped }
   if (seconds == 0) player.playNotifySound('minecraft:block.iron_door.close', 'blocks', 0.4, 0.7)
   // Often enough to notice, rare enough to leave the screen alone.
   if (seconds % 15 < 3) player.setStatusMessage(Text.of('§a☢ Filtered air. Your radiation is dropping. §7' + safeMinutes(next)))
