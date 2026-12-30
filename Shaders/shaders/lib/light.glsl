@@ -14,6 +14,7 @@ vec3 baseLight() {
     return c * (1.0 - 0.7 * max(darknessFactor, blindness));
 }
 vec3 lit(vec3 albedo, vec3 n, vec2 lm, float shadow, float ao, float kind, float glow, Light l) {
+    if (kind == M_MOB) lm.x = min(lm.x, 0.84); // a torch in the hand must not burn out the one who holds it
     float ndl = dot(n, l.dir), sk = skyCurve(lm.y);
     float direct = max(ndl, 0.0);
     if (kind == M_PLANT) direct = 0.35 + 0.45 * abs(ndl);

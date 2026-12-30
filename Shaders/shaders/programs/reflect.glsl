@@ -25,7 +25,7 @@ vec4 trace(vec3 v, vec3 r, float noise) {
             float a = t - len / 1.38, b = t;
             for (int j = 0; j < 4; j++) { float m = (a + b) * 0.5; vec3 g = v + r * m; vec4 e = gbufferProjection * vec4(g, 1.0); vec2 u = e.xy / e.w * 0.5 + 0.5; if (g.z < viewFromDepth(u, texture(depthtex1, u).r).z) b = m; else a = m; s = u; }
             if (texture(depthtex1, s).r >= 1.0) return vec4(0.0);
-            vec2 e = smoothstep(0.0, 0.12, s) * smoothstep(1.0, 0.88, s); return vec4(texture(colortex0, s).rgb, e.x * e.y);
+            vec2 e = smoothstep(0.0, 0.12, s) * smoothstep(1.0, 0.88, s); float air = 1.0 - blackFog() * sat(length(viewFromDepth(s, texture(depthtex1, s).r)) / max(fogEnd, 1.0)); return vec4(texture(colortex0, s).rgb * air, e.x * e.y); // the black fog hides lights in reflections too
         }
     }
 #endif
@@ -51,7 +51,11 @@ void main() {
 #else
                 if (z1 < 1.0) { f = 1.0 - (1.0 - fogAmount(b)) / max(1.0 - fogAmount(a), 0.02); far1 = fogTint(); }
 #endif
+                #ifdef WASTELAND
+                color.rgb = mix(color.rgb, far1, sat(f) * (1.0 - smoothstep(0.75, 0.98, data.a))); // tinted glass too, or a lamp behind it gives the way
+#else
                 color.rgb = mix(color.rgb, far1, sat(f) * (1.0 - data.a));
+#endif
             }
         }
         if (shine > 0.02 && kind != M_DONE && kind != M_HAND) {
