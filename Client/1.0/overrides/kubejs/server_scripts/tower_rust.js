@@ -41,7 +41,7 @@ function rustTower(level, box) {
     if (TOWER_RUSTS.indexOf(String(block.id)) < 0 || !TowerWeather.isAcidRainingAt(level, block.pos.above())) continue
     block.set('minecraft:air')
     level.sendParticles('corrosiverain:acid_fume', x + 0.5, y + 1, z + 0.5, 8, 0.3, 0.2, 0.3, 0)
-    level.playSound(null, block.pos, 'minecraft:block.fire.extinguish', 'blocks', 0.4, 0.7)
+    level.server.runCommandSilent('playsound minecraft:block.fire.extinguish block @a ' + x + ' ' + y + ' ' + z + ' 0.6 0.7')
     return
   }
 }
