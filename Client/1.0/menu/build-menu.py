@@ -12,7 +12,7 @@ fm = here.parent / "overrides/config/fancymenu"
 ASSET = "[source:local]/config/fancymenu/assets/"
 SERVER_LINK = "https://url-shortener.curseforge.com/lkZBi"
 DISCORD = "https://discord.gg/Aypc8qc7Cb"
-BUGS = "https://github.com/ItsBrendo/The-Nuclear-Wasteland/issues"
+BUGS = "https://github.com/ItsBrendo/The-Nuclear-Wasteland-Issues/issues/new/choose"
 NEWLINE = "%%!serialized_property_newline!%%"
 STAMP = "1798408800000"
 

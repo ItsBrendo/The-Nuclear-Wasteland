@@ -518,7 +518,7 @@ element {
   element_loading_requirement_container_identifier = 07263cb8-3a21-528d-a6b6-9b2b7d3425ff
   [loading_requirement_container_meta:07263cb8-3a21-528d-a6b6-9b2b7d3425ff] = [groups:][instances:]
   button_element_executable_block_identifier = 71b75f96-fc2c-5c24-96fa-8d2baa0e2c02
-  [executable_action_instance:ad9a875c-60c9-57b0-8a29-9be204881046][action_type:openlink] = https://github.com/ItsBrendo/The-Nuclear-Wasteland/issues
+  [executable_action_instance:ad9a875c-60c9-57b0-8a29-9be204881046][action_type:openlink] = https://github.com/ItsBrendo/The-Nuclear-Wasteland-Issues/issues/new/choose
   [executable_block:71b75f96-fc2c-5c24-96fa-8d2baa0e2c02][type:generic] = [executables:ad9a875c-60c9-57b0-8a29-9be204881046;]
   backgroundnormal = [source:local]/config/fancymenu/assets/btn_bugs.png
   backgroundhovered = [source:local]/config/fancymenu/assets/btn_bugs_hover.png
