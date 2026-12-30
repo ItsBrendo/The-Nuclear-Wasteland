@@ -36,9 +36,6 @@ const SurvRegistries = Java.loadClass('net.minecraft.core.registries.Registries'
 const SurvHeightmap = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types')
 const SurvPos = Java.loadClass('net.minecraft.core.BlockPos')
 const SurvMemory = Java.loadClass('net.minecraft.world.entity.ai.memory.MemoryModuleType')
-const SurvWalk = Java.loadClass('net.minecraft.world.entity.ai.memory.WalkTarget')
-const SurvBlockTracker = Java.loadClass('net.minecraft.world.entity.ai.behavior.BlockPosTracker')
-const SurvEntityTracker = Java.loadClass('net.minecraft.world.entity.ai.behavior.EntityTracker')
 const SurvEnemy = Java.loadClass('net.minecraft.world.entity.monster.Enemy')
 const SurvCrop = Java.loadClass('net.minecraft.world.level.block.CropBlock')
 const SurvBlock = Java.loadClass('net.minecraft.world.level.block.Block')
@@ -145,8 +142,10 @@ function survHide(level, chunk, key) {
 
 // --- Moving ---
 
-function survWalkTo(who, x, y, z, speed, near) {
-  who.brain.setMemory(SurvMemory.WALK_TARGET, new SurvWalk(new SurvBlockTracker(new SurvPos(Math.floor(x), Math.floor(y), Math.floor(z))), speed, near))
+function survWalkTo(who, x, y, z, speed) {
+  // Drops whatever the villager was on its way to, or it would turn around.
+  who.brain.eraseMemory(SurvMemory.WALK_TARGET)
+  who.navigation.moveTo(x, y, z, speed)
 }
 
 function survFollow(who) {
@@ -157,7 +156,7 @@ function survFollow(who) {
     who.teleportTo(leader.x, leader.y, leader.z)
     who.navigation.stop()
   } else if (far > 9) {
-    who.brain.setMemory(SurvMemory.WALK_TARGET, new SurvWalk(new SurvEntityTracker(leader, false), 0.85, 2))
+    survWalkTo(who, leader.x, leader.y, leader.z, 0.85)
   }
 }
 
@@ -206,7 +205,7 @@ function survFarm(who) {
     }
   }
   if (!best) return
-  if (best.distSqr(who.blockPosition()) > 6) survWalkTo(who, best.x, best.y, best.z, 0.6, 1)
+  if (best.distSqr(who.blockPosition()) > 6) survWalkTo(who, best.x + 0.5, best.y, best.z + 0.5, 0.6)
   else survHarvest(who, level, best, home)
 }
 
@@ -268,7 +267,7 @@ function survMorning(who) {
 function survAtHome(who, second) {
   const home = survHome(who)
   const job = String(who.persistentData.getString('tnw_job'))
-  if (survFar(who, home) > 14 * 14) survWalkTo(who, home.x, home.y, home.z, 0.7, 2)
+  if (survFar(who, home) > 14 * 14) survWalkTo(who, home.x, home.y, home.z, 0.7)
   if (who.level.dayTime() % 24000 > 500) survMorning(who)
   if (!who.alive || who.persistentData.getInt('tnw_hungry') >= 2) return
   if (job == 'guard' && second % 2 == 0) survGuard(who)
@@ -314,23 +313,25 @@ function survCallRaid(server, level, people) {
   })
 }
 
+function survFindAll(level) {
+  const found = [], seen = {}
+  level.players.forEach(player => {
+    if (!player.spectator) survSearch(level, player)
+    level.getEntitiesWithin(AABB.of(player.x - 96, player.y - 64, player.z - 96, player.x + 96, player.y + 64, player.z + 96)).forEach(e => {
+      if (String(e.type) != 'minecraft:villager' || !e.tags.contains('tnw_survivor') || seen[e.uuid]) return
+      seen[e.uuid] = true
+      found.push(e)
+    })
+  })
+  return found
+}
+
 ServerEvents.tick(event => {
   const server = event.server
   if (server.tickCount % 20 != 13) return
   const level = server.overworld()
   const second = Math.floor(server.tickCount / 20)
-  if (second % 3 == 0) {
-    const seen = {}
-    survLoaded = []
-    level.players.forEach(player => {
-      if (!player.spectator) survSearch(level, player)
-      level.getEntitiesWithin(AABB.of(player.x - 96, player.y - 64, player.z - 96, player.x + 96, player.y + 64, player.z + 96)).forEach(e => {
-        if (String(e.type) != 'minecraft:villager' || !e.tags.contains('tnw_survivor') || seen[e.uuid]) return
-        seen[e.uuid] = true
-        survLoaded.push(e)
-      })
-    })
-  }
+  if (second % 3 == 0) survLoaded = survFindAll(level)
   survLoaded.forEach(who => {
     if (!who.alive) return
     const state = survState(who)
@@ -359,7 +360,7 @@ function survCall(who) {
 
 function survChest(who) {
   const at = who.blockPosition()
-  for (let far = 1; far <= 6; far++) {
+  for (let far = 1; far <= 8; far++) {
     for (let y = -2; y <= 2; y++) {
       for (let x = -far; x <= far; x++) {
         for (let z = -far; z <= far; z++) {
