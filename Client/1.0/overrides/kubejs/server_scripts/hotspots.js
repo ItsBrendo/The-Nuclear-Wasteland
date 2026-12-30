@@ -32,7 +32,7 @@ const HOTSPOTS = {
 // The patches of toxic green ground. They are no structure, so they are found by their
 // blocks. There is one about every 150 blocks, so this is where most players first hear it.
 const HOT_POOL = { flat: 1, ticks: 14, burns: 7, dose: 120000, gone: [['minecraft:lime_concrete_powder', 'quark:green_corundum'], 4],
-  big: 'Do not stand on green.', line: 'Nothing this green is good for you.' }
+  big: 'The ground is glowing.', line: 'Get off the green and keep walking until the ticking stops.' }
 // New chunks to look through per player per second.
 const HOT_NEW_CHUNKS = 24
 

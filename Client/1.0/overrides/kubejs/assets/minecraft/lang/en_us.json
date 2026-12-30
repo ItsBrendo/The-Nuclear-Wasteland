@@ -1,0 +1,5 @@
+{
+  "multiplayer.player.joined": "%s has joined the wasteland",
+  "multiplayer.player.joined.renamed": "%s (formerly known as %s) has joined the wasteland",
+  "multiplayer.player.left": "%s has left the wasteland"
+}
