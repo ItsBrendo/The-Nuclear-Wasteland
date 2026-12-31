@@ -258,7 +258,10 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["2CCF6FF4AF3F186B"]
+			dependencies: [
+				"2CCF6FF4AF3F186B"
+				"702E9F11A3CD73E8"
+			]
 			description: [
 				"&eGet the map to the shelter.&r"
 				""
@@ -385,12 +388,6 @@
 					type: "item"
 				}
 				{
-					count: 4
-					id: "1DBD4B70B174CEF2"
-					item: "minecraft:emerald"
-					type: "item"
-				}
-				{
 					id: "30F8DEAFF8732D04"
 					type: "xp"
 					xp: 75
@@ -416,9 +413,9 @@
 			id: "491FE7B756C99720"
 			rewards: [
 				{
-					count: 2
+					count: 8
 					id: "510B81B2DD0FF992"
-					item: "minecraft:diamond"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{
@@ -449,15 +446,21 @@
 			id: "4A51F0E49897D904"
 			rewards: [
 				{
-					count: 3
+					count: 2
 					id: "2344B48770B67BB4"
-					item: "minecraft:diamond"
+					item: "nuclearcraft:radaway"
 					type: "item"
 				}
 				{
-					count: 2
+					count: 8
 					id: "4DF59FAAFDEF2742"
-					item: "nuclearcraft:radaway"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1F21A51BD3312943"
+					item: "minecraft:white_wool"
 					type: "item"
 				}
 				{

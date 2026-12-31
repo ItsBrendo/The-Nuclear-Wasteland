@@ -136,7 +136,7 @@
 			optional: true
 			rewards: [
 				{
-					count: 4
+					count: 2
 					id: "297187748D6B575B"
 					item: "minecraft:diamond"
 					type: "item"
@@ -551,7 +551,9 @@
 			description: [
 				"&eGet ready to leave Earth.&r"
 				""
-				"The door under the ancient city is still open, and the fog keeps coming. Build a rocket."
+				"The door under the ancient city is still open, and the fog keeps coming. Wren is up there somewhere, and now you have the computer that can steer a rocket."
+				""
+				"You need fuel from the Otherside too, so the way up starts at the bottom."
 			]
 			id: "19C58D219020C9AE"
 			rewards: [
@@ -575,7 +577,7 @@
 			]
 			shape: "hexagon"
 			size: 1.5d
-			subtitle: "Next: Exodus Protocol, then Wren"
+			subtitle: "Next: Below The Silence, then Exodus Protocol"
 			tasks: [{
 				id: "28CC21CC3C8EEB44"
 				title: "Look up"

@@ -6,12 +6,16 @@
 	hide_quest_details_until_startable: true
 	icon: "automobility:automobile_assembler"
 	id: "52376382D01B1569"
-	order_index: 9
+	order_index: 11
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["2FA115AA27EBA377"]
-			description: ["Press M for the world map and B to drop a waypoint. Mark your home, your body and every ruin you could not finish."]
+			description: [
+				"&eMark your base on the map.&r"
+				""
+				"Press M for the world map and B to drop a waypoint. Mark your home, your body and every ruin you could not finish."
+			]
 			icon: "minecraft:filled_map"
 			id: "3B8ACA2CBBFDE89F"
 			rewards: [
@@ -39,27 +43,24 @@
 		}
 		{
 			dependencies: ["3B8ACA2CBBFDE89F"]
-			description: ["Five kilometres on foot. Nobody else has walked this far in years."]
+			description: [
+				"&eWalk 5 kilometres.&r"
+				""
+				"Five kilometres on foot. Nobody else has walked this far in years."
+			]
 			icon: "minecraft:leather_boots"
 			id: "32A37ED980132ADE"
 			rewards: [
 				{
+					count: 4
 					id: "6ECE3C47A8E09FDC"
-					item: "minecraft:iron_boots"
+					item: "minecraft:leather"
 					type: "item"
 				}
 				{
+					count: 4
 					id: "15157A6AAF3F5631"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:feather_falling"
-								lvl: 3s
-							}]
-						}
-					}
+					item: "minecraft:golden_carrot"
 					type: "item"
 				}
 				{
@@ -81,7 +82,11 @@
 		}
 		{
 			dependencies: ["3B8ACA2CBBFDE89F"]
-			description: ["A Backpack you can wear, open and even put down as a block. Upgrades go in the slots on its left side."]
+			description: [
+				"&eMake a backpack.&r"
+				""
+				"A Backpack you can wear, open and even put down as a block. Upgrades go in the slots on its left side."
+			]
 			id: "3CE9E94A3F6A9D3F"
 			rewards: [
 				{
@@ -113,11 +118,15 @@
 		}
 		{
 			dependencies: ["3CE9E94A3F6A9D3F"]
-			description: ["An iron backpack and a Pickup Upgrade. Everything you mine goes straight into the bag."]
+			description: [
+				"&eMake an iron backpack and a Pickup Upgrade.&r"
+				""
+				"An iron backpack and a Pickup Upgrade. Everything you mine goes straight into the bag."
+			]
 			id: "397000F0F690F43C"
 			rewards: [
 				{
-					count: 16
+					count: 8
 					id: "15D7C90A51FCA15E"
 					item: "minecraft:iron_ingot"
 					type: "item"
@@ -146,7 +155,11 @@
 		}
 		{
 			dependencies: ["397000F0F690F43C"]
-			description: ["Diamond, with a Stack Upgrade. If you still run out of room, the problem is you."]
+			description: [
+				"&eMake a diamond backpack and a Stack Upgrade.&r"
+				""
+				"Diamond, with a Stack Upgrade. If you still run out of room, the problem is you."
+			]
 			id: "1BC952485F9E0038"
 			optional: true
 			rewards: [
@@ -181,6 +194,8 @@
 		{
 			dependencies: ["32A37ED980132ADE"]
 			description: [
+				"&eCraft an anvil.&r"
+				""
 				"Vein Mining is an enchantment here. It mines a whole ore vein or a whole tree at once."
 				""
 				"Put it on your pickaxe or axe and mine as normal. Hold Shift if you want to break only one block. The book is your reward."
@@ -219,7 +234,11 @@
 		}
 		{
 			dependencies: ["3B8ACA2CBBFDE89F"]
-			description: ["There are no roads left to be stuck in traffic on. An Auto Mechanic Table makes the parts and an Automobile Assembler puts them together."]
+			description: [
+				"&eBuild a garage: an Auto Mechanic Table, an Automobile Assembler and a Crowbar.&r"
+				""
+				"There are no roads left to be stuck in traffic on. An Auto Mechanic Table makes the parts and an Automobile Assembler puts them together."
+			]
 			id: "49E6CC22D48981C1"
 			rewards: [
 				{
@@ -264,6 +283,8 @@
 		{
 			dependencies: ["49E6CC22D48981C1"]
 			description: [
+				"&eMake a frame, an engine and 4 wheels.&r"
+				""
 				"A frame, four wheels and an engine. Any of them will do."
 				""
 				"Put the frame on the assembler first, then the engine and then the wheels. When it is finished, use the Crowbar on it to pick it up as an item."
@@ -307,7 +328,11 @@
 		}
 		{
 			dependencies: ["1F925E985F1DD8B3"]
-			description: ["Get in, point it at the fog and hold on. Hold the drift key through a corner and let go for a boost."]
+			description: [
+				"&eDrive it into something.&r"
+				""
+				"Get in, point it at the fog and hold on. Hold the drift key through a corner and let go for a boost."
+			]
 			icon: "automobility:dash_panel"
 			id: "4E0AD99FBBE90A65"
 			rewards: [
@@ -345,7 +370,11 @@
 				"397000F0F690F43C"
 				"2E9E279C5AB267EF"
 			]
-			description: ["A Mekanism Jetpack runs on hydrogen. Fill it at a chemical tank or an Electrolytic Separator, wear it and change its mode before you jump off something."]
+			description: [
+				"&eBuild a Jetpack and Free Runners.&r"
+				""
+				"A Mekanism Jetpack runs on hydrogen. Fill it at a chemical tank or an Electrolytic Separator, wear it and change its mode before you jump off something."
+			]
 			id: "1E3A994D4D29BAC5"
 			rewards: [
 				{
@@ -378,7 +407,11 @@
 		}
 		{
 			dependencies: ["1E3A994D4D29BAC5"]
-			description: ["Two Teleporters, two frames and a lot of power. Give them the same frequency and the walk home is over."]
+			description: [
+				"&eBuild 2 Teleporters and their frames.&r"
+				""
+				"Two Teleporters, two frames and a lot of power. Give them the same frequency and the walk home is over."
+			]
 			id: "16F2B49940DADBD5"
 			rewards: [
 				{
@@ -388,7 +421,7 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "6726513C5DEAE095"
 					item: "minecraft:diamond"
 					type: "item"
@@ -422,7 +455,11 @@
 				"4E0AD99FBBE90A65"
 				"31BF57CCBB320A60"
 			]
-			description: ["Somebody asked for a land rover to explore in. This one is for the Moon."]
+			description: [
+				"&eBuild a Moon rover.&r"
+				""
+				"Somebody asked for a land rover to explore in. This one is for the Moon."
+			]
 			id: "2CBEB7DB922392D3"
 			optional: true
 			rewards: [

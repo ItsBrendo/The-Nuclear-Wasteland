@@ -1,0 +1,655 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "everything"
+	group: "141D92F7B8E680A1"
+	hide_quest_details_until_startable: true
+	icon: "kubejs:gold_dog_tag"
+	id: "7FE103006D6C7521"
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&eFinish every quest in The Wasteland.&r"
+				""
+				"You got out of the ground and you stayed alive."
+			]
+			icon: {
+				Count: 1
+				id: "mekanismtools:diamond_paxel"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3650E88E34E481FF"
+			rewards: [{
+				count: 8
+				id: "6097738DCDDB85F5"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "mekanismtools:diamond_paxel"
+				id: "2B2B70318B05BE23"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "The Wasteland"
+			x: -9.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"&eFinish every quest in Dead Air.&r"
+				""
+				"You answered."
+			]
+			icon: "kubejs:field_radio"
+			id: "14D9BDF50B46CAEF"
+			rewards: [{
+				count: 8
+				id: "35611BDF62CFFBDE"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "kubejs:field_radio"
+				id: "27FEDEDEC433396B"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "Dead Air"
+			x: -7.5d
+			y: -3.0d
+		}
+		{
+			description: [
+				"&eFinish every quest in The Silo.&r"
+				""
+				"You know what happened, and what you did about it."
+			]
+			icon: "kubejs:launch_key"
+			id: "2178B60FAE7B0DF5"
+			rewards: [{
+				count: 8
+				id: "5CC5B423FEF65AD8"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "kubejs:launch_key"
+				id: "2726264D5D0A1A90"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "The Silo"
+			x: -6.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"&eFinish every quest in Exodus Protocol.&r"
+				""
+				"From a hole in the ground to another star."
+			]
+			icon: "ad_astra:tier_1_rocket"
+			id: "3768608676232EFE"
+			rewards: [{
+				count: 8
+				id: "7A94936E39A9D944"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "ad_astra:tier_1_rocket"
+				id: "1E0F7E036F2BCF80"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "Exodus Protocol"
+			x: -4.5d
+			y: -3.0d
+		}
+		{
+			description: [
+				"&eFinish every quest in Wren.&r"
+				""
+				"Hello."
+			]
+			icon: "ad_astra:space_helmet"
+			id: "2752CF6B167A470D"
+			rewards: [{
+				count: 8
+				id: "1436068652E3B2C9"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "ad_astra:space_helmet"
+				id: "2C24C6C73DA7B938"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "Wren"
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"&eFinish every quest in Field Manual.&r"
+				""
+				"You could have written it."
+			]
+			icon: "minecraft:writable_book"
+			id: "1FB36A629EAD603D"
+			rewards: [{
+				count: 8
+				id: "2FC1CD0C3C920792"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "minecraft:writable_book"
+				id: "2C4A64BFCE6BA0F0"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "Field Manual"
+			x: -9.0d
+			y: -1.0d
+		}
+		{
+			description: [
+				"&eFinish every quest in Ashen Harvests.&r"
+				""
+				"Nobody at your table goes hungry."
+			]
+			icon: "pamhc2foodcore:cuttingboarditem"
+			id: "7EFCB783998126CB"
+			rewards: [{
+				count: 8
+				id: "42DCA777EDCF1D81"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "pamhc2foodcore:cuttingboarditem"
+				id: "5419E853DF7E2F7D"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "Ashen Harvests"
+			x: -7.5d
+			y: -1.0d
+		}
+		{
+			description: [
+				"&eFinish every quest in Half-Life.&r"
+				""
+				"You know exactly how much you can take."
+			]
+			icon: "nuclearcraft:hazmat_mask"
+			id: "4DA1F40D55F79145"
+			rewards: [{
+				count: 8
+				id: "72CB1FACE449251E"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "nuclearcraft:hazmat_mask"
+				id: "287B5F51C9759AEF"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "Half-Life"
+			x: -6.0d
+			y: -1.0d
+		}
+		{
+			description: [
+				"&eFinish every quest in Night Shift.&r"
+				""
+				"Thirty days and every hunt. The night is afraid of you."
+			]
+			icon: "minecraft:netherite_sword"
+			id: "14E6D426B6C5B706"
+			rewards: [{
+				count: 8
+				id: "52CC46966FCDA5C8"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "minecraft:netherite_sword"
+				id: "4990D962C86758A5"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "Night Shift"
+			x: -4.5d
+			y: -1.0d
+		}
+		{
+			description: [
+				"&eFinish every quest in Perimeter Protocol.&r"
+				""
+				"It holds."
+			]
+			icon: "mekanism_turrets:basic_laser_turret"
+			id: "20596169CE3EB40E"
+			rewards: [{
+				count: 8
+				id: "42BD59EACE39C71E"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "mekanism_turrets:basic_laser_turret"
+				id: "4C4EA613D1C0A63A"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "Perimeter Protocol"
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			description: [
+				"&eFinish every quest in Still Standing.&r"
+				""
+				"You saw all of it before it falls down."
+			]
+			icon: "minecraft:spyglass"
+			id: "634F5A3390E5911A"
+			rewards: [{
+				count: 8
+				id: "5A183CD31BC05848"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "minecraft:spyglass"
+				id: "7981B47329B0CB6E"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "Still Standing"
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			description: [
+				"&eFinish every quest in Miles of Nothing.&r"
+				""
+				"There is no far away any more."
+			]
+			icon: "automobility:automobile_assembler"
+			id: "12AC31CE5D424F75"
+			rewards: [{
+				count: 8
+				id: "583222DB1F4F6A1E"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "automobility:automobile_assembler"
+				id: "13F141EEBA5DBE53"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "Miles of Nothing"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			description: [
+				"&eFinish every quest in Forging The Future.&r"
+				""
+				"It hums, all day, all night."
+			]
+			icon: "mekanism:energized_smelter"
+			id: "768D79E5946E4E25"
+			rewards: [{
+				count: 8
+				id: "7B3EAF0B603DB4FA"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "mekanism:energized_smelter"
+				id: "1E7F3CEC2D37D118"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "Forging The Future"
+			x: -9.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"&eFinish every quest in Moving Parts.&r"
+				""
+				"You built it so you could watch it."
+			]
+			icon: "create:cogwheel"
+			id: "1367A7E333A2AD1E"
+			rewards: [{
+				count: 8
+				id: "3629EAFED449C464"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "create:cogwheel"
+				id: "782C4CE4F7BB77B4"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "Moving Parts"
+			x: -7.5d
+			y: 1.0d
+		}
+		{
+			description: [
+				"&eFinish every quest in Fragments of Control.&r"
+				""
+				"You know what you have, and where it is."
+			]
+			icon: "ae2:controller"
+			id: "40883F5FDA3837E6"
+			rewards: [{
+				count: 8
+				id: "49FE0275A4E3593C"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "ae2:controller"
+				id: "1ABC851162A837D7"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "Fragments of Control"
+			x: -6.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"&eFinish every quest in Critical Mass.&r"
+				""
+				"You split atoms in your back yard, and it is still there."
+			]
+			icon: "nuclearcraft:fission_reactor_controller"
+			id: "44E2DCCC0C75EE41"
+			rewards: [{
+				count: 8
+				id: "125F4247D09781DE"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "nuclearcraft:fission_reactor_controller"
+				id: "4AC6722E44E1FAAB"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "Critical Mass"
+			x: -4.5d
+			y: 1.0d
+		}
+		{
+			description: [
+				"&eFinish every quest in Below The Silence.&r"
+				""
+				"You went through the door and you closed it behind you."
+			]
+			icon: "deeperdarker:heart_of_the_deep"
+			id: "29982EAFC86F468B"
+			rewards: [{
+				count: 8
+				id: "4AD2B86BA585F3D1"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "deeperdarker:heart_of_the_deep"
+				id: "7573A4A94FB7D63D"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "Below The Silence"
+			x: -9.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"&eFinish every quest in Higher Ground.&r"
+				""
+				"Something grows."
+			]
+			icon: "aether:aether_grass_block"
+			id: "65E0CE545968777F"
+			rewards: [{
+				count: 8
+				id: "18CDC8917F12D6E6"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "aether:aether_grass_block"
+				id: "5169FA710224A543"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "Higher Ground"
+			x: -7.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"&eFinish every quest in Scale and Bone.&r"
+				""
+				"It carries you now."
+			]
+			icon: "iceandfire:dragonbone"
+			id: "1071592354A262DC"
+			rewards: [{
+				count: 8
+				id: "253A4F5831DF195E"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				icon: "iceandfire:dragonbone"
+				id: "651A6964C79D8F31"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "Scale and Bone"
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"&eFinish a quarter of all quests.&r"
+				""
+				"Most people stop here. You do not look like most people."
+			]
+			icon: "minecraft:clock"
+			id: "2010DB3B596F3A99"
+			rewards: [
+				{
+					count: 16
+					id: "3B05B93468598B74"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1011E1B6F7724C41"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "4CFB7AE014FF8DA7"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				icon: "minecraft:clock"
+				id: "555E7144FF2EC43D"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "A Quarter of Everything"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2010DB3B596F3A99"]
+			description: [
+				"&eFinish half of all quests.&r"
+				""
+				"The other half is the strange half."
+			]
+			icon: "minecraft:compass"
+			id: "2C69974CC567BF46"
+			rewards: [
+				{
+					count: 4
+					id: "21993BB4B79C7365"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "482A5C7168B740BD"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "5C01113C4F49E4D6"
+					type: "xp"
+					xp: 300
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				icon: "minecraft:compass"
+				id: "1B258C03C1A17338"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "Half of Everything"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C69974CC567BF46"]
+			description: [
+				"&eFinish three quarters of all quests.&r"
+				""
+				"You can see the end from here. It has your name on it."
+			]
+			icon: "minecraft:recovery_compass"
+			id: "67FF08725718CD34"
+			rewards: [
+				{
+					count: 4
+					id: "771F6D41D7C57378"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5D54068439FE5972"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "132F7FA2E45AC2D9"
+					type: "xp"
+					xp: 600
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				icon: "minecraft:recovery_compass"
+				id: "331466427C5D644D"
+				title: "Quests finished"
+				type: "custom"
+			}]
+			title: "Nearly"
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"67FF08725718CD34"
+				"3650E88E34E481FF"
+				"14D9BDF50B46CAEF"
+				"2178B60FAE7B0DF5"
+				"3768608676232EFE"
+				"2752CF6B167A470D"
+				"1FB36A629EAD603D"
+				"7EFCB783998126CB"
+				"4DA1F40D55F79145"
+				"14E6D426B6C5B706"
+				"20596169CE3EB40E"
+				"634F5A3390E5911A"
+				"12AC31CE5D424F75"
+				"768D79E5946E4E25"
+				"1367A7E333A2AD1E"
+				"40883F5FDA3837E6"
+				"44E2DCCC0C75EE41"
+				"29982EAFC86F468B"
+				"65E0CE545968777F"
+				"1071592354A262DC"
+			]
+			description: [
+				"&eFinish every quest in the book.&r"
+				""
+				"All 274 of them. The two endings of The Silo count as one, because nobody gets both."
+				""
+				"You get a Gold Dog Tag with your name, the day and the time it took. Hold it and take a screenshot with F2. That picture is your proof."
+			]
+			hide_dependency_lines: true
+			icon: "kubejs:gold_dog_tag"
+			id: "4C79751C059D53F5"
+			rewards: [
+				{
+					id: "3A5DBE7BBB042FDB"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "20E256C78A93AB19"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "758B4B028F6EF77D"
+					type: "xp"
+					xp: 5000
+				}
+			]
+			shape: "octagon"
+			size: 2.5d
+			tasks: [{
+				id: "6431A1BE94323BFC"
+				title: "I did all of it"
+				type: "checkmark"
+			}]
+			title: "Nothing Left to Do"
+			x: 9.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Everything there is. One gold tag."]
+	title: "100%"
+}

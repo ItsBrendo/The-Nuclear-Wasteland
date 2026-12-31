@@ -6,12 +6,16 @@
 	hide_quest_details_until_startable: true
 	icon: "create:cogwheel"
 	id: "6BA95CF0D3A101C5"
-	order_index: 11
+	order_index: 13
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["6C8D401F04070B5C"]
-			description: ["There were machines before there were wires. Andesite Alloy is where all of them start. Hold W over any Create item to see how it works."]
+			description: [
+				"&eMake 8 Andesite Alloy.&r"
+				""
+				"There were machines before there were wires. Andesite Alloy is where all of them start. Hold W over any Create item to see how it works."
+			]
 			id: "35FB0ECA64DF5D4F"
 			rewards: [
 				{
@@ -46,7 +50,11 @@
 		}
 		{
 			dependencies: ["35FB0ECA64DF5D4F"]
-			description: ["You cannot drink the water, but it still falls downhill. A Water Wheel turns that into rotation."]
+			description: [
+				"&eBuild a Water Wheel, shafts and cogwheels.&r"
+				""
+				"You cannot drink the water, but it still falls downhill. A Water Wheel turns that into rotation."
+			]
 			id: "6B54A838D6505690"
 			rewards: [
 				{
@@ -92,7 +100,11 @@
 		}
 		{
 			dependencies: ["35FB0ECA64DF5D4F"]
-			description: ["The Wrench turns and picks up machines. Engineer's Goggles show you speed and stress. Overload a network and everything on it stops."]
+			description: [
+				"&eMake a Wrench and Engineer's Goggles.&r"
+				""
+				"The Wrench turns and picks up machines. Engineer's Goggles show you speed and stress. Overload a network and everything on it stops."
+			]
 			id: "649B7C1BAE959A27"
 			rewards: [
 				{
@@ -125,7 +137,11 @@
 		}
 		{
 			dependencies: ["6B54A838D6505690"]
-			description: ["A Millstone turns wheat into flour, bones into meal and ore into something better. It never gets tired."]
+			description: [
+				"&eBuild a Millstone.&r"
+				""
+				"A Millstone turns wheat into flour, bones into meal and ore into something better. It never gets tired."
+			]
 			id: "117E44F460E389D3"
 			rewards: [
 				{
@@ -154,11 +170,15 @@
 				"6B54A838D6505690"
 				"649B7C1BAE959A27"
 			]
-			description: ["The Mechanical Press flattens ingots into sheets. Put it one block above a Depot or a belt, with a gap between."]
+			description: [
+				"&eBuild a Mechanical Press and press 4 iron sheets.&r"
+				""
+				"The Mechanical Press flattens ingots into sheets. Put it one block above a Depot or a belt, with a gap between."
+			]
 			id: "64CDA87BD5DE0CBD"
 			rewards: [
 				{
-					count: 16
+					count: 8
 					id: "2CB5018775B50EAC"
 					item: "minecraft:iron_ingot"
 					type: "item"
@@ -193,7 +213,11 @@
 		}
 		{
 			dependencies: ["64CDA87BD5DE0CBD"]
-			description: ["Kelp dries into the rubber of the end times. If you have no kelp, infuse a Slimeball with Bio Fuel in a Metallurgic Infuser. Belts carry items, animals and you."]
+			description: [
+				"&eMake 2 belts and 2 funnels.&r"
+				""
+				"Kelp dries into the rubber of the end times. If you have no kelp, infuse a Slimeball with Bio Fuel in a Metallurgic Infuser. Belts carry items, animals and you."
+			]
 			id: "2A210070458262F9"
 			rewards: [
 				{
@@ -228,7 +252,11 @@
 		}
 		{
 			dependencies: ["2A210070458262F9"]
-			description: ["A Mechanical Mixer over a Basin mixes metals and makes Andesite Alloy for half the price."]
+			description: [
+				"&eBuild a Mechanical Mixer and a Basin.&r"
+				""
+				"A Mechanical Mixer over a Basin mixes metals and makes Andesite Alloy for half the price."
+			]
 			id: "4C0BCEC3EB137EEE"
 			rewards: [
 				{
@@ -267,7 +295,11 @@
 		}
 		{
 			dependencies: ["2A210070458262F9"]
-			description: ["Mechanical Drills and Saws on a moving contraption clear tunnels and forests while you stay inside where it is safe."]
+			description: [
+				"&eMake 2 Mechanical Drills, a Mechanical Saw and a Mechanical Bearing.&r"
+				""
+				"Mechanical Drills and Saws on a moving contraption clear tunnels and forests while you stay inside where it is safe."
+			]
 			id: "747A41DB6522800B"
 			rewards: [
 				{
@@ -308,7 +340,11 @@
 				"4C0BCEC3EB137EEE"
 				"5F9FD9D630F62045"
 			]
-			description: ["Right-click a Blaze in the Otherside with an Empty Blaze Burner. It seems happier in there. Most things do."]
+			description: [
+				"&eCatch a Blaze in an Empty Blaze Burner.&r"
+				""
+				"Right-click a Blaze in the Otherside with an Empty Blaze Burner. It seems happier in there. Most things do."
+			]
 			id: "266A3CD88C50F1DB"
 			rewards: [
 				{
@@ -334,7 +370,11 @@
 		}
 		{
 			dependencies: ["266A3CD88C50F1DB"]
-			description: ["Copper and zinc in a heated basin. Brass machines can count, filter and choose."]
+			description: [
+				"&eMake 16 brass ingots and 4 Brass Casings.&r"
+				""
+				"Copper and zinc in a heated basin. Brass machines can count, filter and choose."
+			]
 			id: "153A17733BFBE203"
 			rewards: [
 				{
@@ -369,7 +409,11 @@
 		}
 		{
 			dependencies: ["747A41DB6522800B"]
-			description: ["An Encased Fan blowing through water washes things. Through fire it smokes them, and through lava it smelts them."]
+			description: [
+				"&eBuild 2 Encased Fans.&r"
+				""
+				"An Encased Fan blowing through water washes things. Through fire it smokes them, and through lava it smelts them."
+			]
 			id: "2B375B2C91E28035"
 			rewards: [
 				{
@@ -396,7 +440,11 @@
 		}
 		{
 			dependencies: ["153A17733BFBE203"]
-			description: ["A Precision Mechanism is built on a belt, in five passes, by machines you built yourself. It fails sometimes. So did everybody else."]
+			description: [
+				"&eMake a Precision Mechanism with 2 Deployers.&r"
+				""
+				"A Precision Mechanism is built on a belt, in five passes, by machines you built yourself. It fails sometimes. So did everybody else."
+			]
 			id: "6B20AD6AEAA270AD"
 			rewards: [
 				{
@@ -436,7 +484,11 @@
 		}
 		{
 			dependencies: ["6B20AD6AEAA270AD"]
-			description: ["The Mechanical Arm picks things up and puts them where you tell it to. It is the best company some people have had in years."]
+			description: [
+				"&eBuild a Mechanical Arm.&r"
+				""
+				"The Mechanical Arm picks things up and puts them where you tell it to. It is the best company some people have had in years."
+			]
 			id: "681ED4719611CD41"
 			rewards: [
 				{

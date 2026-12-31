@@ -6,12 +6,14 @@
 	hide_quest_details_until_startable: true
 	icon: "aether:aether_grass_block"
 	id: "1840DFE08A79555A"
-	order_index: 15
+	order_index: 17
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["5F9FD9D630F62045"]
 			description: [
+				"&eBuild a Glowstone portal and enter the Aether.&r"
+				""
 				"Build a portal frame out of Glowstone and pour a bucket of water into it. Crush Glowing Roots or Glowing Flowers from the Otherside in a Mekanism Crusher to get the Glowstone Dust."
 				""
 				"The Aether is above the fog. Your dose falls while you are up there."
@@ -45,7 +47,11 @@
 		}
 		{
 			dependencies: ["7ED03B8D3506D455"]
-			description: ["Skyroot, then Holystone. Everything you learned on the first day still works up here, but do not dig straight down. There is no down."]
+			description: [
+				"&eCut 16 Skyroot Logs and make a Holystone Pickaxe.&r"
+				""
+				"Skyroot, then Holystone. Everything you learned on the first day still works up here, but do not dig straight down. There is no down."
+			]
 			id: "2843B0A235282E2F"
 			rewards: [
 				{
@@ -78,8 +84,12 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["46CDABF18A89C54F"]
-			description: ["Ambrosium is fuel and medicine. Eat the shards to heal, or use them to run an Altar."]
+			dependencies: ["2843B0A235282E2F"]
+			description: [
+				"&eCollect 16 Ambrosium Shards and build an Altar.&r"
+				""
+				"Ambrosium is fuel and medicine. Eat the shards to heal, or use them to run an Altar."
+			]
 			id: "603A5A071AB502F7"
 			rewards: [
 				{
@@ -113,7 +123,11 @@
 		}
 		{
 			dependencies: ["603A5A071AB502F7"]
-			description: ["Zanite tools get faster the closer they are to breaking."]
+			description: [
+				"&eMine 8 Zanite and make a Zanite Pickaxe.&r"
+				""
+				"Zanite tools get faster the closer they are to breaking."
+			]
 			id: "2BBBA1D3FEE39C02"
 			rewards: [
 				{
@@ -147,7 +161,11 @@
 		}
 		{
 			dependencies: ["2BBBA1D3FEE39C02"]
-			description: ["Gravitite falls upwards when you mine it, so mine it from below something solid. An Altar enchants it."]
+			description: [
+				"&eMake 4 Enchanted Gravitite.&r"
+				""
+				"Gravitite falls upwards when you mine it, so mine it from below something solid. An Altar enchants it."
+			]
 			id: "7FBB12D345459CFB"
 			rewards: [
 				{
@@ -174,7 +192,11 @@
 		}
 		{
 			dependencies: ["2BBBA1D3FEE39C02"]
-			description: ["In the Bronze Dungeon a block of stone wakes up and starts moving. It only fears pickaxes."]
+			description: [
+				"&eBeat the Slider and take the Bronze Key.&r"
+				""
+				"In the Bronze Dungeon a block of stone wakes up and starts moving. It only fears pickaxes."
+			]
 			icon: "aether:bronze_dungeon_key"
 			id: "1E1EB6F978725A68"
 			rewards: [
@@ -203,12 +225,16 @@
 		}
 		{
 			dependencies: ["1E1EB6F978725A68"]
-			description: ["Win ten Victory Medals from her Valkyries before she will even talk to you. Then she will hit you with lightning."]
+			description: [
+				"&eWin 10 Victory Medals and take the Silver Key.&r"
+				""
+				"Win ten Victory Medals from her Valkyries before she will even talk to you. Then she will hit you with lightning."
+			]
 			icon: "aether:silver_dungeon_key"
 			id: "698A6B2F04639F11"
 			rewards: [
 				{
-					count: 8
+					count: 4
 					id: "75EB987CA03884F5"
 					item: "minecraft:diamond"
 					type: "item"
@@ -243,7 +269,11 @@
 				"698A6B2F04639F11"
 				"7FBB12D345459CFB"
 			]
-			description: ["He lives in fire and throws it at you. Hit the ice back at him. When he dies, the sun up here is yours to set."]
+			description: [
+				"&eBeat the Sun Spirit and take the Gold Key.&r"
+				""
+				"He lives in fire and throws it at you. Hit the ice back at him. When he dies, the sun up here is yours to set."
+			]
 			icon: "aether:gold_dungeon_key"
 			id: "27C93D6E243BB6B7"
 			rewards: [
@@ -275,8 +305,12 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["46CDABF18A89C54F"]
-			description: ["Mystical Agriculture only grows up here, where the soil is clean. Kill what lives in the Aether for Inferium Essence and break holystone in a Pulverizer for Prosperity Shards."]
+			dependencies: ["2843B0A235282E2F"]
+			description: [
+				"&eCollect 16 Inferium Essence and 4 Prosperity Shards.&r"
+				""
+				"Mystical Agriculture only grows up here, where the soil is clean. Kill what lives in the Aether for Inferium Essence and break holystone in a Pulverizer for Prosperity Shards."
+			]
 			id: "5DFF81CC5F87C9FD"
 			rewards: [
 				{
@@ -311,7 +345,11 @@
 		}
 		{
 			dependencies: ["5DFF81CC5F87C9FD"]
-			description: ["Inferium Seeds on Aether soil. Down in the wasteland they will not even let you plant them."]
+			description: [
+				"&eMake 4 Inferium Seeds and a Watering Can.&r"
+				""
+				"Inferium Seeds on Aether soil. Down in the wasteland they will not even let you plant them."
+			]
 			id: "332F6B071F92866E"
 			rewards: [
 				{
@@ -345,7 +383,11 @@
 		}
 		{
 			dependencies: ["332F6B071F92866E"]
-			description: ["One Altar with eight Pedestals around it. Put a Prosperity Seed Base in the middle and what you want to grow around it."]
+			description: [
+				"&eBuild an Infusion Altar with 8 Pedestals.&r"
+				""
+				"One Altar with eight Pedestals around it. Put a Prosperity Seed Base in the middle and what you want to grow around it."
+			]
 			id: "52F0F665AEDBC887"
 			rewards: [
 				{
@@ -379,7 +421,11 @@
 		}
 		{
 			dependencies: ["52F0F665AEDBC887"]
-			description: ["Iron that grows on stalks. The miners would have wept."]
+			description: [
+				"&eMake Iron Seeds.&r"
+				""
+				"Iron that grows on stalks. The miners would have wept."
+			]
 			id: "176925830CF2C63C"
 			rewards: [
 				{
@@ -404,13 +450,18 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["6C8D401F04070B5C"]
-			description: ["Inferium, Prudentium, Tertium, Imperium, Supremium. Each one takes four of the one before it."]
+			dependencies: ["176925830CF2C63C"]
+			description: [
+				"&eMake 4 Supremium Essence.&r"
+				""
+				"Inferium, Prudentium, Tertium, Imperium, Supremium. Each one takes four of the one before it."
+			]
 			id: "7FF08A05833E6D56"
 			rewards: [
 				{
+					count: 4
 					id: "3F5371B8EB046B93"
-					item: "minecraft:diamond_block"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
@@ -431,11 +482,15 @@
 		}
 		{
 			dependencies: ["7FF08A05833E6D56"]
-			description: ["Not trees, exactly. Close enough."]
+			description: [
+				"&eMake Diamond Seeds.&r"
+				""
+				"Not trees, exactly. Close enough."
+			]
 			id: "4EAE236F7F8CF78D"
 			rewards: [
 				{
-					count: 16
+					count: 8
 					id: "11AC8F7AA501B7CD"
 					item: "minecraft:diamond"
 					type: "item"

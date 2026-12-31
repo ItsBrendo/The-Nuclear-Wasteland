@@ -6,12 +6,14 @@
 	hide_quest_details_until_startable: true
 	icon: "nuclearcraft:fission_reactor_controller"
 	id: "5B81F3E1DED0CC9D"
-	order_index: 13
+	order_index: 15
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["6E0CE76E882253CA"]
 			description: [
+				"&eCarry a Geiger Counter.&r"
+				""
 				"After everything, you are going to split atoms in your back yard. Fine. Do it properly."
 				""
 				"The NuclearCraft guide book has pictures of a working reactor. Keep it open, keep your suit on and do not stand next to the thing when it runs."
@@ -49,7 +51,11 @@
 		}
 		{
 			dependencies: ["4F32A716BBBE19C3"]
-			description: ["Boron and steel make Ferroboron. Add lithium in an Alloy Smelter and you get Tough Alloy, the only thing you want between you and a reactor."]
+			description: [
+				"&eBuild an Alloy Smelter and make 8 Tough Alloy.&r"
+				""
+				"Boron and steel make Ferroboron. Add lithium in an Alloy Smelter and you get Tough Alloy, the only thing you want between you and a reactor."
+			]
 			id: "3AEB34F0CB64EE77"
 			rewards: [
 				{
@@ -89,7 +95,11 @@
 		}
 		{
 			dependencies: ["4F32A716BBBE19C3"]
-			description: ["Natural uranium is mostly the wrong kind. An Isotope Separator sorts it out, very slowly."]
+			description: [
+				"&eBuild an Isotope Separator.&r"
+				""
+				"Natural uranium is mostly the wrong kind. An Isotope Separator sorts it out, very slowly."
+			]
 			id: "531B7282C799607B"
 			rewards: [
 				{
@@ -115,7 +125,11 @@
 		}
 		{
 			dependencies: ["3AEB34F0CB64EE77"]
-			description: ["Advanced Plating is in almost every reactor part. Make more than you think you need."]
+			description: [
+				"&eMake 8 Advanced Plating.&r"
+				""
+				"Advanced Plating is in almost every reactor part. Make more than you think you need."
+			]
 			id: "4A504E7023AA4D77"
 			rewards: [
 				{
@@ -136,13 +150,17 @@
 				item: { Count: 8, id: "nuclearcraft:plate_advanced" }
 				type: "item"
 			}]
-			title: "Second Skin"
+			title: "Advanced Plating"
 			x: 4.0d
 			y: -1.0d
 		}
 		{
 			dependencies: ["531B7282C799607B"]
-			description: ["LEU-235 is the gentlest fuel you can load. Gentle is a relative word."]
+			description: [
+				"&eMake 2 LEU-235 fuel.&r"
+				""
+				"LEU-235 is the gentlest fuel you can load. Gentle is a relative word."
+			]
 			id: "1232CC147DBE2288"
 			rewards: [
 				{
@@ -169,7 +187,11 @@
 		}
 		{
 			dependencies: ["4A504E7023AA4D77"]
-			description: ["Casing for every edge, and glass or casing for the walls. The box has to be closed on all sides, or nothing happens."]
+			description: [
+				"&eMake 32 Reactor Casing and 16 Reactor Glass.&r"
+				""
+				"Casing for every edge, and glass or casing for the walls. The box has to be closed on all sides, or nothing happens."
+			]
 			id: "2E54F778E58CCB40"
 			rewards: [
 				{
@@ -204,7 +226,11 @@
 		}
 		{
 			dependencies: ["1232CC147DBE2288"]
-			description: ["A Fuel Cell with graphite beside it. Graphite slows the neutrons down, which makes them more dangerous, not less."]
+			description: [
+				"&eMake a Fuel Cell and 8 Graphite Blocks.&r"
+				""
+				"A Fuel Cell with graphite beside it. Graphite slows the neutrons down, which makes them more dangerous, not less."
+			]
 			id: "16038F27F6E4D654"
 			rewards: [
 				{
@@ -238,7 +264,11 @@
 		}
 		{
 			dependencies: ["16038F27F6E4D654"]
-			description: ["If a reactor makes more heat than it loses, it melts, and you will be able to see it from the Moon. Each heat sink has its own rule about what it must touch. Read the tooltip."]
+			description: [
+				"&eMake 4 Water and 2 Redstone Heat Sinks.&r"
+				""
+				"If a reactor makes more heat than it loses, it melts, and you will be able to see it from the Moon. Each heat sink has its own rule about what it must touch. Read the tooltip."
+			]
 			id: "3A789F1305788286"
 			rewards: [
 				{
@@ -273,7 +303,11 @@
 		}
 		{
 			dependencies: ["2E54F778E58CCB40"]
-			description: ["One Controller and at least one Port, built into the wall. Look at the Controller's screen. It tells you what is wrong with your reactor, and it will be right."]
+			description: [
+				"&eMake a Fission Controller and 2 Ports.&r"
+				""
+				"One Controller and at least one Port, built into the wall. Look at the Controller's screen. It tells you what is wrong with your reactor, and it will be right."
+			]
 			id: "65CB034F42E1FAB2"
 			rewards: [
 				{
@@ -310,7 +344,11 @@
 				"3A789F1305788286"
 				"65CB034F42E1FAB2"
 			]
-			description: ["Load the fuel, stand back and give it a redstone signal. When the first fuel is spent, take it out and show it to somebody who will be impressed."]
+			description: [
+				"&eRun the reactor until its fuel is spent.&r"
+				""
+				"Load the fuel, stand back and give it a redstone signal. When the first fuel is spent, take it out and show it to somebody who will be impressed."
+			]
 			id: "5B94FBF0D45C2ECE"
 			rewards: [
 				{
@@ -320,8 +358,9 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "2309CDFA90D925B8"
-					item: "minecraft:netherite_ingot"
+					item: "minecraft:netherite_scrap"
 					type: "item"
 				}
 				{
@@ -343,7 +382,11 @@
 		}
 		{
 			dependencies: ["5B94FBF0D45C2ECE"]
-			description: ["Switch the reactor to boiling mode and send the steam through a turbine. A shaft, blades, coils and a bearing at each end."]
+			description: [
+				"&eBuild a turbine.&r"
+				""
+				"Switch the reactor to boiling mode and send the steam through a turbine. A shaft, blades, coils and a bearing at each end."
+			]
 			id: "7B30B1EF169D2CAD"
 			optional: true
 			rewards: [
@@ -384,7 +427,11 @@
 		}
 		{
 			dependencies: ["5B94FBF0D45C2ECE"]
-			description: ["No moving parts, no fuel to load. A Uranium RTG just sits there being warm for longer than you will be alive."]
+			description: [
+				"&eBuild a Uranium RTG.&r"
+				""
+				"No moving parts, no fuel to load. A Uranium RTG just sits there being warm for longer than you will be alive."
+			]
 			id: "690A2D13B2C4CC9C"
 			optional: true
 			rewards: [

@@ -6,12 +6,16 @@
 	group: "5DAEC0C0868F587B"
 	hide_quest_details_until_startable: true
 	id: "33D26DA95C38E962"
-	order_index: 8
+	order_index: 9
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["706575C9B507FAC2"]
-			description: ["They come from the dark. They don’t stop. It’s time to stop fighting alone. With the Basic Laser Turret, you build the first wall between you and the wasteland."]
+			description: [
+				"&eBuild a Basic Laser Turret.&r"
+				""
+				"They come from the dark and they do not stop. The turret does not sleep, so you can. It needs power and a clear view."
+			]
 			id: "519FC34811BFDB22"
 			rewards: [
 				{
@@ -37,7 +41,12 @@
 			y: -4.0d
 		}
 		{
-			description: ["Keep the creeps at bay—literally. The Electric Fence shocks anything that gets too close. No ammo required, just power."]
+			dependencies: ["2E9E279C5AB267EF"]
+			description: [
+				"&eCraft an Electric Fence.&r"
+				""
+				"It shocks anything that touches it, and that includes you. No ammunition, just power."
+			]
 			id: "706575C9B507FAC2"
 			rewards: [
 				{
@@ -64,16 +73,28 @@
 		}
 		{
 			dependencies: [
-				"3FDB63EB060A2B12"
 				"519FC34811BFDB22"
+				"4DF5E1A5FC1B2622"
+				"66E7EE6728729510"
 			]
-			description: ["You have completed all currently available quests for this chapter. It is recommended you start the \"&oBelow The Silence&r\" chapter next."]
+			description: [
+				"&eStand inside your walls and listen.&r"
+				""
+				"Fence, turrets, light and a roof that closes itself. For the first time in nine hundred days, the noise is on the other side."
+			]
+			icon: "minecraft:iron_door"
 			id: "28949AAE91FB8A23"
 			rewards: [
 				{
-					count: 4
+					count: 2
 					id: "782B6C1CFE8AD6CC"
 					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "594A5AE21EF7011B"
+					item: "kubejs:red_flare"
 					type: "item"
 				}
 				{
@@ -82,16 +103,114 @@
 					xp: 150
 				}
 			]
-			subtitle: "More quests being added each update!"
 			tasks: [{
 				id: "2E3E6A83A630AF8A"
-				title: "Complete Chapter"
+				title: "Nothing got in"
 				type: "checkmark"
 			}]
-			title: "Chapter Complete"
+			title: "Nothing Gets In"
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"20EBC0BFFDAFBB69"
+				"380811863626D77F"
+			]
+			description: [
+				"&ePlace a Lightning Rod and right-click it with an empty hand.&r"
+				""
+				"It hears the storm siren and gives a redstone signal until the rain stops. Wire it to a door, a hatch or a whole roof."
+				""
+				"The block below changes what it listens for. Bone: nightfall. Coal: the black fog. Copper: anything coming down from the sky."
+			]
+			icon: "minecraft:lightning_rod"
+			id: "4DF5E1A5FC1B2622"
+			rewards: [
+				{
+					count: 16
+					id: "43977FAE45DE02CE"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "6A50C18C950FE81B"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [{
+				icon: "minecraft:lightning_rod"
+				id: "2F900EF844BAA196"
+				title: "Ask a rod what it listens for"
+				type: "custom"
+			}]
+			title: "The House Closes Itself"
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["519FC34811BFDB22"]
+			description: [
+				"&eBuild an Advanced Laser Turret.&r"
+				""
+				"More range, more damage, more power. There are two sizes above this one, for the kind of night you hope never comes."
+			]
+			id: "66E7EE6728729510"
+			rewards: [
+				{
+					count: 8
+					id: "1DA9DE0D09E62501"
+					item: "mekanism:alloy_infused"
+					type: "item"
+				}
+				{
+					id: "4ADCE45C0487317C"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "194C797EEC32DB38"
+				item: "mekanism_turrets:advanced_laser_turret"
+				type: "item"
+			}]
+			title: "Bigger Guns"
 			x: -0.5d
 			y: -4.0d
 		}
+		{
+			dependencies: ["66E7EE6728729510"]
+			description: [
+				"&eBuild an Ultimate Laser Turret.&r"
+				""
+				"Nothing gets close enough to knock."
+			]
+			id: "4F3E55136D1AEF59"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "2C345E5E3F0AB8A9"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "16B54185571E895D"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				id: "6BDE31E27A52EEA5"
+				item: "mekanism_turrets:ultimate_laser_turret"
+				type: "item"
+			}]
+			title: "The Kind of Night You Hope Never Comes"
+			x: -0.5d
+			y: -5.5d
+		}
 	]
+	subtitle: ["Let them come."]
 	title: "Perimeter Protocol"
 }

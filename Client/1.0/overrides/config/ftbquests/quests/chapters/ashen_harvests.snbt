@@ -6,11 +6,16 @@
 	group: "5DAEC0C0868F587B"
 	hide_quest_details_until_startable: true
 	id: "228FBB5BD2758611"
-	order_index: 5
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["Amid the decay, life clings on. Scattered across the wasteland; Arid, Shaded and Soggy Gardens break through the ash. Forage what you can—this is where your survival begins."]
+			dependencies: ["416498E98AC350EA"]
+			description: [
+				"&eLook at an Arid, a Shaded and a Soggy Garden.&r"
+				""
+				"Amid the decay, life clings on. Scattered across the wasteland; Arid, Shaded and Soggy Gardens break through the ash. Forage what you can, this is where your survival begins."
+			]
 			id: "7C509E846E597284"
 			rewards: [
 				{
@@ -60,7 +65,11 @@
 		}
 		{
 			dependencies: ["7C509E846E597284"]
-			description: ["With fire comes food. Use a campfire to cook something edible."]
+			description: [
+				"&eCook 4 beef.&r"
+				""
+				"Put the meat on the campfire and wait. There are no cows left, but Mooshrooms are close enough."
+			]
 			id: "46BE23D4EEE11FE6"
 			rewards: [
 				{
@@ -87,7 +96,11 @@
 		}
 		{
 			dependencies: ["68C1819B4F5AAB6B"]
-			description: ["Only the strongest survive. And the strongest eat Vegemite on toast. A nod to a land down under—where even the apocalypse can’t kill flavor."]
+			description: [
+				"&ePut the Vegemite on the toast.&r"
+				""
+				"Only the strongest survive. And the strongest eat Vegemite on toast. A nod to a land down under, where even the apocalypse can't kill flavor."
+			]
 			id: "07C1736385FD3B98"
 			rewards: [
 				{
@@ -113,6 +126,11 @@
 		}
 		{
 			dependencies: ["57513C2BF8C3A56B"]
+			description: [
+				"&eMake Vegemite and toast.&r"
+				""
+				"Yeast extract, salt and stubbornness. Toast is just bread that has seen what you have seen."
+			]
 			id: "68C1819B4F5AAB6B"
 			rewards: [
 				{
@@ -139,12 +157,17 @@
 					type: "item"
 				}
 			]
+			title: "Spread It Thin"
 			x: -3.0d
 			y: -0.5d
 		}
 		{
 			dependencies: ["46BE23D4EEE11FE6"]
-			description: ["With fire and clean water, you can cook more than just meat. Make basic cookware and rediscover real meals."]
+			description: [
+				"&eMake a pot, a saucepan, a cutting board, a juicer and bakeware.&r"
+				""
+				"With fire and clean water, you can cook more than just meat. Make basic cookware and rediscover real meals."
+			]
 			id: "57513C2BF8C3A56B"
 			rewards: [
 				{
@@ -190,62 +213,111 @@
 			x: -5.0d
 			y: -0.5d
 		}
-					{
-						dependencies: ["57513C2BF8C3A56B"]
-						description: ["With cookware and water, it's time to start a proper garden. Gather 16 Glowing Mushrooms. Nothing glows in this soil on its own, but about one in three Mooshrooms drops a few when you kill it. Life sprouts through ash, but a taste test comes with risk."]
-						id: "7BE70C623C8B75A8"
-						rewards: [
-							{
-								count: 2
-								id: "7AE4E14FB65F9AE4"
-								item: "nuclearcraft:radaway"
-								type: "item"
-							}
-							{
-								id: "104D207292987E8B"
-								type: "xp"
-								xp: 50
-							}
-						]
-						tasks: [{
-							count: 16L
-							id: "5B2C98278E4A13BC"
-							item: "nuclearcraft:glowing_mushroom"
-							type: "item"
-						}]
-						title: "Garden of Ash"
-						x: -5.0d
-						y: 1.0d
-					}
-					{
-						dependencies: [
-							"3FDB63EB060A2B12"
-							"7BE70C623C8B75A8"
-						]
-						subtitle: "More quests being added each update!"
-						id: "1C2D3E4F5A6B7C8D"
-						rewards: [
-							{
-								count: 16
-								id: "745ADC3AD8B0C9B4"
-								item: "minecraft:golden_carrot"
-								type: "item"
-							}
-							{
-								id: "7DFA51E69AFD4379"
-								type: "xp"
-								xp: 100
-							}
-						]
-						tasks: [{
-							id: "595A207383E71B5B"
-							title: "Complete Chapter"
-							type: "checkmark"
-						}]
-						title: "Chapter Complete"
-						x: -7.0d
-						y: 1.0d
-					}
+		{
+			dependencies: ["57513C2BF8C3A56B"]
+			description: [
+				"&eCollect 16 Glowing Mushrooms.&r"
+				""
+				"With cookware and water, it's time to start a proper garden. Gather 16 Glowing Mushrooms. Nothing glows in this soil on its own, but about one in three Mooshrooms drops a few when you kill it. Life sprouts through ash, but a taste test comes with risk."
+			]
+			id: "7BE70C623C8B75A8"
+			rewards: [
+				{
+					count: 2
+					id: "7AE4E14FB65F9AE4"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "104D207292987E8B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "5B2C98278E4A13BC"
+				item: "nuclearcraft:glowing_mushroom"
+				type: "item"
+			}]
+			title: "Garden of Ash"
+			x: -5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"07C1736385FD3B98"
+				"7BE70C623C8B75A8"
+			]
+			description: [
+				"&eSit down and finish a meal.&r"
+				""
+				"A full stomach heals you, and good food lasts longer than bread. Cook something different every day and you will notice."
+			]
+			icon: "minecraft:cake"
+			id: "1C2D3E4F5A6B7C8D"
+			rewards: [
+				{
+					count: 16
+					id: "745ADC3AD8B0C9B4"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "7DFA51E69AFD4379"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "595A207383E71B5B"
+				title: "That was good"
+				type: "checkmark"
+			}]
+			title: "Well Fed"
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["57513C2BF8C3A56B"]
+			description: [
+				"&eMake 32 glass and grow 16 wheat.&r"
+				""
+				"Acid kills every crop it touches. A roof of glass keeps the rain out and lets the light in. Bring your own dirt and clean water, and count the days."
+			]
+			id: "7688B195E60784F4"
+			rewards: [
+				{
+					count: 16
+					id: "104701C436C45257"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "34E1DDCA13FBBBAA"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "50C5B9781ED138DE"
+					item: "minecraft:glass"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "2E8F957F1DAEB913"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+			]
+			title: "Under Glass"
+			x: -5.0d
+			y: -2.0d
+		}
 	]
+	subtitle: ["Eat something that did not try to eat you."]
 	title: "Ashen Harvests"
 }

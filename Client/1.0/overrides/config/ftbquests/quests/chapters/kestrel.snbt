@@ -241,7 +241,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["19BCE2E002B7EAEA"]
+			dependencies: ["4F4F1946A96FC420"]
 			description: [
 				"&eFollow the map to the campfire.&r"
 				""

@@ -275,9 +275,18 @@ EntityEvents.death('nuclearcraft:feral_ghoul_boss', event => {
     if (isNear(p, entity)) {
       p.tell(Text.of('§4[Hale]§r "Relieved... of duty. Thank you."'))
       if (!has(p, 'kubejs:personnel_file')) p.give('kubejs:personnel_file')
+      if (!has(p, 'kubejs:guidance_computer')) haleComputer(p)
     }
   })
 })
+
+// Rockets need it, so nobody leaves before the story lets them. Anyone who beat him before
+// the workbench asked for it gets one too (everything.js).
+function haleComputer(player) {
+  player.give('kubejs:guidance_computer')
+  fieldDone(player, 'guidance')
+  player.tell(Text.of('§6The guidance computer of the last rocket. A NASA Workbench needs one.'))
+}
 
 function talkToWren(player, home) {
   const offer = player.persistentData.getInt('tnw_land_offer')
@@ -317,4 +326,19 @@ ServerEvents.recipes(event => {
     R: 'minecraft:redstone',
     Q: 'minecraft:quartz'
   }).id('tnw:field_radio')
+
+  // Without this, somebody who knows the mod could build a rocket and skip the story.
+  event.remove({ id: 'ad_astra:nasa_workbench' })
+  event.shaped('ad_astra:nasa_workbench', [
+    '|G|',
+    'TCT',
+    '#B#'
+  ], {
+    '|': '#ad_astra:iron_rods',
+    G: 'kubejs:guidance_computer',
+    T: 'minecraft:redstone_torch',
+    C: 'minecraft:crafting_table',
+    '#': '#ad_astra:steel_plates',
+    B: '#ad_astra:steel_blocks'
+  }).id('tnw:nasa_workbench')
 })

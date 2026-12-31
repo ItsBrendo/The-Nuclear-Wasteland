@@ -1,0 +1,622 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "field_manual"
+	group: "5DAEC0C0868F587B"
+	hide_quest_details_until_startable: true
+	icon: "minecraft:writable_book"
+	id: "6FF767890DC2CBB6"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["416498E98AC350EA"]
+			description: [
+				"&ePoint at any item and press R to see how it is made, or U to see what it is good for.&r"
+				""
+				"This book uses the same trick: click an item in a quest and its recipe opens. Nobody in the wasteland knows everything. They look it up."
+			]
+			icon: "minecraft:writable_book"
+			id: "708684B269643D84"
+			rewards: [
+				{
+					count: 2
+					id: "1A4C834F97917C29"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "27F9909BFFB90408"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "22A51EBE6856F982"
+				title: "R for recipes, U for uses"
+				type: "checkmark"
+			}]
+			title: "Read the Manual"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"708684B269643D84"
+				"50DBE34EAED999A6"
+			]
+			description: [
+				"&eLive through one acid storm.&r"
+				""
+				"The siren gives you 30 seconds. Get under a roof, or dig in and cover the hole with stone or dirt. Thin salt lets the acid through."
+				""
+				"Without armour the rain kills in about 90 seconds. The first storm comes after about half an hour."
+			]
+			icon: "minecraft:bell"
+			id: "20EBC0BFFDAFBB69"
+			rewards: [
+				{
+					id: "7BD1D7074E954698"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "42B25921FF34E709"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "1EEF5C0EE326213D"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [{
+				icon: "minecraft:bell"
+				id: "2154584B0EEAE21D"
+				title: "Live through an acid storm"
+				type: "custom"
+			}]
+			title: "The Siren"
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["20EBC0BFFDAFBB69"]
+			description: [
+				"&eMake an umbrella.&r"
+				""
+				"Hold it over your head and the acid eats the umbrella instead of you. It lasts about two minutes, which is enough to get home and not enough to be brave."
+			]
+			id: "3FD1D09439B6B7D7"
+			rewards: [
+				{
+					count: 4
+					id: "2FA741E17C8BB630"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "17783DD27A0D14B7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [{
+				id: "278D73796637117F"
+				item: "corrosiverain:umbrella"
+				type: "item"
+			}]
+			title: "Rated for Drizzle"
+			x: 4.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["20EBC0BFFDAFBB69"]
+			description: [
+				"&eMake 64 stone bricks.&r"
+				""
+				"Wood, wool, leaves and sand in the open are eaten a block at a time, and what soaks through drips on your head. Stone, cobblestone, glass, concrete and metal hold."
+				""
+				"Look at your roof after a storm. Then build one that does not care."
+			]
+			id: "5AA14C0614D27E66"
+			rewards: [
+				{
+					count: 16
+					id: "7361218BFA89C440"
+					item: "minecraft:glass"
+					type: "item"
+				}
+				{
+					id: "2D1CB29B279044FB"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [{
+				count: 64L
+				id: "4C4496191736103E"
+				item: "minecraft:stone_bricks"
+				type: "item"
+			}]
+			title: "What the Acid Eats"
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"708684B269643D84"
+				"3F833B840B235364"
+			]
+			description: [
+				"&eLive through a night of black fog.&r"
+				""
+				"It never comes before the fifth night. You see about ten blocks, the map stops showing monsters, and nobody can sleep until it lifts after six minutes."
+				""
+				"Get inside, light it up and stay together. The knocking is not a friend."
+			]
+			icon: "minecraft:black_concrete_powder"
+			id: "62521FB5960F479D"
+			rewards: [
+				{
+					count: 4
+					id: "3B36987DF9B7C507"
+					item: "kubejs:red_flare"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6908CF2CA8C948C9"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "68722E1868B59C3B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				icon: "minecraft:black_concrete_powder"
+				id: "58C1501BB9DC0AB9"
+				title: "Live through the black fog"
+				type: "custom"
+			}]
+			title: "You Will Hear It First"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3F833B840B235364"
+				"62521FB5960F479D"
+			]
+			description: [
+				"&eThrow a red flare.&r"
+				""
+				"It burns for 40 seconds, and every dead thing near it walks to the light instead of to you. Throw it one way and run the other."
+			]
+			icon: "kubejs:red_flare"
+			id: "2F914840FFE5AC6B"
+			rewards: [
+				{
+					count: 8
+					id: "11803536FC8D6854"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+				{
+					id: "6954547C37244118"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [{
+				icon: "kubejs:red_flare"
+				id: "2CF456C5F25AC02E"
+				title: "Throw a red flare"
+				type: "custom"
+			}]
+			title: "Look Over There"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3F833B840B235364"
+				"78881581AD770149"
+			]
+			description: [
+				"&eHold a dog tag.&r"
+				""
+				"When you die, a tag stays behind with your name on it, how you went and how long you lasted. If something killed you, it carries your tag around, and now it has your name."
+				""
+				"Take it back. Hang it in an item frame. Type /lives to read your own list."
+			]
+			id: "259E9D2BE97C65AE"
+			rewards: [
+				{
+					id: "2582ABA64C905C70"
+					item: "minecraft:item_frame"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "28E85E799BD2D378"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "2805F4D429E6334B"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [{
+				id: "4B86502854306ED4"
+				item: "kubejs:dog_tag"
+				type: "item"
+			}]
+			title: "Somebody's Name"
+			x: 2.0d
+			y: -0.2d
+		}
+		{
+			dependencies: [
+				"708684B269643D84"
+				"6C8D401F04070B5C"
+			]
+			description: [
+				"&eOpen a supply drop.&r"
+				""
+				"An army drone still flies its route. The first crate comes down on day three, then less and less often. You hear it, you get the direction, and a column of smoke marks the place."
+				""
+				"It is food and medicine. The dead heard it too, there are more of them every time, and by the next morning it is gone."
+			]
+			icon: "minecraft:barrel"
+			id: "5F35C010453519C1"
+			rewards: [
+				{
+					id: "7718FA4361A1EFC8"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3F1BBA0488055D4B"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+				{
+					id: "1844A9E5E46CC6EE"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				icon: "minecraft:barrel"
+				id: "1E426D13BE0CC5F3"
+				title: "Open a supply drop"
+				type: "custom"
+			}]
+			title: "Smoke on the Horizon"
+			x: 2.0d
+			y: 1.2d
+		}
+		{
+			dependencies: ["5F35C010453519C1"]
+			description: [
+				"&eMark a landing spot with a green flare.&r"
+				""
+				"Throw it under open sky and the next drone drops its crate right there. The powder comes from the toxic green ground, so hold your breath while you dig."
+			]
+			icon: "kubejs:green_flare"
+			id: "274C571CE2856AF1"
+			rewards: [
+				{
+					count: 8
+					id: "6E45F7351B8A9845"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "2A717D74E9B9DB26"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				icon: "kubejs:green_flare"
+				id: "7BCC90E9683256F0"
+				title: "Throw a green flare under open sky"
+				type: "custom"
+			}]
+			title: "Deliver to My Door"
+			x: 4.0d
+			y: 1.7d
+		}
+		{
+			dependencies: [
+				"5F35C010453519C1"
+				"1594DD4F8670B371"
+			]
+			description: [
+				"&eStand at the wreck of a fallen satellite.&r"
+				""
+				"From the second week on, one comes down now and then after dark. It burns across the whole sky and everybody hears it land."
+				""
+				"The crater is hot for three days. Wait, or wear everything you have. Somebody else may not wait."
+			]
+			icon: "minecraft:firework_star"
+			id: "4B79A3F51E98BC6F"
+			rewards: [
+				{
+					count: 2
+					id: "69ACAFB9FA1B2DAE"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "2BB488E9DBF6273D"
+					item: "nuclearcraft:rad_x"
+					type: "item"
+				}
+				{
+					id: "2C2F7A2FDF16DA81"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				icon: "minecraft:firework_star"
+				id: "175E9F81B092EB45"
+				title: "Reach a fallen satellite"
+				type: "custom"
+			}]
+			title: "Falling Star"
+			x: 6.0d
+			y: 0.6d
+		}
+		{
+			dependencies: [
+				"4B79A3F51E98BC6F"
+				"182536F952346220"
+			]
+			description: [
+				"&ePut a Weather Card into your radio.&r"
+				""
+				"Weather satellites have one inside. Right-click with it while you carry a Field Radio, and your forecast gives the next storm to the minute."
+			]
+			icon: "kubejs:weather_card"
+			id: "3AFFDC56FBC0156F"
+			rewards: [
+				{
+					id: "39E5EF8D1C16BB0F"
+					item: "corrosiverain:umbrella"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "11876540C4A3EB22"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "2982AAB01C633A70"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				icon: "kubejs:weather_card"
+				id: "36F92977CA1F7025"
+				title: "Fit a Weather Card"
+				type: "custom"
+			}]
+			title: "It Still Knows the Weather"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["232F2990085A4016"]
+			description: [
+				"&eSneak and right-click with the Field Radio.&r"
+				""
+				"The first station is the forecast: how long until the rain, what the night will be like and when the next drone is due. Ask it before every trip."
+			]
+			icon: "kubejs:field_radio"
+			id: "182536F952346220"
+			rewards: [
+				{
+					count: 4
+					id: "72015ECB0C00476A"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "6E0477B7E1B53B86"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [{
+				icon: "kubejs:field_radio"
+				id: "3E7D3422AB7FC1EF"
+				title: "Listen to the forecast"
+				type: "custom"
+			}]
+			title: "Tune In"
+			x: 2.0d
+			y: 2.8d
+		}
+		{
+			dependencies: ["182536F952346220"]
+			description: [
+				"&eListen to all four stations.&r"
+				""
+				"Keep clicking while the radio is still tuned. Forecast, danger near you, your friends, and dead air. The last one is only old machines talking. Probably."
+			]
+			icon: "kubejs:field_radio"
+			id: "11E9191C0533B22A"
+			rewards: [
+				{
+					count: 8
+					id: "1309DDCB13745C66"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "62FCA0988874F927"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				icon: "kubejs:field_radio"
+				id: "5025900FA2C94F98"
+				title: "Stations heard"
+				type: "custom"
+			}]
+			title: "Four Stations"
+			x: 4.0d
+			y: 3.4d
+		}
+		{
+			dependencies: [
+				"708684B269643D84"
+				"6C8D401F04070B5C"
+			]
+			description: [
+				"&eGo close enough to something hot to hear it.&r"
+				""
+				"The badge on your jacket ticks near radiation, faster the closer you get. Green ground, leaking barrels, a bomb that never went off: listen first, then look."
+			]
+			icon: "nuclearcraft:geiger_counter"
+			id: "454BD292CCAAE872"
+			rewards: [
+				{
+					id: "2DF133D0D009F123"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "1BCE91720DA25CAD"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [{
+				icon: "nuclearcraft:geiger_counter"
+				id: "6F203ABB7340B3F9"
+				title: "Hear your badge tick"
+				type: "custom"
+			}]
+			title: "Your Badge Is Ticking"
+			x: 2.0d
+			y: 4.4d
+		}
+		{
+			dependencies: [
+				"454BD292CCAAE872"
+				"51B68DEBE2C66EF6"
+			]
+			description: [
+				"&eMake Rad-X.&r"
+				""
+				"For five minutes it halves whatever gets through your armour. RadAway cleans up afterwards, Rad-X keeps it from getting that far. Good to have before the silo."
+			]
+			id: "2089D52B0A3BED8B"
+			rewards: [
+				{
+					count: 4
+					id: "3A99E23AB3481818"
+					item: "nuclearcraft:bioplastic"
+					type: "item"
+				}
+				{
+					id: "5ACA12F5F9A60F03"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "141F9173B6D7D0C2"
+				item: "nuclearcraft:rad_x"
+				type: "item"
+			}]
+			title: "Take Before Entering"
+			x: 4.0d
+			y: 4.4d
+		}
+		{
+			dependencies: ["708684B269643D84"]
+			description: [
+				"&eLearn how to share this book.&r"
+				""
+				"Playing with friends? Open your inventory and click the coloured people at the top left to make a party. Quests then count for everybody in it, and each of you gets the rewards."
+				""
+				"On your own? Then nobody eats your bread."
+			]
+			icon: "minecraft:cake"
+			id: "10E4EEEB0A6B2E90"
+			rewards: [
+				{
+					count: 4
+					id: "1CED7F1964D956A7"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "75AB07519976B674"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "6C50D89620E47E3F"
+				title: "Understood"
+				type: "checkmark"
+			}]
+			title: "Two Is a Crowd Here"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["708684B269643D84"]
+			description: [
+				"&eLearn to carry a chest.&r"
+				""
+				"Hold Shift and right-click a chest with both hands empty, and you pick it up with everything in it. You walk slowly, so mind the time of day."
+			]
+			icon: "minecraft:chest"
+			id: "7761FCB4892E4858"
+			rewards: [
+				{
+					count: 2
+					id: "28755566F345F977"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "7E6F1ED6D5F61564"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "4D6B90929F49ABA6"
+				title: "Lift with the legs"
+				type: "checkmark"
+			}]
+			title: "Pick It Up and Go"
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+	subtitle: ["How everything out here works, one page at a time."]
+	title: "Field Manual"
+}

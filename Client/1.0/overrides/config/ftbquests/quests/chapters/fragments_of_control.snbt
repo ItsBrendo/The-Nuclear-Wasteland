@@ -5,12 +5,16 @@
 	group: "609FEB73B7C8FF7F"
 	hide_quest_details_until_startable: true
 	id: "501CF977691839D9"
-	order_index: 12
+	order_index: 14
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["0A3F2A860588CEF5"]
-			description: ["Refined from quartz, silicon is the backbone of every processor. Smelt Certus Quartz Dust or Nether Quartz to create this essential component."]
+			description: [
+				"&eSmelt some silicon.&r"
+				""
+				"Refined from quartz, silicon is the backbone of every processor. Smelt Certus Quartz Dust or Nether Quartz to create this essential component."
+			]
 			id: "5C921F93ECCB0B49"
 			rewards: [
 				{
@@ -36,7 +40,12 @@
 			y: -5.5d
 		}
 		{
-			description: ["Scattered across the surface, nestled in dusty patches and odd formations, lie the remains of strange crystalline growths. These fragments hum faintly with old data—perhaps there’s more to them than meets the eye."]
+			dependencies: ["5169C721247FEA53"]
+			description: [
+				"&eFind a Certus Quartz Crystal and grind some dust.&r"
+				""
+				"The crystals grow in and around meteors that came down before the bombs. Crush one for dust."
+			]
 			id: "0A3F2A860588CEF5"
 			rewards: [
 				{
@@ -69,8 +78,15 @@
 			y: -5.5d
 		}
 		{
-			dependencies: ["49312BFA9BED0D7A"]
-			description: ["These pressed components are used in nearly every advanced machine you'll build. Make a stockpile—you'll need them."]
+			dependencies: [
+				"49312BFA9BED0D7A"
+				"495D35FEE6AA5B66"
+			]
+			description: [
+				"&ePrint all four circuits.&r"
+				""
+				"These pressed components are used in nearly every advanced machine you'll build. Make a stockpile, you'll need them."
+			]
 			id: "4B7B1666A780F698"
 			rewards: [
 				{
@@ -113,8 +129,12 @@
 			y: -5.5d
 		}
 		{
-			dependencies: ["495D35FEE6AA5B66"]
-			description: ["You're entering a new age—no more clunky machinery. The Inscriber is your first step into digital tech. Use it to press logic and silicon into something extraordinary."]
+			dependencies: ["5C921F93ECCB0B49"]
+			description: [
+				"&eBuild an Inscriber.&r"
+				""
+				"You're entering a new age, no more clunky machinery. The Inscriber is your first step into digital tech. Use it to press logic and silicon into something extraordinary."
+			]
 			id: "49312BFA9BED0D7A"
 			rewards: [
 				{
@@ -141,7 +161,11 @@
 		}
 		{
 			dependencies: ["4B7B1666A780F698"]
-			description: ["Combine your printed circuits into full processors. These tiny brains power everything from terminals to quantum bridges."]
+			description: [
+				"&eMake all three processors.&r"
+				""
+				"Combine your printed circuits into full processors. These tiny brains power everything from terminals to quantum bridges."
+			]
 			id: "37D447319D732AEC"
 			rewards: [
 				{
@@ -179,20 +203,24 @@
 			y: -5.5d
 		}
 		{
-			dependencies: ["5C921F93ECCB0B49"]
-			description: ["Scattered across the wasteland, strange meteors lie half-buried in the earth. Their cores hold relics of forgotten tech—presses used to form the circuits of a lost age. Crack them open and retrieve what's inside."]
+			dependencies: ["0A3F2A860588CEF5"]
+			description: [
+				"&eFind a meteor and take all four presses.&r"
+				""
+				"Meteors lie half buried in the ground. In the middle of each is a chest with the presses that made the circuits of the old world. Charge a Meteorite Compass if you cannot find one."
+			]
 			id: "495D35FEE6AA5B66"
 			rewards: [
 				{
-					count: 2
+					count: 4
 					id: "3E4EDA1BA5FDBF22"
-					item: "minecraft:diamond"
+					item: "minecraft:gold_ingot"
 					type: "item"
 				}
 				{
 					count: 8
 					id: "5DE496D1E8D41277"
-					item: "minecraft:gold_ingot"
+					item: "ae2:certus_quartz_crystal"
 					type: "item"
 				}
 				{
@@ -229,11 +257,13 @@
 			y: -5.5d
 		}
 		{
-			dependencies: [
-				"3FDB63EB060A2B12"
-				"37D447319D732AEC"
+			dependencies: ["2F1ED84227B3EB0A"]
+			description: [
+				"&eLook at your screen full of other people's things.&r"
+				""
+				"One terminal, everything you own, and it answers faster than any clerk ever did."
 			]
-			description: ["You have completed all currently available quests for this chapter. It is recommended you start the \"&oPerimeter Protocol&r\" chapter next."]
+			icon: "ae2:terminal"
 			id: "3B84267E95C686F8"
 			rewards: [
 				{
@@ -260,16 +290,236 @@
 					xp: 200
 				}
 			]
-			subtitle: "More quests being added each update!"
 			tasks: [{
 				id: "03B877ABCF098889"
-				title: "Complete Chapter"
+				title: "Everything in one place"
 				type: "checkmark"
 			}]
-			title: "Chapter Complete"
+			title: "In Control"
+			x: 13.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["0A3F2A860588CEF5"]
+			description: [
+				"&eBuild a Charger and make 4 Fluix Crystals.&r"
+				""
+				"Throw a charged Certus Crystal, some redstone and Nether Quartz into water and stand back. Boiled or poisoned, the water does not matter."
+			]
+			id: "7DE990F5FF25526B"
+			rewards: [
+				{
+					count: 8
+					id: "77A69F155742A77E"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "3C393570AD6E44E6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5E3A19184C8B7B57"
+					item: "ae2:charger"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2B9F7E08A6079CE7"
+					item: "ae2:fluix_crystal"
+					type: "item"
+				}
+			]
+			title: "Two Crystals and a Puddle"
+			x: -4.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"37D447319D732AEC"
+				"7DE990F5FF25526B"
+			]
+			description: [
+				"&eBuild an ME Controller and an Energy Acceptor.&r"
+				""
+				"The controller is the heart of the network and the acceptor feeds it from any power you have. Every cable carries eight channels, and every device needs one."
+			]
+			id: "5D26E357C6D0FB0F"
+			rewards: [
+				{
+					count: 4
+					id: "52F6D93F11F0D3F1"
+					item: "ae2:fluix_crystal"
+					type: "item"
+				}
+				{
+					id: "24F7FF015D0B43F3"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "6803A94A4A9B8CCD"
+					item: "ae2:controller"
+					type: "item"
+				}
+				{
+					id: "71E30A6606D7EB31"
+					item: "ae2:energy_acceptor"
+					type: "item"
+				}
+			]
+			title: "The First Network"
 			x: 5.5d
 			y: -5.5d
 		}
+		{
+			dependencies: ["5D26E357C6D0FB0F"]
+			description: [
+				"&eBuild an ME Drive and a 1k Storage Cell.&r"
+				""
+				"Sixty-three kinds of things in one cell, ten cells in one drive. Your chests can go back to being furniture."
+			]
+			id: "275172D8456CBC2A"
+			rewards: [
+				{
+					count: 2
+					id: "1BC0B2E1BE9A15C5"
+					item: "ae2:logic_processor"
+					type: "item"
+				}
+				{
+					id: "3C7EE30A0704C3C8"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "4F18AF0B4CB91504"
+					item: "ae2:drive"
+					type: "item"
+				}
+				{
+					id: "5134755E6AB9F59F"
+					item: "ae2:item_storage_cell_1k"
+					type: "item"
+				}
+			]
+			title: "Everything in a Box"
+			x: 7.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["275172D8456CBC2A"]
+			description: [
+				"&eBuild a Crafting Terminal.&r"
+				""
+				"Type what you want. It is there, or it is not, and for the first time in years you know which."
+			]
+			id: "4A06C9EA81663E0A"
+			rewards: [
+				{
+					count: 2
+					id: "3D49C8A2969F54B5"
+					item: "ae2:calculation_processor"
+					type: "item"
+				}
+				{
+					id: "567F20200E1B4FC7"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "65DEC83938A7E0E0"
+				item: "ae2:crafting_terminal"
+				type: "item"
+			}]
+			title: "Ask and It Appears"
+			x: 9.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4A06C9EA81663E0A"]
+			description: [
+				"&eBuild a Pattern Provider and a Molecular Assembler.&r"
+				""
+				"Teach the network a recipe once and it makes the thing whenever you ask. Somewhere, a factory foreman is very quiet."
+			]
+			id: "2F1ED84227B3EB0A"
+			rewards: [
+				{
+					count: 2
+					id: "6123FCFD780FBEF1"
+					item: "ae2:engineering_processor"
+					type: "item"
+				}
+				{
+					id: "106900E148FCF4E8"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "2848A71C86A38267"
+					item: "ae2:pattern_provider"
+					type: "item"
+				}
+				{
+					id: "5D0C2BE483FE5655"
+					item: "ae2:molecular_assembler"
+					type: "item"
+				}
+			]
+			title: "It Builds Itself"
+			x: 11.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2F1ED84227B3EB0A"]
+			description: [
+				"&eBuild a Wireless Access Point and a Wireless Terminal.&r"
+				""
+				"The whole base in your pocket, as long as you stay close enough to it."
+			]
+			id: "57C1585A89B39148"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "211BAED0A4B434CD"
+					item: "ae2:fluix_crystal"
+					type: "item"
+				}
+				{
+					id: "746640AD851676A5"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "618BF8D1C4D145A1"
+					item: "ae2:wireless_access_point"
+					type: "item"
+				}
+				{
+					id: "5D8877DFCF9B6A55"
+					item: "ae2:wireless_terminal"
+					type: "item"
+				}
+			]
+			title: "From Anywhere Near Home"
+			x: 11.5d
+			y: -4.0d
+		}
 	]
+	subtitle: ["Applied Energistics: everything you own, on one screen."]
 	title: "Fragments of Control"
 }

@@ -6,12 +6,16 @@
 	hide_quest_details_until_startable: true
 	icon: "minecraft:netherite_sword"
 	id: "64126FC41E3BC814"
-	order_index: 7
+	order_index: 8
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["6E05D5D906175E9F"]
-			description: ["The first night is quiet. After that, every night of the first week is worse than the last. Keep a wall behind you and a way out in front."]
+			description: [
+				"&eHide on your second night.&r"
+				""
+				"The first night is quiet. After that, every night of the first week is worse than the last. Keep a wall behind you and a way out in front."
+			]
 			id: "3F833B840B235364"
 			rewards: [
 				{
@@ -51,7 +55,11 @@
 		}
 		{
 			dependencies: ["3F833B840B235364"]
-			description: ["Dig a hole in a wall or in the floor and call it home. A door, a bed and a light. Everything else is decoration."]
+			description: [
+				"&eMake a chest and 16 torches, then sleep through one night.&r"
+				""
+				"Dig a hole in a wall or in the floor and call it home. A door, a bed and a light. Everything else is decoration."
+			]
 			id: "2C68AB7DC5543370"
 			rewards: [
 				{
@@ -102,6 +110,8 @@
 		{
 			dependencies: ["3F833B840B235364"]
 			description: [
+				"&eDie once. It will happen on its own.&r"
+				""
 				"When you die, your body stays where it fell with everything you were carrying. Walk back and right-click it, without holding Shift, to open it and press Transfer Items."
 				""
 				"Press U in the game to see your last deaths and where they happened. Dying does not clear your radiation. You wake up with most of your dose, so keep some RadAway at home."
@@ -112,7 +122,7 @@
 			rewards: [
 				{
 					id: "2CDB7A00DA7C10C6"
-					item: "minecraft:iron_sword"
+					item: "minecraft:stone_sword"
 					type: "item"
 				}
 				{
@@ -140,7 +150,11 @@
 		}
 		{
 			dependencies: ["78881581AD770149"]
-			description: ["Five times. The fog, the fall, the lava, the dragon and the one you will never explain to anybody."]
+			description: [
+				"&eDie five times.&r"
+				""
+				"Five times. The fog, the fall, the lava, the dragon and the one you will never explain to anybody."
+			]
 			icon: "minecraft:totem_of_undying"
 			id: "5457B29A1E7A3B89"
 			optional: true
@@ -151,8 +165,9 @@
 					type: "item"
 				}
 				{
+					count: 8
 					id: "10B4F66FBABCB7C4"
-					item: "minecraft:totem_of_undying"
+					item: "minecraft:bread"
 					type: "item"
 				}
 				{
@@ -174,7 +189,11 @@
 		}
 		{
 			dependencies: ["2C68AB7DC5543370"]
-			description: ["Something has to outlive you. Get two chickens into a pen before the rats get them and give them a reason to stay."]
+			description: [
+				"&eBreed animals twice and keep 8 eggs.&r"
+				""
+				"Something has to outlive you. Get two chickens into a pen before the rats get them and give them a reason to stay."
+			]
 			icon: "minecraft:egg"
 			id: "6EBBA80A4ECC03C5"
 			optional: true
@@ -218,14 +237,24 @@
 		}
 		{
 			dependencies: ["3F833B840B235364"]
-			description: ["They were people. Tell yourself that later. Husks are fast here, so fight on ground you picked."]
+			description: [
+				"&eKill 25 Husks.&r"
+				""
+				"They were people. Tell yourself that later. Husks are fast here, so fight on ground you picked."
+			]
 			icon: "minecraft:rotten_flesh"
 			id: "359B6DEAA720BCAD"
 			rewards: [
 				{
-					count: 8
+					count: 16
 					id: "2E9076BC15FD45C2"
-					item: "minecraft:iron_ingot"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "15655C7B6AE26CB2"
+					item: "minecraft:cooked_beef"
 					type: "item"
 				}
 				{
@@ -245,8 +274,15 @@
 			y: -1.0d
 		}
 		{
-			dependencies: ["359B6DEAA720BCAD"]
-			description: ["A hundred. You have stopped counting out loud."]
+			dependencies: [
+				"359B6DEAA720BCAD"
+				"702E9F11A3CD73E8"
+			]
+			description: [
+				"&eKill 100 Husks.&r"
+				""
+				"A hundred. You have stopped counting out loud."
+			]
 			icon: "minecraft:rotten_flesh"
 			id: "3566050F408251E6"
 			rewards: [
@@ -287,26 +323,35 @@
 			y: -1.0d
 		}
 		{
-			dependencies: ["3566050F408251E6"]
-			description: ["A thousand. The wasteland has learned your name, and it keeps its distance."]
+			dependencies: [
+				"3566050F408251E6"
+				"3FDB63EB060A2B12"
+			]
+			description: [
+				"&eKill 500 Husks.&r"
+				""
+				"Five hundred. The wasteland has learned your name, and it keeps its distance."
+			]
 			icon: "minecraft:rotten_flesh"
 			id: "1D503F9D3758D3B7"
 			optional: true
 			rewards: [
 				{
+					count: 2
 					id: "2F2769B0CF72FC85"
-					item: "minecraft:netherite_ingot"
+					item: "minecraft:netherite_scrap"
 					type: "item"
 				}
 				{
+					count: 4
 					id: "7AFF66C8C82D931C"
-					item: "minecraft:enchanted_golden_apple"
+					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
 					id: "31E58A0ABE6A28A3"
 					type: "xp"
-					xp: 2000
+					xp: 1000
 				}
 			]
 			shape: "gear"
@@ -314,7 +359,7 @@
 				entity: "minecraft:husk"
 				id: "7FF00CE8E8303F6B"
 				type: "kill"
-				value: 1000L
+				value: 500L
 			}]
 			title: "Zombaniac III"
 			x: 6.0d
@@ -322,7 +367,11 @@
 		}
 		{
 			dependencies: ["3F833B840B235364"]
-			description: ["Cave spiders, up on the surface, because of course. Their bite is poison. Carry milk or keep them at arm's length."]
+			description: [
+				"&eKill 25 Cave Spiders.&r"
+				""
+				"Cave spiders, up on the surface, because of course. Their bite is poison. Carry milk or keep them at arm's length."
+			]
 			icon: "minecraft:spider_eye"
 			id: "408433C3805F2707"
 			rewards: [
@@ -349,8 +398,15 @@
 			y: 0.5d
 		}
 		{
-			dependencies: ["408433C3805F2707"]
-			description: ["A hundred. You still check your boots every morning."]
+			dependencies: [
+				"408433C3805F2707"
+				"702E9F11A3CD73E8"
+			]
+			description: [
+				"&eKill 100 Cave Spiders.&r"
+				""
+				"A hundred. You still check your boots every morning."
+			]
 			icon: "minecraft:spider_eye"
 			id: "72118866BBCC8215"
 			rewards: [
@@ -391,26 +447,35 @@
 			y: 0.5d
 		}
 		{
-			dependencies: ["72118866BBCC8215"]
-			description: ["A thousand. There may be none left. There are always some left."]
+			dependencies: [
+				"72118866BBCC8215"
+				"3FDB63EB060A2B12"
+			]
+			description: [
+				"&eKill 500 Cave Spiders.&r"
+				""
+				"Five hundred. There may be none left. There are always some left."
+			]
 			icon: "minecraft:spider_eye"
 			id: "23A366B9A739112A"
 			optional: true
 			rewards: [
 				{
+					count: 2
 					id: "707A09EC929BC0B9"
-					item: "minecraft:netherite_ingot"
+					item: "minecraft:netherite_scrap"
 					type: "item"
 				}
 				{
+					count: 4
 					id: "1308EB7B8DDEE382"
-					item: "minecraft:enchanted_golden_apple"
+					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
 					id: "200CDE561F85EB5A"
 					type: "xp"
-					xp: 2000
+					xp: 1000
 				}
 			]
 			shape: "gear"
@@ -418,7 +483,7 @@
 				entity: "minecraft:cave_spider"
 				id: "3D8D96BF1E9BE27F"
 				type: "kill"
-				value: 1000L
+				value: 500L
 			}]
 			title: "Exterminator III"
 			x: 6.0d
@@ -426,7 +491,11 @@
 		}
 		{
 			dependencies: ["3F833B840B235364"]
-			description: ["Strays shoot arrows that slow you down, and slow is how you die. Close the distance or break the line of sight."]
+			description: [
+				"&eKill 25 Strays.&r"
+				""
+				"Strays shoot arrows that slow you down, and slow is how you die. Close the distance or break the line of sight."
+			]
 			icon: "minecraft:bone"
 			id: "55FDE924AF041E12"
 			rewards: [
@@ -453,8 +522,15 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["55FDE924AF041E12"]
-			description: ["A hundred skeletons. That is a lot of bone meal."]
+			dependencies: [
+				"55FDE924AF041E12"
+				"702E9F11A3CD73E8"
+			]
+			description: [
+				"&eKill 100 Strays.&r"
+				""
+				"A hundred skeletons. That is a lot of bone meal."
+			]
 			icon: "minecraft:bone"
 			id: "2B4C83883DA285E3"
 			rewards: [
@@ -495,26 +571,35 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["2B4C83883DA285E3"]
-			description: ["A thousand. You could build a cathedral out of them. Please do not."]
+			dependencies: [
+				"2B4C83883DA285E3"
+				"3FDB63EB060A2B12"
+			]
+			description: [
+				"&eKill 500 Strays.&r"
+				""
+				"Five hundred. You could build a cathedral out of them. Please do not."
+			]
 			icon: "minecraft:bone"
 			id: "450AB4E07B8AC562"
 			optional: true
 			rewards: [
 				{
+					count: 2
 					id: "50A10BEB0AF6FB57"
-					item: "minecraft:netherite_ingot"
+					item: "minecraft:netherite_scrap"
 					type: "item"
 				}
 				{
+					count: 4
 					id: "3291E9BB441101CD"
-					item: "minecraft:enchanted_golden_apple"
+					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
 					id: "2B2BC939CE5009C6"
 					type: "xp"
-					xp: 2000
+					xp: 1000
 				}
 			]
 			shape: "gear"
@@ -522,7 +607,7 @@
 				entity: "minecraft:stray"
 				id: "611261BA293324B9"
 				type: "kill"
-				value: 1000L
+				value: 500L
 			}]
 			title: "Día de los Muertos III"
 			x: 6.0d
@@ -530,7 +615,11 @@
 		}
 		{
 			dependencies: ["3F833B840B235364"]
-			description: ["Rats eat your food, open your chests and dig through dirt. Build in stone, keep your food off the ground and thin them out."]
+			description: [
+				"&eKill 20 rats.&r"
+				""
+				"Rats eat your food, open your chests and dig through dirt. Build in stone, keep your food off the ground and thin them out."
+			]
 			icon: "rats:cheese"
 			id: "42F820B432517411"
 			rewards: [
@@ -564,12 +653,16 @@
 		}
 		{
 			dependencies: ["42F820B432517411"]
-			description: ["Opalescent Eyes drift over the wasteland after dark, higher than a sword can reach. This is what the bow is for."]
+			description: [
+				"&eShoot down 3 Opalescent Eyes.&r"
+				""
+				"Opalescent Eyes drift over the wasteland after dark, higher than a sword can reach. This is what the bow is for."
+			]
 			icon: "minecraft:ender_eye"
 			id: "46D9BF914CBB182E"
 			rewards: [
 				{
-					count: 4
+					count: 2
 					id: "261B5F8ADA4C704B"
 					item: "minecraft:ender_pearl"
 					type: "item"
@@ -592,11 +685,14 @@
 		}
 		{
 			dependencies: ["46D9BF914CBB182E"]
-			description: ["It looks like every other skeleton until your torches go out. It steals your weapon, too. Kill it and it leaves its hat."]
+			description: [
+				"&eTake the hat off a Forgotten.&r"
+				""
+				"It looks like every other skeleton until your torches go out. It steals your weapon, too. Kill it and it leaves its hat."
+			]
 			id: "1B4765D823226E02"
 			rewards: [
 				{
-					count: 2
 					id: "792E9CD161EECE6E"
 					item: "minecraft:diamond"
 					type: "item"
@@ -627,7 +723,11 @@
 				"359B6DEAA720BCAD"
 				"408433C3805F2707"
 			]
-			description: ["Half pig, half spider, all your fault for coming outside. Spider-Pigs jump, bite and drop pork."]
+			description: [
+				"&eKill a Spider-Pig.&r"
+				""
+				"Half pig, half spider, all your fault for coming outside. Spider-Pigs jump, bite and drop pork."
+			]
 			icon: "minecraft:cooked_porkchop"
 			id: "559AAF546E54535E"
 			rewards: [
@@ -657,19 +757,23 @@
 			dependencies: [
 				"559AAF546E54535E"
 				"55FDE924AF041E12"
+				"702E9F11A3CD73E8"
 			]
-			description: ["A Mutant Skeleton is three metres of bad news with a bow the size of a door. Take cover between volleys, and collect the pieces. They make armour."]
+			description: [
+				"&eKill a Mutant Skeleton and build its chestplate.&r"
+				""
+				"A Mutant Skeleton is three metres of bad news with a bow the size of a door. Take cover between volleys, and collect the pieces. They make armour."
+			]
 			icon: "mutantmonsters:mutant_skeleton_skull"
 			id: "29E69CB1E9B78192"
 			rewards: [
 				{
-					count: 4
+					count: 2
 					id: "2949A14FF2BC8F89"
 					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
-					count: 2
 					id: "2DC3B3F445AFC001"
 					item: "minecraft:golden_apple"
 					type: "item"
@@ -701,20 +805,30 @@
 		}
 		{
 			dependencies: ["29E69CB1E9B78192"]
-			description: ["The Mutant Enderman does not need you to look. It throws the ground at you, screams and makes copies of itself. If you win, its hand is yours to use."]
+			description: [
+				"&eKill a Mutant Enderman.&r"
+				""
+				"The Mutant Enderman does not need you to look. It throws the ground at you, screams and makes copies of itself. If you win, its hand is yours to use."
+			]
 			icon: "mutantmonsters:endersoul_hand"
 			id: "769E345439A94F7B"
 			rewards: [
 				{
-					count: 16
+					count: 8
 					id: "4668C87E81E6D4DB"
 					item: "minecraft:ender_pearl"
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "75A6DC2262627756"
-					item: "minecraft:netherite_scrap"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "76A61A8D2875CD04"
+					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
@@ -746,7 +860,6 @@
 			id: "2FBFAF1F9A1AB2AE"
 			rewards: [
 				{
-					count: 2
 					id: "68E6E587188A198D"
 					item: "minecraft:golden_apple"
 					type: "item"
@@ -785,13 +898,13 @@
 			id: "519E158E35111C5F"
 			rewards: [
 				{
-					count: 4
+					count: 2
 					id: "688225695ABE846D"
 					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "1CAB4B3472D53696"
 					item: "minecraft:golden_apple"
 					type: "item"
@@ -831,17 +944,18 @@
 			rewards: [
 				{
 					id: "12EE9593E73CA62B"
-					item: "minecraft:netherite_ingot"
-					type: "item"
-				}
-				{
-					id: "290B42136FEA0BE9"
 					item: "minecraft:totem_of_undying"
 					type: "item"
 				}
 				{
-					id: "34ABCFCE829F9741"
+					id: "290B42136FEA0BE9"
 					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "34ABCFCE829F9741"
+					item: "minecraft:netherite_scrap"
 					type: "item"
 				}
 				{
@@ -904,7 +1018,11 @@
 		}
 		{
 			dependencies: ["55FDE924AF041E12"]
-			description: ["A Mega Torch stops monsters from spawning in a huge area around it. One in the middle of a base is worth more than a wall."]
+			description: [
+				"&eCraft a Mega Torch.&r"
+				""
+				"A Mega Torch stops monsters from spawning in a huge area around it. One in the middle of a base is worth more than a wall."
+			]
 			id: "56FD31C7E6501E44"
 			rewards: [
 				{
@@ -930,19 +1048,23 @@
 		}
 		{
 			dependencies: ["56FD31C7E6501E44"]
-			description: ["Stop going to them. Mob Fans push, Mob Masher saws cut and an Absorption Hopper picks up what is left. Build it somewhere you cannot smell it."]
+			description: [
+				"&eBuild a mob farm: 2 Mob Fans, 2 Mob Mashers and an Absorption Hopper.&r"
+				""
+				"Stop going to them. Mob Fans push, Mob Masher saws cut and an Absorption Hopper picks up what is left. Build it somewhere you cannot smell it."
+			]
 			id: "71D420753B2E5A93"
 			rewards: [
 				{
-					count: 2
+					count: 16
 					id: "1A3FB199F33B6E9E"
-					item: "minecraft:iron_block"
+					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
-					count: 16
+					count: 8
 					id: "3E03B4818FF86290"
-					item: "minecraft:experience_bottle"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 				{

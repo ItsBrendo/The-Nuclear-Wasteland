@@ -117,6 +117,7 @@ ItemEvents.rightClicked('kubejs:field_radio', event => {
   const old = radioAt[name]
   const station = old && now < old.until && now >= old.until - RADIO_TUNED ? (old.station + 1) % 4 : 0
   radioAt[name] = { station: station, until: now + RADIO_TUNED }
+  fieldDone(player, 'station' + station)
   const title = ['Forecast', 'Danger', 'Friends', 'Dead air'][station]
   const lines = station == 0 ? radioForecast(player, data, day, time) : station == 1 ? radioDanger(player, data) :
     station == 2 ? radioFriends(player) : [RADIO_DEAD_AIR[Math.floor(Math.random() * RADIO_DEAD_AIR.length)]]

@@ -23,6 +23,7 @@ function flareThrow(event, id) {
   for (let i = 0; i < 40 && level.getBlock(x, y - 1, z).blockState.getCollisionShape(level, level.getBlock(x, y - 1, z).pos).isEmpty(); i++) y--
   if (id == 'kubejs:green_flare' && !flareMark(player, level, x, y, z)) return
   if (!player.creative) item.shrink(1)
+  fieldDone(player, id == 'kubejs:red_flare' ? 'red' : 'green')
   player.swing()
   server.runCommandSilent('execute as ' + player.username + ' at @s run playsound minecraft:entity.snowball.throw player @a ~ ~ ~ 1 0.6')
   flares.push({ x: x, y: y, z: z, dimension: String(level.dimension), left: FLARE_BURNS, kind: FLARE_KINDS[id], red: id == 'kubejs:red_flare' })

@@ -68,5 +68,6 @@ BlockEvents.rightClicked('minecraft:lightning_rod', event => {
   const { player, block, level } = event
   if (String(event.hand) != 'MAIN_HAND' || !player.mainHandItem.isEmpty() || String(level.dimension) != 'minecraft:overworld') return
   player.setStatusMessage(Text.of('§6This rod listens for ' + ROD_NAMES[rodKind(level, block.pos, block.blockState)] + '.'))
+  fieldDone(player, 'rod')
   player.swing()
 })

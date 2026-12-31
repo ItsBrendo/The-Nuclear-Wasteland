@@ -6,12 +6,14 @@
 	hide_quest_details_until_startable: true
 	icon: "iceandfire:dragonbone"
 	id: "3332D2091AAEC4BD"
-	order_index: 16
+	order_index: 18
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["0439393F8054830A"]
 			description: [
+				"&eFind 2 Fire Lilies.&r"
+				""
 				"Fire Lilies grow where something very hot has slept. Black stone, piles of gold and no birds for a kilometre are worse signs."
 				""
 				"Dragons nest far from where you started. Look at least a thousand blocks out."
@@ -21,11 +23,6 @@
 				{
 					id: "7A087BC806E32A8F"
 					item: "minecraft:bucket"
-					type: "item"
-				}
-				{
-					id: "731A0202497558C8"
-					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
@@ -48,7 +45,11 @@
 		}
 		{
 			dependencies: ["1DC6ECA2C030A430"]
-			description: ["Dragons do not care about iron. Silver is what the old stories used, and the ground here is full of it."]
+			description: [
+				"&eSmelt 16 silver.&r"
+				""
+				"Dragons do not care about iron. Silver is what the old stories used, and the ground here is full of it."
+			]
 			id: "54F86203CABC1BD5"
 			rewards: [
 				{
@@ -75,7 +76,11 @@
 		}
 		{
 			dependencies: ["54F86203CABC1BD5"]
-			description: ["Netherite if you have it, diamond if you do not, and a bow either way. Brew Fire Resistance. A sleeping dragon is a gift, and you only get to open it once."]
+			description: [
+				"&ePack 8 golden apples, a bow and a Brewing Stand.&r"
+				""
+				"Netherite if you have it, diamond if you do not, and a bow either way. Brew Fire Resistance. A sleeping dragon is a gift, and you only get to open it once."
+			]
 			id: "1D12458E926ABE08"
 			rewards: [
 				{
@@ -120,7 +125,11 @@
 		}
 		{
 			dependencies: ["1D12458E926ABE08"]
-			description: ["Kill a Fire Dragon. Young ones are only terrible. Old ones have five hundred health and no patience."]
+			description: [
+				"&eKill a Fire Dragon.&r"
+				""
+				"Kill a Fire Dragon. Young ones are only terrible. Old ones have five hundred health and no patience."
+			]
 			icon: "iceandfire:dragon_skull_fire"
 			id: "1BEBF33D36B01A3C"
 			rewards: [
@@ -155,7 +164,11 @@
 		}
 		{
 			dependencies: ["1BEBF33D36B01A3C"]
-			description: ["Use an empty hand on the body for bones and scales, and a Glass Bottle for its blood. Be patient. There is a lot of dragon."]
+			description: [
+				"&eTake 8 bones and a bottle of blood from the dragon.&r"
+				""
+				"Use an empty hand on the body for bones and scales, and a Glass Bottle for its blood. Be patient. There is a lot of dragon."
+			]
 			id: "28AA5CABEB863E04"
 			rewards: [
 				{
@@ -189,7 +202,11 @@
 		}
 		{
 			dependencies: ["28AA5CABEB863E04"]
-			description: ["A Dragonbone Sword dipped in the blood of the thing that owned the bone. There is some poetry in that. There is also fire."]
+			description: [
+				"&eMake a Flamed Dragonbone Sword.&r"
+				""
+				"A Dragonbone Sword dipped in the blood of the thing that owned the bone. There is some poetry in that. There is also fire."
+			]
 			id: "7312E29784EA5AD8"
 			rewards: [
 				{
@@ -223,7 +240,11 @@
 		}
 		{
 			dependencies: ["7312E29784EA5AD8"]
-			description: ["Bricks made of scale, a core made of heart and a live dragon to breathe on it. It makes the best steel left in the world."]
+			description: [
+				"&eForge Fire Dragonsteel.&r"
+				""
+				"Bricks made of scale, a core made of heart and a live dragon to breathe on it. It makes the best steel left in the world."
+			]
 			id: "5273813CB4773486"
 			optional: true
 			rewards: [
@@ -253,6 +274,8 @@
 		{
 			dependencies: ["1BEBF33D36B01A3C"]
 			description: [
+				"&eGet a red dragon egg.&r"
+				""
 				"A Fire Dragon sometimes leaves an egg to the one who killed it. More often it leaves a rotten one."
 				""
 				"A red egg can be turned into a blue one with Packed Ice or an amethyst one with Lightning Rods."
@@ -282,7 +305,11 @@
 		}
 		{
 			dependencies: ["6441FA23843AE649"]
-			description: ["Put a red egg on burning Netherrack, stay close and keep the fire lit. It takes a few minutes. You will need Dragon Meal, and you will need a lot of it."]
+			description: [
+				"&eHatch the egg. Make 4 Dragon Meal and a Dragon Horn.&r"
+				""
+				"Put a red egg on burning Netherrack, stay close and keep the fire lit. It takes a few minutes. You will need Dragon Meal, and you will need a lot of it."
+			]
 			id: "4C0270C7B77E58EB"
 			rewards: [
 				{
@@ -316,7 +343,11 @@
 		}
 		{
 			dependencies: ["4C0270C7B77E58EB"]
-			description: ["Feed it, wait and stay alive until it is big enough to carry you. Make it a Dragon Staff so it knows when to stay. Then look at the wasteland from its back."]
+			description: [
+				"&eMake a Dragon Staff and fly your dragon.&r"
+				""
+				"Feed it, wait and stay alive until it is big enough to carry you. Make it a Dragon Staff so it knows when to stay. Then look at the wasteland from its back."
+			]
 			icon: "minecraft:saddle"
 			id: "5D5557C07BB2DFA9"
 			rewards: [

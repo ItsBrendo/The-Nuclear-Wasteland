@@ -6,12 +6,14 @@
 	hide_quest_details_until_startable: true
 	icon: "nuclearcraft:hazmat_mask"
 	id: "76187899378B211D"
-	order_index: 6
+	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["702E9F11A3CD73E8"]
 			description: [
+				"&eRead this before you go outside again.&r"
+				""
 				"The fog is only the part you can see. Every minute on the surface adds to your radiation dose, and nothing in your pack will tell you. Weakness and hunger come first, after most of an hour. Stay out for a few hours without treatment and the dose will kill you."
 				""
 				"Raw meat, golden food and Vegemite on Toast each take a little off. RadAway takes off half of a lethal dose. Leaving the Overworld stops the dose rising."
@@ -46,7 +48,11 @@
 		}
 		{
 			dependencies: ["1594DD4F8670B371"]
-			description: ["Lead stops what lungs and leather cannot. Press iron, graphite and lead into Light Shielding. A full suit needs sixteen."]
+			description: [
+				"&ePress 16 Light Shielding.&r"
+				""
+				"Lead stops what lungs and leather cannot. Press iron, graphite and lead into Light Shielding. A full suit needs sixteen."
+			]
 			id: "51D2A7BA57AF4973"
 			rewards: [
 				{
@@ -73,7 +79,11 @@
 		}
 		{
 			dependencies: ["1594DD4F8670B371"]
-			description: ["Old factories made plastic by the tonne. You only need enough for one suit. Build a Manufactory and give it power."]
+			description: [
+				"&eBuild a Manufactory and give it power.&r"
+				""
+				"Old factories made plastic by the tonne. You only need enough for one suit."
+			]
 			id: "123EF131105BA524"
 			rewards: [
 				{
@@ -99,7 +109,11 @@
 		}
 		{
 			dependencies: ["123EF131105BA524"]
-			description: ["Sugar Cane goes in, Bioplastic comes out. Break Desert Grass and Dead Grass if you still need cane to plant."]
+			description: [
+				"&eMake 8 Bioplastic from sugar cane.&r"
+				""
+				"Sugar Cane goes in, Bioplastic comes out. Break Desert Grass and Dead Grass if you still need cane to plant."
+			]
 			id: "4BFE7E7883ABE8D5"
 			rewards: [
 				{
@@ -126,7 +140,11 @@
 		}
 		{
 			dependencies: ["4BFE7E7883ABE8D5"]
-			description: ["You cannot fight what you cannot measure. Spider Pigs carry raw porkchops at night. Grind one into Gelatin in the Manufactory, then build a Dosimeter and watch the number climb."]
+			description: [
+				"&eBuild a Dosimeter.&r"
+				""
+				"You cannot fight what you cannot measure. Spider Pigs carry raw porkchops at night. Grind one into Gelatin in the Manufactory, then build a Dosimeter and watch the number climb."
+			]
 			id: "16B2D43A7AC1D748"
 			rewards: [
 				{
@@ -155,11 +173,14 @@
 				"51D2A7BA57AF4973"
 				"4BFE7E7883ABE8D5"
 			]
-			description: ["Leather, wool, plastic and lead. It is hot, heavy and ugly, and it keeps out about 70% of the radiation. Wear all four pieces."]
+			description: [
+				"&eMake the whole hazmat suit and wear it.&r"
+				""
+				"Leather, wool, plastic and lead. It is hot, heavy and ugly, and it keeps out about 70% of the radiation. Wear all four pieces."
+			]
 			id: "21C7443421E3B67C"
 			rewards: [
 				{
-					count: 2
 					id: "16412728D3D7C704"
 					item: "nuclearcraft:radaway"
 					type: "item"
@@ -198,7 +219,11 @@
 		}
 		{
 			dependencies: ["4BFE7E7883ABE8D5"]
-			description: ["The suit slows the dose. RadAway removes it. Glowing Mushrooms, which Mooshrooms drop, and ethanol make the fluid in a Fluid Enricher, then a Fluid Infuser puts it into Bioplastic."]
+			description: [
+				"&eMake 4 RadAway of your own.&r"
+				""
+				"The suit slows the dose. RadAway removes it. Glowing Mushrooms, which Mooshrooms drop, and ethanol make the fluid in a Fluid Enricher, then a Fluid Infuser puts it into Bioplastic."
+			]
 			id: "51B68DEBE2C66EF6"
 			rewards: [
 				{
@@ -225,7 +250,11 @@
 		}
 		{
 			dependencies: ["21C7443421E3B67C"]
-			description: ["The last suit you will need on this planet. A full HEV Suit blocks the radiation and slowly cleans out the dose you already carry. Charge it, and falls and fire stop mattering too."]
+			description: [
+				"&eBuild the HEV Suit.&r"
+				""
+				"The last suit you will need on this planet. A full HEV Suit blocks the radiation and slowly cleans out the dose you already carry. Charge it, and falls and fire stop mattering too."
+			]
 			id: "6EBE9B4F6452344F"
 			optional: true
 			rewards: [
@@ -272,7 +301,12 @@
 				"21C7443421E3B67C"
 				"51B68DEBE2C66EF6"
 			]
-			description: ["You have completed all currently available quests for this chapter. It is recommended you start the \"&oFragments Of Control&r\" chapter next."]
+			description: [
+				"&eClose the medicine cabinet.&r"
+				""
+				"The suit slows the dose, RadAway takes it off and the dosimeter tells you the truth. You know more about this than the people who dropped the bombs did."
+			]
+			icon: "nuclearcraft:radaway"
 			id: "6E0CE76E882253CA"
 			rewards: [
 				{
@@ -289,13 +323,14 @@
 			]
 			tasks: [{
 				id: "5409D18456A37775"
-				title: "Complete Chapter"
+				title: "I know what kills me"
 				type: "checkmark"
 			}]
-			title: "Chapter Complete"
+			title: "Half as Dangerous"
 			x: 1.5d
 			y: -4.0d
 		}
 	]
+	subtitle: ["You cannot see it. It can see you."]
 	title: "Half-Life"
 }

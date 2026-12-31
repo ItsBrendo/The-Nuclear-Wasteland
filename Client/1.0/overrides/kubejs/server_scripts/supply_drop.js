@@ -213,6 +213,7 @@ ServerEvents.tick(event => {
   // The loot table leaves the crate when somebody opens or breaks it.
   if (crate.id == DROP_CRATE && crate.entityData && crate.entityData.contains('LootTable')) return
   drop.putBoolean('lying', false)
+  near.forEach(player => { if (dropDist(player, x, y, z) < 100) fieldDone(player, 'drop') })
   let first = near[0]
   near.forEach(player => { if (dropDist(player, x, y, z) < dropDist(first, x, y, z)) first = player })
   if (server.playerCount > 1) dropTell(server, '§e' + first.username + '§r got to the supply drop first.')
