@@ -397,6 +397,109 @@
 			x: 14.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["24E3BE8A6272DA8F"]
+			description: [
+				"&eSay yes to Wren and plant the seed tin.&r"
+				""
+				"Open sky, on Earth. The answer can also be no, and you can ask again."
+			]
+			icon: "kubejs:seed_tin"
+			id: "2C94B7E1D3508AF6"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "4F1A93D7C62E80B5"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7B30E8C5194FA2D6"
+					item: "pamhc2foodcore:freshwateritem"
+					type: "item"
+				}
+				{
+					id: "1E85C0F6A7D32B94"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "3A61D0C2B75E4F18"
+				title: "Plant it"
+				type: "custom"
+			}]
+			title: "The Land There Once Was"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C94B7E1D3508AF6"]
+			description: [
+				"&eFeed it until the green is 20 blocks wide each way.&r"
+				""
+				"Right-click it with bone meal and fresh water. The dead will come for it, three nights in all."
+			]
+			icon: "minecraft:grass_block"
+			id: "48D1F60A9E37B2C5"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "0D6CB4972FE8153A"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "59A2E71DC8F0436B"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [{
+				id: "5D27F3A94C80E6B1"
+				title: "Blocks of green"
+				type: "custom"
+			}]
+			title: "First Green"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["48D1F60A9E37B2C5"]
+			description: [
+				"&eLet it finish, then sleep one night.&r"
+				""
+				"Somebody is packing a bag."
+			]
+			icon: "minecraft:campfire"
+			id: "73EC058BD1A6F942"
+			optional: true
+			rewards: [
+				{
+					id: "26F9D3A01B74CE58"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					id: "3D5B07E2F49C81A6"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "61B8E4075FD2C39A"
+				title: "Wren is home"
+				type: "custom"
+			}]
+			title: "Home"
+			x: 20.0d
+			y: 0.0d
+		}
 	]
 	subtitle: ["Act Three"]
 	title: "Wren"

@@ -67,7 +67,7 @@ PlayerEvents.tick(event => {
   const time = level.dayTime()
   const pos = player.blockPosition()
   if (player.isInWater()) hint(player, 'water')
-  if (level.isRainingAt(pos.above())) hint(player, 'rain')
+  if (level.isRainingAt(pos.above()) && landHere(player) === null) hint(player, 'rain')
   if (!level.canSeeSky(pos)) {
     if (player.y < 62) hint(player, 'dig')
     // The crowds only spawn below this height.
