@@ -174,7 +174,7 @@ def last_face():
     for z in (-2, -1):
         b.set(7, 1, z, "cobbled_deepslate")
     b.set(7, 1, 1, "gravel")
-    b.sign(7, 2, 0, "west", "", "STOP DIGGING", "it digs back", "", wood="dark_oak", color="white")
+    b.sign(7, 2, 0, "west", "", "STOP DIGGING", "it digs back", "", wood="dark_oak", color="white", glow=True)
     b.set(8, 2, 0, "deepslate")
     b.set(6, 1, 1, "lantern")
     rails(b, 0, 5)

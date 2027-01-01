@@ -122,9 +122,10 @@ function looseSides(level, x, y, z) {
   return [[1, 0], [-1, 0], [0, 1], [0, -1]].every(s => level.getBlock(x + s[0], y, z + s[1]).blockState.fluidState.isEmpty())
 }
 
-// Returns false where no roof is loose.
+// Returns false where timber holds the roof or none is loose.
 function startCaveIn(player) {
   const level = player.level, server = level.server
+  if (roofHeld(level, Math.floor(player.x), Math.floor(player.y + 1), Math.floor(player.z))) return false
   const cells = findRoof(level, player, byHeight(FALL_SIZE, player.y))
   if (cells.length < 2) return false
   const ids = cells.map(c => String(level.getBlock(c.x, c.y, c.z).id))
@@ -149,6 +150,5 @@ BlockEvents.broken(event => {
   if (tick < (fallNext[id] || 0) || Math.random() >= byHeight(FALL_CHANCE, player.y)) return
   if (player.stats.playTime < FALL_GRACE * 1200) return
   if (level.getBrightness('sky', player.blockPosition().above()) > 0) return
-  if (roofHeld(level, Math.floor(player.x), Math.floor(player.y + 1), Math.floor(player.z))) return
   if (startCaveIn(player)) fallNext[id] = tick + FALL_REST * 20
 })

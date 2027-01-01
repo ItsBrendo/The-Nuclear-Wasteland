@@ -76,7 +76,7 @@ function caveKnocks(player, way) {
   const far = Math.min(way.free, 6) + 0.5
   const x = player.x + way.dx * far, y = player.y + 1, z = player.z + way.dz * far, server = player.server
   for (let i = 0; i < 3; i++) {
-    server.scheduleInTicks(1 + i * 18, () => caveSound(server, 'tnw:cave_pick', x, y, z, 1, 0.6))
+    server.scheduleInTicks(1 + i * 18, () => caveSound(server, 'tnw:cave_pick', x, y, z, 0.5, 0.6))
   }
 }
 
@@ -97,7 +97,7 @@ function copyStep(player, mind, tick) {
     copy.left = 1
   }
   if (tick < copy.hit) return
-  caveSound(player.server, 'tnw:cave_pick', copy.x, copy.y, copy.z, 1.3, 0.95 + Math.random() * 0.1)
+  caveSound(player.server, 'tnw:cave_pick', copy.x, copy.y, copy.z, 0.45, 0.95 + Math.random() * 0.1)
   if (copy.stopping) {
     mind.copy = null
     return
@@ -113,13 +113,7 @@ const CAVE_KINDS = {
   whisper: { from: 75, weight: 10 }, metal: { from: 20, weight: 15 }
 }
 
-function caveHear(player, mind) {
-  const way = caveBehind(player)
-  const kinds = Object.keys(CAVE_KINDS).filter(k => CAVE_KINDS[k].from <= mind.unease && k != mind.last && (k != 'steps' || way.free >= 5))
-  if (kinds.length == 0) return false
-  let pick = Math.random() * kinds.reduce((sum, k) => sum + CAVE_KINDS[k].weight, 0)
-  const kind = kinds.find(k => (pick -= CAVE_KINDS[k].weight) < 0) || kinds[0]
-  mind.last = kind
+function cavePlay(player, kind, way) {
   const at = far => [player.x + way.dx * far, player.y + 1, player.z + way.dz * far]
   const near = at(Math.max(1, Math.min(way.free, 3))), away = at(Math.max(1, Math.min(way.free, 12)))
   switch (kind) {
@@ -129,6 +123,16 @@ function caveHear(player, mind) {
     case 'whisper': caveSound(player.server, 'tnw:fog_whisper', near[0], near[1], near[2], 0.8, 0.9); break
     case 'metal': caveSound(player.server, 'tnw:fog_metal', away[0], away[1], away[2], 2, 0.8); break
   }
+}
+
+function caveHear(player, mind) {
+  const way = caveBehind(player)
+  const kinds = Object.keys(CAVE_KINDS).filter(k => CAVE_KINDS[k].from <= mind.unease && k != mind.last && (k != 'steps' || way.free >= 5))
+  if (kinds.length == 0) return false
+  let pick = Math.random() * kinds.reduce((sum, k) => sum + CAVE_KINDS[k].weight, 0)
+  const kind = kinds.find(k => (pick -= CAVE_KINDS[k].weight) < 0) || kinds[0]
+  mind.last = kind
+  cavePlay(player, kind, way)
   return true
 }
 

@@ -11,14 +11,7 @@ ServerEvents.commandRegistry(event => {
         mind.dug = player.server.tickCount + 100
         startCopy(player, mind, player.server.tickCount)
       } else {
-        const keep = Object.assign({}, CAVE_KINDS)
-        const unease = mind.unease
-        Object.keys(CAVE_KINDS).forEach(k => { if (k != kind) delete CAVE_KINDS[k] })
-        mind.unease = 100
-        mind.last = ''
-        caveHear(player, mind)
-        mind.unease = unease
-        Object.assign(CAVE_KINDS, keep)
+        cavePlay(player, kind, caveBehind(player))
       }
       return 1
     }))
@@ -26,7 +19,7 @@ ServerEvents.commandRegistry(event => {
   event.register(Commands.literal('tnw_cave').requires(source => source.hasPermission(2)).then(sound)
     .then(Commands.literal('fall').executes(context => {
       const ok = startCaveIn(context.source.player)
-      context.source.sendSystemMessage(Text.of(ok ? 'Run.' : 'No loose roof here. Stand in a tunnel in plain rock.'))
+      if (!ok) context.source.sendSystemMessage(Text.of('Nothing falls here. Timber is near, or this is not a tunnel in plain rock.'))
       return ok ? 1 : 0
     }))
     .then(Commands.literal('info').executes(context => {
