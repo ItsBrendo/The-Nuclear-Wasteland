@@ -18,8 +18,16 @@ const SIGHT_DAYS = [
 ]
 const SIGHT_MOBS = [
   'minecraft:husk', 'minecraft:zombie_villager', 'minecraft:stray', 'monsterplus:glow_skeleton',
-  'minecraft:cave_spider', 'minecraft:spider', 'mutantmonsters:spider_pig', 'mutantmonsters:mutant_skeleton'
+  'minecraft:cave_spider', 'minecraft:spider'
 ]
+// Only add monsters that attack players on sight anyway. Spider pigs are calm until somebody
+// hits them, and can be tamed. The first version of this file made them hunt players, and gave
+// mutant skeletons more than their own 48 blocks. These are the normal ranges, to put back any
+// that are still in a world, and how many player goals of priority 1 they have by themselves.
+const SIGHT_UNDO = {
+  'mutantmonsters:spider_pig': { blocks: 16, goals: 0 },
+  'mutantmonsters:mutant_skeleton': { blocks: 48, goals: 1 }
+}
 // Below this height a player counts as underground.
 const SIGHT_SURFACE = 60
 
@@ -61,10 +69,33 @@ function noticesSafely(mob, player) {
   }
 }
 
+function undoSight(mob) {
+  const normal = SIGHT_UNDO[String(mob.type)]
+  if (!normal || mob.getAttribute(SightRange).getBaseValue() <= normal.blocks) return
+  mob.getAttribute(SightRange).setBaseValue(normal.blocks)
+  const extra = []
+  mob.targetSelector.getAvailableGoals().forEach(goal => {
+    if (goal.getPriority() == 1 && goal.getGoal() instanceof SightGoal) extra.push(goal.getGoal())
+  })
+  // The one from this file was added last.
+  extra.slice(normal.goals).forEach(goal => mob.targetSelector.removeGoal(goal))
+  mob.setTarget(null)
+  if (mob.stopBeingAngry) mob.stopBeingAngry()
+}
+
+// Once after every start or /reload, for the ones that are already there.
+const sightUndone = { done: false }
+ServerEvents.tick(event => {
+  if (sightUndone.done) return
+  sightUndone.done = true
+  event.server.overworld().getEntities().forEach(entity => undoSight(entity))
+})
+
 // The game fixes how far a monster looks when it is made, so a longer range alone does
 // nothing. It gets a second pair of eyes instead. Monsters loaded from disk come by here too.
 EntityEvents.spawned(event => {
   const { entity, level } = event
+  undoSight(entity)
   if (SIGHT_MOBS.indexOf(String(entity.type)) < 0 || String(level.dimension) != 'minecraft:overworld') return
   const sight = sightToday(level)
   const range = entity.getAttribute(SightRange)
