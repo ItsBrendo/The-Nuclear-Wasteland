@@ -20,7 +20,7 @@ Minecraft 1.20.1, Forge 47.4.1. Mod files are not stored here. The CurseForge ap
 - `overrides/kubejs/server_scripts/tnw_debug.js`: `/tnwdebug`, a log for test servers. Delete it before the release.
 - `overrides/kubejs/server_scripts/storm_siren.js`: when acid storms come (every 35 to 50 minutes of play, counted in the world), and the siren 30 seconds before each one. Weather Settings no longer starts storms.
 - `overrides/kubejs/server_scripts/black_fog.js` and `startup_scripts/black_fog.js`: the black fog night. The first can come on night 5, then about one night in six.
-- `overrides/kubejs/server_scripts/boats.js`: the poisoned water eats wooden boats after 90 seconds with a player on board (`BOAT_SECONDS`). The Scrap Raft lasts: it is the vanilla bamboo raft with a new recipe, name and textures (`assets/minecraft`).
+- `overrides/kubejs/server_scripts/boats.js`: the poisoned water eats wooden boats after 5 seconds with a player on board (`BOAT_SECONDS`). The Scrap Raft lasts: it is the vanilla bamboo raft with a new recipe, name and textures (`assets/minecraft`).
 - `overrides/kubejs/server_scripts/hotspots.js` and `client_scripts/hotspots.js`: radiation hotspots (toxic green ground, the silo, the cooling tower, leaking barrels, the unexploded bomb and the middle of an Ancient City). The list at the top sets how hot each one is. To take the feature out, delete both files.
 - `tools/make-sounds.py` makes the siren and fog sounds (needs numpy, scipy and ffmpeg).
 - `overrides/kubejs/data/tnw/`: the ruins, plus the five story places with their loot and maps. `tools/build-story-places.py` makes the story places (needs `pip install nbtlib`).

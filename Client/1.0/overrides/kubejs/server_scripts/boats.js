@@ -1,14 +1,14 @@
 // The poisoned water of the Overworld eats wooden boats: each one carries a player for BOAT_SECONDS
-// and then falls apart. Asked for by Brendan, 2027-01-01.
+// in all, and then falls apart. Only a few seconds, as a deterrent. Asked for by Brendan, 2027-01-01.
 // The Scrap Raft is the way across that lasts. It is the vanilla bamboo raft with another recipe,
 // name and texture (assets/minecraft), so a client without those can still join and use it.
 const BoatClass = Java.loadClass('net.minecraft.world.entity.vehicle.Boat')
 
-const BOAT_SECONDS = 90
+const BOAT_SECONDS = 5
 // Seconds left at which the players on board are told.
-const BOAT_WARN = [45, 20, 10, 5, 4, 3, 2, 1]
+const BOAT_WARN = [4, 3, 2, 1]
 
-HINTS.boat = ['The water eats wood. A wooden boat holds for about ' + BOAT_SECONDS + ' seconds, so pick a short crossing and keep an eye on the shore.',
+HINTS.boat = ['The water eats wood. A wooden boat falls apart after about ' + BOAT_SECONDS + ' seconds. Get back to the shore.',
   'A Scrap Raft does not rot: three iron ingots on top of three barrels.']
 
 function boatIsScrap(boat) {
@@ -44,7 +44,7 @@ PlayerEvents.tick(event => {
     // A chest on board spills what is in it.
     boat.discard()
   } else if (BOAT_WARN.indexOf(left) >= 0) {
-    boatSay(boat, (left > 20 ? '§e' : '§c') + 'The water is eating the boat: ' + left + (left == 1 ? ' second' : ' seconds') + ' left')
+    boatSay(boat, '§c' + 'The water is eating the boat: ' + left + (left == 1 ? ' second' : ' seconds') + ' left')
     boatSound(boat, 'minecraft:block.wood.break', 0.8, 0.6)
   }
 })
@@ -58,7 +58,7 @@ EntityEvents.spawned('minecraft:item', event => {
   if (near.length == 0) return
   const used = near[0].persistentData.getInt('tnw_rot')
   stack.orCreateTag.putInt('tnw_rot', used)
-  stack.orCreateTag.merge({ display: { Lore: ['{"text":"Eaten by the water: about ' + (BOAT_SECONDS - used) + ' seconds left","color":"gray","italic":false}'] } })
+  stack.orCreateTag.merge({ display: { Lore: ['{"text":"Eaten by the water: about ' + Math.max(1, BOAT_SECONDS - used) + (BOAT_SECONDS - used > 1 ? ' seconds' : ' second') + ' left","color":"gray","italic":false}'] } })
 })
 
 EntityEvents.spawned(event => {
