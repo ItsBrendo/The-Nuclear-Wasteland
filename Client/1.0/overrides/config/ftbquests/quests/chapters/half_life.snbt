@@ -87,11 +87,13 @@
 				"&eBuild a Manufactory and give it power.&r"
 				""
 				"Old factories made plastic by the tonne. You only need enough for one suit."
+				""
+				"The plastic is made from &6Sugar Cane&r. Break Desert Grass and Dead Grass to find some, then plant it next to water to grow more."
 			]
 			id: "123EF131105BA524"
 			rewards: [
 				{
-					count: 16
+					count: 4
 					id: "7713B58889FA709E"
 					item: "minecraft:sugar_cane"
 					type: "item"
@@ -116,7 +118,7 @@
 			description: [
 				"&eMake 8 Bioplastic from sugar cane.&r"
 				""
-				"Sugar Cane goes in, Bioplastic comes out. Break Desert Grass and Dead Grass if you still need cane to plant."
+				"Two Sugar Cane make one Bioplastic, so you need 16. Break Desert Grass and Dead Grass if you still need cane to plant."
 			]
 			id: "4BFE7E7883ABE8D5"
 			rewards: [
