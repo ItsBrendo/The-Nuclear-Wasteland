@@ -52,6 +52,10 @@
 				"&ePress 16 Light Shielding.&r"
 				""
 				"Lead stops what lungs and leather cannot. Press iron, graphite and lead into Light Shielding. A full suit needs sixteen."
+				""
+				"&6Graphite&r is not an ore. You make it from coal. Put coal through a Manufactory to get Coal Dust, put the dust through again to get Graphite Dust, then smelt that in a furnace."
+				""
+				"One coal makes one graphite, and a full suit takes 24. You need the Manufactory for the plastic too, so build it first."
 			]
 			id: "51D2A7BA57AF4973"
 			rewards: [
