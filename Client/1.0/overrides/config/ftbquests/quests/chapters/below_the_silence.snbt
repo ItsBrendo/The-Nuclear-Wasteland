@@ -16,6 +16,8 @@
 				""
 				"Ancient Debris hides near the bottom of the world, and there is very little of it. Smelt it to scrap and add gold."
 				""
+				"Somebody also left some scrap in the hidden room of an Ancient City."
+				""
 				"Piglins in the Overcast Columns, a part of the Otherside, sometimes carry a finished ingot."
 			]
 			id: "799ECA59655E3539"
@@ -130,6 +132,8 @@
 				"Deep under the wasteland is a city that nobody built. Throw an Eye of Ender: it flies towards the nearest one."
 				""
 				"Its middle is radioactive and its floor listens. Walk on wool, crouch, and do not wake what lives there until you mean to."
+				""
+				"Under the great frame is a door with no handle, and a room behind it. Somebody died in there with full pockets."
 			]
 			id: "5028AF3BD9751637"
 			rewards: [
