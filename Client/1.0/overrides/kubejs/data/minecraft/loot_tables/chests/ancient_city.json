@@ -1,0 +1,593 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:gold_ingot",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 3,
+        "max": 7
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:experience_bottle",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 3,
+        "max": 8
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:golden_apple",
+     "weight": 4
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:book",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": {
+        "min": 20,
+        "max": 35
+       },
+       "treasure": true
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:echo_shard",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 2,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nuclearcraft:radaway",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "nuclearcraft:rad_x",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:golden_carrot",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 3,
+        "max": 6
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:ender_pearl",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 2,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "mekanism:advanced_control_circuit",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "mekanism:alloy_reinforced",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:emerald",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 2,
+        "max": 5
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "min": 3,
+    "max": 5
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:echo_shard",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:disc_fragment_5",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:potion",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      },
+      {
+       "function": "minecraft:set_potion",
+       "id": "minecraft:strong_regeneration"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:book",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "minecraft:enchant_randomly"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:book",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:enchant_randomly",
+       "enchantments": [
+        "minecraft:swift_sneak"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "quark:ancient_tome",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "quark:tome_enchant"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:sculk",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 4,
+        "max": 10
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:sculk_sensor",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:sculk_catalyst",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:candle",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:amethyst_shard",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 4,
+        "max": 12
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:experience_bottle",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:glow_berries",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 3,
+        "max": 12
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:soul_torch",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 4,
+        "max": 12
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:bone",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 2,
+        "max": 8
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:coal",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 6,
+        "max": 15
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:name_tag",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:saddle",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:lead",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:music_disc_13",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:music_disc_cat",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:music_disc_otherside",
+     "weight": 1
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:empty",
+     "weight": 85
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:enchanted_golden_apple",
+     "weight": 7
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond_leggings",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": {
+        "min": 30,
+        "max": 45
+       },
+       "treasure": true
+      },
+      {
+       "function": "minecraft:set_damage",
+       "damage": {
+        "min": 0.4,
+        "max": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond_boots",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": {
+        "min": 30,
+        "max": 45
+       },
+       "treasure": true
+      },
+      {
+       "function": "minecraft:set_damage",
+       "damage": {
+        "min": 0.4,
+        "max": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond_helmet",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": {
+        "min": 30,
+        "max": 45
+       },
+       "treasure": true
+      },
+      {
+       "function": "minecraft:set_damage",
+       "damage": {
+        "min": 0.4,
+        "max": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond_sword",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": {
+        "min": 30,
+        "max": 45
+       },
+       "treasure": true
+      },
+      {
+       "function": "minecraft:set_damage",
+       "damage": {
+        "min": 0.4,
+        "max": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond_pickaxe",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": {
+        "min": 30,
+        "max": 45
+       },
+       "treasure": true
+      },
+      {
+       "function": "minecraft:set_damage",
+       "damage": {
+        "min": 0.4,
+        "max": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond_hoe",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": {
+        "min": 30,
+        "max": 45
+       },
+       "treasure": true
+      },
+      {
+       "function": "minecraft:set_damage",
+       "damage": {
+        "min": 0.4,
+        "max": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond_horse_armor",
+     "weight": 1
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:empty",
+     "weight": 35
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:ward_armor_trim_smithing_template",
+     "weight": 4
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:silence_armor_trim_smithing_template",
+     "weight": 1
+    }
+   ]
+  }
+ ]
+}
