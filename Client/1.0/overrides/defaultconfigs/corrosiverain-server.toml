@@ -1,0 +1,108 @@
+
+#What acid rain does to players and mobs
+[damage]
+	#Ticks between hits. 20 ticks = 1 second.
+	#Range: 5 ~ 12000
+	playerIntervalTicks = 85
+	#Whether acid rain hurts players.
+	hurtPlayers = true
+	#Damage per hit, before protection. 1.0 = half a heart.
+	#Range: 0.0 ~ 1000.0
+	playerDamage = 1.0
+	#How long a player can stand in the rain before it starts to burn.
+	#Range: 0 ~ 600
+	graceSeconds = 3
+	#If false, acid rain stops hurting players at half a heart.
+	playersCanDie = true
+	#Extra effects given to a player with every hit, as "effect,seconds,level".
+	#Example: ["minecraft:poison,5,1", "minecraft:slowness,3,1"]
+	extraEffects = []
+	#Which mobs acid rain hurts. PEACEFUL includes animals, villagers and other non-monsters.
+	#Mobs in the entity tag corrosiverain:immune are never hurt.
+	#Allowed Values: NONE, PEACEFUL, HOSTILE, ALL
+	mobs = "PEACEFUL"
+	#Damage per hit to mobs.
+	#Range: 0.0 ~ 1000.0
+	mobDamage = 1.0
+	#Ticks between hits to mobs.
+	#Range: 5 ~ 12000
+	mobIntervalTicks = 80
+	#If false, acid rain weakens mobs but leaves them at half a heart, so farms survive.
+	mobsCanDie = false
+
+#What keeps the acid off. Items in the tag corrosiverain:acid_proof_armor and armour with the
+#Acid Ward enchantment block all acid for the part of the body they cover.
+[protection]
+	#Durability of the umbrella. It loses 1 for every hit of acid it blocks. 0 = it never wears out.
+	#Range: 0 ~ 100000
+	umbrellaDurability = 30
+	#Whether holding an umbrella, in either hand, keeps a player dry.
+	umbrellaProtects = true
+	#How well ordinary armour blocks acid, compared with acid-proof armour.
+	#0 = no protection, 1 = as good as acid-proof armour.
+	#Range: 0.0 ~ 1.0
+	ordinaryArmorProtection = 0.5
+	#Durability that each ordinary armour piece loses per hit. Acid-proof armour is not worn down.
+	#Range: 0 ~ 1000
+	armorWear = 1
+	#Share of the damage that each armour slot covers. A total of 1.0 or more makes a full acid-proof set immune.
+	#Range: 0.0 ~ 1.0
+	headShare = 0.4
+	#Range: 0.0 ~ 1.0
+	chestShare = 0.3
+	#Range: 0.0 ~ 1.0
+	legsShare = 0.2
+	#Range: 0.0 ~ 1.0
+	feetShare = 0.1
+
+#When and where rain is acid
+[rain]
+	#Chance that a rain shower is acid. 1.0 = every shower, 0.25 = one in four, 0 = never.
+	#Range: 0.0 ~ 1.0
+	acidChance = 1.0
+	#The same chance for thunderstorms.
+	#Range: 0.0 ~ 1.0
+	thunderstormAcidChance = 1.0
+	#Dimensions where acid rain can fall.
+	dimensions = ["minecraft:overworld"]
+	#Biomes, such as "minecraft:plains", or biome tags, such as "#minecraft:is_forest".
+	#How the list is used depends on biomesIsBlocklist.
+	biomes = ["tnw:living_land"]
+	#true = acid rain falls everywhere except the biomes listed above.
+	#false = acid rain falls only in the biomes listed above.
+	biomesIsBlocklist = true
+	#How players are told that acid rain has started.
+	#Allowed Values: OFF, ACTION_BAR, CHAT
+	announce = "ACTION_BAR"
+
+#What acid rain does to blocks under the open sky.
+#Rules are "from=to". "from" is a block or a block tag, and the first rule that matches is used.
+#"to" is a block, or "wither", which takes one growth stage off a crop and kills it at the first stage.
+#Blocks in the tag corrosiverain:corrosion_proof and blocks that store things, such as chests, never change.
+[world]
+	#How many random surface blocks around each player are tested every second. Higher = faster damage.
+	#Range: 0 ~ 1000
+	checksPerSecond = 4
+	#How far from each player blocks can change, in blocks.
+	#Range: 1 ~ 128
+	radius = 48
+	#Whether grass, crops, flowers and leaves wither.
+	witherPlants = true
+	#Whether leaves placed by players are safe.
+	keepPlacedLeaves = true
+	#Rules for plants and soft ground.
+	plantRules = ["#minecraft:crops=wither", "#minecraft:leaves=minecraft:air", "#minecraft:saplings=minecraft:dead_bush", "#minecraft:small_flowers=minecraft:dead_bush", "#minecraft:tall_flowers=minecraft:dead_bush", "minecraft:sweet_berry_bush=minecraft:dead_bush", "minecraft:tall_grass=minecraft:grass", "minecraft:large_fern=minecraft:fern", "minecraft:grass=minecraft:air", "minecraft:fern=minecraft:air", "minecraft:lily_pad=minecraft:air", "minecraft:moss_carpet=minecraft:air", "minecraft:moss_block=minecraft:dirt", "minecraft:grass_block=minecraft:dirt", "minecraft:mycelium=minecraft:dirt"]
+	#Chance that a tested building block changes. Lower = buildings last longer.
+	#Range: 0.0 ~ 1.0
+	buildCorrosionChance = 1.0
+	#What acid rain does to building blocks. Plants have their own setting, witherPlants.
+	#OFF = nothing.
+	#COSMETIC = blocks look worn but stay: copper turns green and bricks crack. Waxed copper is safe.
+	#FULL = also eats blocks away: wood, wool and iron bars vanish and stone crumbles. Affects natural stone too.
+	#Allowed Values: OFF, COSMETIC, FULL
+	buildingCorrosion = "FULL"
+	#Rules for building blocks, used by COSMETIC and FULL.
+	cosmeticRules = ["minecraft:copper_block=minecraft:exposed_copper", "minecraft:exposed_copper=minecraft:weathered_copper", "minecraft:weathered_copper=minecraft:oxidized_copper", "minecraft:cut_copper=minecraft:exposed_cut_copper", "minecraft:exposed_cut_copper=minecraft:weathered_cut_copper", "minecraft:weathered_cut_copper=minecraft:oxidized_cut_copper", "minecraft:cut_copper_stairs=minecraft:exposed_cut_copper_stairs", "minecraft:exposed_cut_copper_stairs=minecraft:weathered_cut_copper_stairs", "minecraft:weathered_cut_copper_stairs=minecraft:oxidized_cut_copper_stairs", "minecraft:cut_copper_slab=minecraft:exposed_cut_copper_slab", "minecraft:exposed_cut_copper_slab=minecraft:weathered_cut_copper_slab", "minecraft:weathered_cut_copper_slab=minecraft:oxidized_cut_copper_slab", "minecraft:stone_bricks=minecraft:cracked_stone_bricks", "minecraft:deepslate_bricks=minecraft:cracked_deepslate_bricks", "minecraft:deepslate_tiles=minecraft:cracked_deepslate_tiles", "minecraft:nether_bricks=minecraft:cracked_nether_bricks", "minecraft:polished_blackstone_bricks=minecraft:cracked_polished_blackstone_bricks"]
+	#Extra rules for building blocks, used only by FULL.
+	fullRules = ["#minecraft:planks=minecraft:air", "#minecraft:wooden_stairs=minecraft:air", "#minecraft:wooden_slabs=minecraft:air", "#minecraft:wooden_fences=minecraft:air", "#minecraft:wool=minecraft:air", "#minecraft:wool_carpets=minecraft:air", "minecraft:cracked_stone_bricks=minecraft:cobblestone", "minecraft:smooth_stone=minecraft:stone"]
+

@@ -1,0 +1,15 @@
+{
+  "name": "tnw:town/square",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:town/square",
+        "projection": "rigid",
+        "processors": "tnw:keep_water"
+      }
+    }
+  ]
+}

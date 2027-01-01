@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "tnw:story/relay",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 44,
+    "separation": 18,
+    "salt": 751104101,
+    "exclusion_zone": {
+      "other_set": "tnw:landmarks",
+      "chunk_count": 3
+    }
+  }
+}

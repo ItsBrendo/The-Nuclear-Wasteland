@@ -1,0 +1,4 @@
+{
+  "death.attack.radiation": "%1$s died of radiation poisoning",
+  "death.attack.radiation.player": "%1$s died of radiation poisoning while fighting %2$s"
+}

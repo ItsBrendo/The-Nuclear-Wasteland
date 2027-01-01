@@ -16,7 +16,7 @@ B:advanced_customization_mode = 'false';
 
 B:game_intro_fade_out = 'true';
 S:game_intro_sound_channel = 'master';
-S:preload_resources = '';
+S:preload_resources = '[source:local]/config/fancymenu/assets/scene.jpg%!source_end!%[source:local]/config/fancymenu/assets/scene_soft.jpg%!source_end!%[source:local]/config/fancymenu/assets/scene_data.png%!source_end!%[source:local]/config/fancymenu/assets/noise.png%!source_end!%[source:local]/config/fancymenu/assets/still.jpg%!source_end!%';
 B:allow_game_intro_skip = 'true';
 S:game_intro_animation_name = '';
 F:game_intro_volume = '1.0';
@@ -103,17 +103,17 @@ L:requirement_caching_duration_ms = '0';
 
 ##[global_customizations]
 
-B:global_slider_background_nine_slice = 'false';
-S:global_slider_handle_hover = '';
-S:global_button_background_normal = '';
+B:global_slider_background_nine_slice = 'true';
+S:global_slider_handle_hover = '[source:local]/config/fancymenu/assets/ui_handle_hover.png';
+S:global_button_background_normal = '[source:local]/config/fancymenu/assets/ui_button.png';
 B:global_button_label_shadow = 'true';
-S:global_button_background_inactive = '';
-B:global_button_background_nine_slice = 'false';
-S:global_button_label_hover_color = '';
+S:global_button_background_inactive = '[source:local]/config/fancymenu/assets/ui_button_off.png';
+B:global_button_background_nine_slice = 'true';
+S:global_button_label_hover_color = '#FFF6C8';
 F:global_slider_label_scale = '1.0';
-S:global_button_label_base_color = '';
-S:global_button_click_sound = '';
-S:global_slider_label_base_color = '';
+S:global_button_label_base_color = '#F2DFA6';
+S:global_button_click_sound = '[source:local]/config/fancymenu/assets/click.ogg';
+S:global_slider_label_base_color = '#F2DFA6';
 B:global_button_label_underline_on_hover = 'false';
 I:global_button_background_nine_slice_border_right = '5';
 I:global_slider_background_nine_slice_border_top = '5';
@@ -121,29 +121,29 @@ I:global_slider_handle_nine_slice_border_top = '5';
 I:global_slider_handle_nine_slice_border_bottom = '5';
 F:global_button_label_scale = '1.0';
 S:global_slider_label_scale_raw = '';
-S:global_slider_handle_inactive = '';
+S:global_slider_handle_inactive = '[source:local]/config/fancymenu/assets/ui_handle_off.png';
 B:global_slider_label_shadow = 'true';
 S:global_button_label_scale_raw = '';
 I:global_slider_handle_nine_slice_border_right = '5';
-S:global_slider_label_hover_color = '';
+S:global_slider_label_hover_color = '#FFF6C8';
 I:global_slider_background_nine_slice_border_bottom = '5';
-S:global_menu_music_tracks = '';
+S:global_menu_music_tracks = '[source:local]/config/fancymenu/assets/ashes.ogg';
 I:global_slider_background_nine_slice_border_left = '5';
-S:global_button_background_hover = '';
+S:global_button_background_hover = '[source:local]/config/fancymenu/assets/ui_button_hover.png';
 I:global_button_background_nine_slice_border_top = '5';
-S:global_slider_background = '';
+S:global_slider_background = '[source:local]/config/fancymenu/assets/ui_slider.png';
 I:global_button_background_nine_slice_border_bottom = '5';
 B:global_slider_label_underline_on_hover = 'false';
-B:global_slider_handle_nine_slice = 'false';
+B:global_slider_handle_nine_slice = 'true';
 I:global_button_background_nine_slice_border_left = '5';
 B:global_button_background_transparent = 'false';
 B:seamless_world_loading = 'false';
 B:global_slider_background_transparent = 'false';
-S:global_slider_handle_normal = '';
+S:global_slider_handle_normal = '[source:local]/config/fancymenu/assets/ui_handle.png';
 I:global_slider_background_nine_slice_border_right = '5';
 S:global_background_panorama = '';
 I:global_slider_handle_nine_slice_border_left = '5';
-S:global_menu_background_texture = '';
+S:global_menu_background_texture = '[source:local]/config/fancymenu/assets/wall.png';
 
 
 ##[dev]

@@ -1,0 +1,12 @@
+{
+  "values": [
+    "tnw:landmarks/cooling_tower",
+    "tnw:landmarks/ferris_wheel",
+    "tnw:landmarks/highway",
+    "tnw:landmarks/plane",
+    "tnw:landmarks/pylons",
+    "tnw:landmarks/ship",
+    "tnw:landmarks/town",
+    "tnw:landmarks/water_tower"
+  ]
+}

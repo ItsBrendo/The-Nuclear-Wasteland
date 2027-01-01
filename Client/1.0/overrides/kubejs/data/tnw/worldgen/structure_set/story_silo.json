@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "tnw:story/silo",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 64,
+    "separation": 28,
+    "salt": 751104103,
+    "exclusion_zone": {
+      "other_set": "tnw:landmarks",
+      "chunk_count": 3
+    }
+  }
+}

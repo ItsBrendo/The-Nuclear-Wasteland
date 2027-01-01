@@ -1,0 +1,33 @@
+{
+  "name": "tnw:town/streets",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:town/street_0",
+        "projection": "rigid",
+        "processors": "tnw:keep_water"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:town/street_1",
+        "projection": "rigid",
+        "processors": "tnw:keep_water"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:town/street_2",
+        "projection": "rigid",
+        "processors": "tnw:keep_water"
+      }
+    }
+  ]
+}

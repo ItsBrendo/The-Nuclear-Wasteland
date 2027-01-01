@@ -1,0 +1,348 @@
+{
+  "name": "tnw:ruins",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/applesapling",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/appletree",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/bushes",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/cactus",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/clay",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/deadbushpatch",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/deadcamp",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/deadhousesmall",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/deadtree",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/deathwarning",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/dinobone",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/dirtpatch",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/freedomsign",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/garbagepile2",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/garbagepile3",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/garbagepile4x4",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/glowingmushroomstonespike",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/quartzstack",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/shoppingcart",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/skeleritual",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/trappedradaway",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/vegemite",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/wreck_red",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/wreck_taxi",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/school_bus",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/helicopter",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/tank",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/barrels",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/billboard",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/graveyard",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/carriage",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/siren",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/phone_box",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/living_room",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/satellite",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/checkpoint",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/burger_sign",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:ruins/rowing_boat",
+        "processors": "tnw:dry_land_only",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

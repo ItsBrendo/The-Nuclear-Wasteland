@@ -1,0 +1,492 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "miles_of_nothing"
+	group: "5DAEC0C0868F587B"
+	hide_quest_details_until_startable: true
+	icon: "automobility:automobile_assembler"
+	id: "52376382D01B1569"
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2FA115AA27EBA377"]
+			description: [
+				"&eMark your base on the map.&r"
+				""
+				"Press M for the world map and B to drop a waypoint. Mark your home, your body and every ruin you could not finish."
+			]
+			icon: "minecraft:filled_map"
+			id: "3B8ACA2CBBFDE89F"
+			rewards: [
+				{
+					id: "4089347E1111E5AF"
+					item: "minecraft:spyglass"
+					type: "item"
+				}
+				{
+					id: "127A94EC95B16BBE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "351383A4C81CAE94"
+				title: "I marked my base"
+				type: "checkmark"
+			}]
+			title: "Where Was That Ruin?"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B8ACA2CBBFDE89F"]
+			description: [
+				"&eWalk 5 kilometres.&r"
+				""
+				"Five kilometres on foot. Nobody else has walked this far in years."
+			]
+			icon: "minecraft:leather_boots"
+			id: "32A37ED980132ADE"
+			rewards: [
+				{
+					count: 4
+					id: "6ECE3C47A8E09FDC"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "15157A6AAF3F5631"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "621018F6D30F1AD7"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				id: "298EBB1A3E448197"
+				stat: "minecraft:walk_one_cm"
+				title: "Walk 5 km"
+				type: "stat"
+				value: 500000
+			}]
+			title: "Ten Thousand Steps"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3B8ACA2CBBFDE89F"]
+			description: [
+				"&eMake a backpack.&r"
+				""
+				"A Backpack you can wear, open and even put down as a block. Upgrades go in the slots on its left side."
+			]
+			id: "3CE9E94A3F6A9D3F"
+			rewards: [
+				{
+					count: 8
+					id: "4B5B9AFB4E7742D0"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "505B5F432EF15CE2"
+					item: "minecraft:string"
+					type: "item"
+				}
+				{
+					id: "29991E72B0F905C9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [{
+				id: "1C0FBC7CB04BF826"
+				item: "sophisticatedbackpacks:backpack"
+				type: "item"
+			}]
+			title: "Everything You Own"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3CE9E94A3F6A9D3F"]
+			description: [
+				"&eMake an iron backpack and a Pickup Upgrade.&r"
+				""
+				"An iron backpack and a Pickup Upgrade. Everything you mine goes straight into the bag."
+			]
+			id: "397000F0F690F43C"
+			rewards: [
+				{
+					count: 8
+					id: "15D7C90A51FCA15E"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "4ABA81144196E468"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					id: "1C2AB89FC27539A5"
+					item: "sophisticatedbackpacks:iron_backpack"
+					type: "item"
+				}
+				{
+					id: "5BFAF66D42FE17EF"
+					item: "sophisticatedbackpacks:pickup_upgrade"
+					type: "item"
+				}
+			]
+			title: "Pickup Artist"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["397000F0F690F43C"]
+			description: [
+				"&eMake a diamond backpack and a Stack Upgrade.&r"
+				""
+				"Diamond, with a Stack Upgrade. If you still run out of room, the problem is you."
+			]
+			id: "1BC952485F9E0038"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1F9A25C6AE63B751"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "70C3D0A5FD8F85B7"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "547073B090D7B887"
+					item: "sophisticatedbackpacks:diamond_backpack"
+					type: "item"
+				}
+				{
+					id: "5078F7E92FE3BF43"
+					item: "sophisticatedbackpacks:stack_upgrade_tier_1"
+					type: "item"
+				}
+			]
+			title: "Portable Warehouse"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["32A37ED980132ADE"]
+			description: [
+				"&eCraft an anvil.&r"
+				""
+				"Vein Mining is an enchantment here. It mines a whole ore vein or a whole tree at once."
+				""
+				"Put it on your pickaxe or axe and mine as normal. Hold Shift if you want to break only one block. The book is your reward."
+			]
+			icon: "minecraft:enchanted_book"
+			id: "797011CBC96F3445"
+			rewards: [
+				{
+					id: "4BEBFCA3413A0F8F"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "veinmining:vein_mining"
+								lvl: 1s
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1983FD4D5BC762BE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "4CFB3E247C6FFE79"
+				item: "minecraft:anvil"
+				type: "item"
+			}]
+			title: "The Whole Seam"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3B8ACA2CBBFDE89F"]
+			description: [
+				"&eBuild a garage: an Auto Mechanic Table, an Automobile Assembler and a Crowbar.&r"
+				""
+				"There are no roads left to be stuck in traffic on. An Auto Mechanic Table makes the parts and an Automobile Assembler puts them together."
+			]
+			id: "49E6CC22D48981C1"
+			rewards: [
+				{
+					count: 16
+					id: "1B10F52BBCB6D914"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "488913EDEDE01C1A"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "2D3F1CD567A9E8E0"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					id: "30D050AE416DEBA5"
+					item: "automobility:auto_mechanic_table"
+					type: "item"
+				}
+				{
+					id: "4F5A8962324F19E3"
+					item: "automobility:automobile_assembler"
+					type: "item"
+				}
+				{
+					id: "20FEF4CF0D1EDAE3"
+					item: "automobility:crowbar"
+					type: "item"
+				}
+			]
+			title: "The Last Garage"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["49E6CC22D48981C1"]
+			description: [
+				"&eMake a frame, an engine and 4 wheels.&r"
+				""
+				"A frame, four wheels and an engine. Any of them will do."
+				""
+				"Put the frame on the assembler first, then the engine and then the wheels. When it is finished, use the Crowbar on it to pick it up as an item."
+			]
+			icon: "automobility:crowbar"
+			id: "1F925E985F1DD8B3"
+			rewards: [
+				{
+					count: 2
+					id: "3FCBC3F1C6DE08A5"
+					item: "minecraft:coal_block"
+					type: "item"
+				}
+				{
+					id: "2920554E5BD0A374"
+					type: "xp"
+					xp: 125
+				}
+			]
+			tasks: [
+				{
+					id: "777A80BCAD14E3D6"
+					item: "automobility:automobile_frame"
+					type: "item"
+				}
+				{
+					id: "66D3D6D54078AA6E"
+					item: "automobility:automobile_engine"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "732BF1C70BAAC5F5"
+					item: { Count: 4, id: "automobility:automobile_wheel" }
+					type: "item"
+				}
+			]
+			title: "Some Assembly Required"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1F925E985F1DD8B3"]
+			description: [
+				"&eDrive it into something.&r"
+				""
+				"Get in, point it at the fog and hold on. Hold the drift key through a corner and let go for a boost."
+			]
+			icon: "automobility:dash_panel"
+			id: "4E0AD99FBBE90A65"
+			rewards: [
+				{
+					count: 4
+					id: "2153C1DC0B888058"
+					item: "automobility:dash_panel"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "263BC93B90ED8D1A"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					id: "437F6DECA2FC5B9B"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [{
+				id: "6DF98A3F072408B7"
+				title: "I drove it into something"
+				type: "checkmark"
+			}]
+			title: "Mad, Probably"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"397000F0F690F43C"
+				"2E9E279C5AB267EF"
+			]
+			description: [
+				"&eBuild a Jetpack and Free Runners.&r"
+				""
+				"A Mekanism Jetpack runs on hydrogen. Fill it at a chemical tank or an Electrolytic Separator, wear it and change its mode before you jump off something."
+			]
+			id: "1E3A994D4D29BAC5"
+			rewards: [
+				{
+					count: 8
+					id: "15267435AE200876"
+					item: "mekanism:alloy_infused"
+					type: "item"
+				}
+				{
+					id: "390C3E68EEAA80FE"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "289A1A19E5D2F681"
+					item: "mekanism:jetpack"
+					type: "item"
+				}
+				{
+					id: "5B852FA63541756B"
+					item: "mekanism:free_runners"
+					type: "item"
+				}
+			]
+			title: "Off the Ground"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E3A994D4D29BAC5"]
+			description: [
+				"&eBuild 2 Teleporters and their frames.&r"
+				""
+				"Two Teleporters, two frames and a lot of power. Give them the same frequency and the walk home is over."
+			]
+			id: "16F2B49940DADBD5"
+			rewards: [
+				{
+					count: 4
+					id: "27471314854CDB6F"
+					item: "mekanism:alloy_reinforced"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6726513C5DEAE095"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "2148F268BF8C1E1A"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "6594725E65E6C82C"
+					item: { Count: 2, id: "mekanism:teleporter" }
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "46F992CB27C10029"
+					item: { Count: 18, id: "mekanism:teleporter_frame" }
+					type: "item"
+				}
+			]
+			title: "Doors Without Rooms"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4E0AD99FBBE90A65"
+				"31BF57CCBB320A60"
+			]
+			description: [
+				"&eBuild a Moon rover.&r"
+				""
+				"Somebody asked for a land rover to explore in. This one is for the Moon."
+			]
+			id: "2CBEB7DB922392D3"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "6E6E025BC0FFA9F1"
+					item: "ad_astra:desh_ingot"
+					type: "item"
+				}
+				{
+					id: "1E66F298E90B2AB5"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [{
+				id: "1F1581A324DC0BF9"
+				item: "ad_astra:tier_1_rover"
+				type: "item"
+			}]
+			title: "The Longest Drive"
+			x: 8.0d
+			y: 1.5d
+		}
+	]
+	subtitle: ["Getting around, and carrying it all home."]
+	title: "Miles of Nothing"
+}

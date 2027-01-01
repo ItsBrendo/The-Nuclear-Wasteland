@@ -1,0 +1,593 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "protocol_ash"
+	group: "22783FF3D7602C03"
+	hide_quest_details_until_startable: true
+	icon: "kubejs:launch_key"
+	id: "4A6BE47D04A4894B"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4A51F0E49897D904"]
+			description: [
+				"&eMake one piece of a radiation suit and put it on.&r"
+				""
+				"The Half-Life chapter shows you how. Your reward is a map to the silo."
+			]
+			icon: "nuclearcraft:hazmat_boots"
+			id: "29BCF8C15CDBCD8E"
+			rewards: [
+				{
+					command: "/loot give {p} loot tnw:maps/silo"
+					elevate_perms: true
+					icon: "minecraft:filled_map"
+					id: "296701305A50EEA1"
+					silent: true
+					title: "Map to the Silo"
+					type: "command"
+				}
+				{
+					id: "4C6B8CE84A849185"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "3C768BD557F2FE67"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				icon: "nuclearcraft:hazmat_boots"
+				id: "1BFC1E26BDDC7AF9"
+				title: "Wear 1 piece of a radiation suit"
+				type: "custom"
+			}]
+			title: "One Piece at a Time"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["29BCF8C15CDBCD8E"]
+			description: [
+				"&eFollow the map to the silo. Stand on the edge, look down, then leave.&r"
+				""
+				"Your badge will tick. The bottom makes you sick in two minutes without a suit."
+			]
+			icon: "minecraft:spyglass"
+			id: "63058B1594AB1501"
+			rewards: [
+				{
+					count: 4
+					id: "1CE2376166AF8467"
+					item: "nuclearcraft:bioplastic"
+					type: "item"
+				}
+				{
+					id: "1D914445178EB0B3"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "1E2BEE9C82A16D59"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "3E79EF791E6D5A29"
+				structure: "tnw:story/silo"
+				title: "Stand on the edge of the silo"
+				type: "structure"
+			}]
+			title: "Look, Do Not Touch"
+			x: -4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["29BCF8C15CDBCD8E"]
+			description: [
+				"&eWear three pieces of a radiation suit.&r"
+				""
+				"Only one to go. Every piece keeps more of the radiation out."
+			]
+			icon: "nuclearcraft:hazmat_pants"
+			id: "1301D861E1C22C80"
+			rewards: [
+				{
+					count: 4
+					id: "1468EDB03AF0AE28"
+					item: "nuclearcraft:light"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6D7622FC012D63DD"
+					item: "nuclearcraft:bioplastic"
+					type: "item"
+				}
+				{
+					id: "28637EAC60A0CEE4"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				icon: "nuclearcraft:hazmat_pants"
+				id: "122BD686ACF3D23B"
+				title: "Wear 3 pieces of a radiation suit"
+				type: "custom"
+			}]
+			title: "Almost Covered"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1301D861E1C22C80"]
+			description: [
+				"&eGo back to the middle of an Ancient City in a full radiation suit.&r"
+				""
+				"The portal to the Otherside stands there, and so does the radiation. The suit gives you three times as long."
+			]
+			icon: "nuclearcraft:hazmat_chest"
+			id: "1DD4397908DFFE96"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "297187748D6B575B"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3F6C1B912A8476CF"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "79A18C249A3DD3C3"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				icon: "nuclearcraft:hazmat_chest"
+				id: "48757D049D1DA842"
+				title: "Stand by the portal frame in a full radiation suit"
+				type: "custom"
+			}]
+			title: "Back Through the Door"
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"4A51F0E49897D904"
+				"21C7443421E3B67C"
+			]
+			description: [
+				"&eBuild a Geiger Counter.&r"
+				""
+				"The silo is still radioactive. This shows how bad the ground is, and it hears hot places from further away than your badge."
+			]
+			id: "21FA1D2F54107C97"
+			rewards: [
+				{
+					count: 2
+					id: "20008A81D286EEDA"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "5C5CF914F1597C88"
+					item: "nuclearcraft:rad_x"
+					type: "item"
+				}
+				{
+					id: "250BCBD007C65379"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "7EE985E02ACDB534"
+				item: "nuclearcraft:geiger_counter"
+				type: "item"
+			}]
+			title: "Hot Ground"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["21FA1D2F54107C97"]
+			description: [
+				"&eFind 3 Echo Shards.&r"
+				""
+				"The mine was digging these up the week before the bombs."
+			]
+			id: "143BB4E5AA068662"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "58367456CF1871F1"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "27189C8EAC81D9B0"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 3L
+				id: "1DDCA6A1F3780EE8"
+				item: { Count: 3, id: "minecraft:echo_shard" }
+				type: "item"
+			}]
+			title: "What the Rock Remembers"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["21FA1D2F54107C97"]
+			description: [
+				"&eGet diamond armour or something as good, golden apples and arrows.&r"
+				""
+				"You get a second map to the silo, in case you lost the first."
+			]
+			id: "31BCAFFF147706D4"
+			rewards: [
+				{
+					command: "/loot give {p} loot tnw:maps/silo"
+					elevate_perms: true
+					icon: "minecraft:filled_map"
+					id: "7B83654DEC509913"
+					silent: true
+					title: "Map to the Silo"
+					type: "command"
+				}
+				{
+					count: 2
+					id: "3A9A78B809556AE7"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "78D29734B76AB98C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "723A6C91BB622F4D"
+					item: "minecraft:diamond_chestplate"
+					title: "Diamond Chestplate or better"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "581F2E33072A3333"
+					item: { Count: 4, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "33DADB2FBB1E3491"
+					item: { Count: 64, id: "minecraft:arrow" }
+					type: "item"
+				}
+			]
+			title: "No Place for Iron"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["31BCAFFF147706D4"]
+			description: ["&eClimb down to the lowest walkway. Find the control room.&r"]
+			icon: "minecraft:iron_trapdoor"
+			id: "67EF074AC1A12890"
+			rewards: [
+				{
+					count: 2
+					id: "7326259625B809AE"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "68E8F046D10245EA"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "38F475D995035EDB"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "378DC06FC0780C47"
+				structure: "tnw:story/silo"
+				title: "Reach the silo"
+				type: "structure"
+			}]
+			title: "The Silo"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["67EF074AC1A12890"]
+			description: [
+				"&ePlay the tape on the left of the desk.&r"
+				""
+				"It is the order to fire."
+			]
+			icon: "kubejs:tape_3"
+			id: "17EE35F6DBA4CE9C"
+			rewards: [
+				{
+					count: 2
+					id: "69DC4A50DD711299"
+					item: "mekanism:alloy_reinforced"
+					type: "item"
+				}
+				{
+					id: "38BFBE5C7A001D0E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "2712D28FC9F2AF26"
+				item: "kubejs:tape_3"
+				type: "item"
+			}]
+			title: "Tape Three: The Order"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["67EF074AC1A12890"]
+			description: [
+				"&ePlay the tape on the right of the desk.&r"
+				""
+				"It was recorded in the mine."
+			]
+			icon: "kubejs:tape_4"
+			id: "22BAF84FE08EF632"
+			rewards: [
+				{
+					count: 2
+					id: "581286F7B26F4FC5"
+					item: "mekanism:advanced_control_circuit"
+					type: "item"
+				}
+				{
+					id: "6FA89915A0B4C960"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "23ED316233F46683"
+				item: "kubejs:tape_4"
+				type: "item"
+			}]
+			title: "Tape Four: The Mine"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"17EE35F6DBA4CE9C"
+				"22BAF84FE08EF632"
+			]
+			description: [
+				"&eUse the Launch Key on the Launch Console. Kill Hale.&r"
+				""
+				"He hits very hard, brings ghouls and gives you radiation. If you die, he will still be there."
+			]
+			icon: "minecraft:wither_skeleton_skull"
+			id: "6744F8CD6D127926"
+			rewards: [
+				{
+					id: "1F6CF331BA62173A"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2F343F75157D6314"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "16590A57AD91DAC6"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "69FE1DDD1E20936F"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				entity: "nuclearcraft:feral_ghoul_boss"
+				id: "4F46D49C326336BC"
+				title: "Kill Hale"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Turn the Key"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6744F8CD6D127926"]
+			description: [
+				"&eRead the file Hale was carrying.&r"
+				""
+				"You ran the night shift in the mine. You said stop. They kept digging."
+			]
+			icon: "kubejs:personnel_file"
+			id: "37E1BED0FE472D6E"
+			max_completable_dependents: 1
+			rewards: [
+				{
+					count: 16
+					id: "4758F3A3957517CF"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "13F2F82A3084C1CF"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "759DBD5507CD3616"
+				item: "kubejs:personnel_file"
+				type: "item"
+			}]
+			title: "Hale's File"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37E1BED0FE472D6E"]
+			description: [
+				"&eTell everyone we did this to ourselves.&r"
+				""
+				"You can only choose one of these two."
+			]
+			icon: "kubejs:field_radio"
+			id: "486BB4C32B03E420"
+			rewards: [
+				{
+					id: "1A9069CD51F9DE4B"
+					item: "minecraft:beacon"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "4F9C0C9D0D77B014"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "679AEE16A2F8F616"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "4878A006CA179FFA"
+				title: "Broadcast the truth"
+				type: "checkmark"
+			}]
+			title: "Tell Them Everything"
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["37E1BED0FE472D6E"]
+			description: [
+				"&eBurn the file. Let people believe in an enemy.&r"
+				""
+				"You can only choose one of these two."
+			]
+			icon: "minecraft:campfire"
+			id: "2488B4217C7C201D"
+			rewards: [
+				{
+					id: "63D9946EE984107A"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "60CE697331370F0E"
+					item: "minecraft:gold_block"
+					type: "item"
+				}
+				{
+					id: "5E4F3E99C8EF5714"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "4F61CE5F64F329A5"
+				title: "Burn the file"
+				type: "checkmark"
+			}]
+			title: "Let Them Have an Enemy"
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"486BB4C32B03E420"
+				"2488B4217C7C201D"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&eGet ready to leave Earth.&r"
+				""
+				"The door under the ancient city is still open, and the fog keeps coming. Wren is up there somewhere, and now you have the computer that can steer a rocket."
+				""
+				"You need fuel from the Otherside too, so the way up starts at the bottom."
+			]
+			id: "19C58D219020C9AE"
+			rewards: [
+				{
+					count: 16
+					id: "47790F2BD8418557"
+					item: "ad_astra:steel_plate"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "65382725006F00F5"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "15B067D50AE66B97"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Next: Below The Silence, then Exodus Protocol"
+			tasks: [{
+				id: "28CC21CC3C8EEB44"
+				title: "Look up"
+				type: "checkmark"
+			}]
+			title: "Look Up"
+			x: 14.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Act Two"]
+	title: "The Silo"
+}

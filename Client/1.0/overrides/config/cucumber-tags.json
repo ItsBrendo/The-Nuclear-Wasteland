@@ -1,10 +1,16 @@
 {
   "__comment": "Instructions: https://blakesmods.com/docs/cucumber/tags-config",
-  "forge:ingots/graphite": "null",
-  "forge:ingots/mithril": "null",
+  "forge:ingots/graphite": "nuclearcraft:graphite_ingot",
+  "forge:ingots/mithril": "minecraft:air",
   "forge:ingots/iridium": "nuclearcraft:iridium_ingot",
   "forge:ingots/platinum": "nuclearcraft:platinum_ingot",
-  "forge:ingots/titanium": "null",
-  "forge:ingots/chrome": "null",
-  "forge:ingots/aluminum": "nuclearcraft:aluminum_ingot"
-}}
+  "forge:ingots/titanium": "nuclearcraft:titanium_ingot",
+  "forge:ingots/chrome": "minecraft:air",
+  "forge:ingots/aluminum": "nuclearcraft:aluminum_ingot",
+  "forge:dusts/saltpeter": "minecraft:air",
+  "forge:dusts/niter": "thermal:niter_dust",
+  "forge:silicon": "refinedstorage:silicon",
+  "forge:rubber": "minecraft:air",
+  "forge:gems/peridot": "minecraft:air",
+  "forge:ingots/tungsten": "nuclearcraft:tungsten_ingot"
+}

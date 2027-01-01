@@ -1,0 +1,42 @@
+{
+  "structures": [
+    {
+      "structure": "tnw:landmarks/cooling_tower",
+      "weight": 2
+    },
+    {
+      "structure": "tnw:landmarks/plane",
+      "weight": 2
+    },
+    {
+      "structure": "tnw:landmarks/ferris_wheel",
+      "weight": 2
+    },
+    {
+      "structure": "tnw:landmarks/ship",
+      "weight": 2
+    },
+    {
+      "structure": "tnw:landmarks/highway",
+      "weight": 3
+    },
+    {
+      "structure": "tnw:landmarks/pylons",
+      "weight": 3
+    },
+    {
+      "structure": "tnw:landmarks/water_tower",
+      "weight": 3
+    },
+    {
+      "structure": "tnw:landmarks/town",
+      "weight": 4
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 36,
+    "separation": 14,
+    "salt": 751104106
+  }
+}

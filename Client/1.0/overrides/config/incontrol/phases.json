@@ -2,7 +2,25 @@
   {
     "name": "after_day_1",
     "conditions": {
-        "mindaycount": 1
+      "mindaycount": 1
+    }
+  },
+  {
+    "name": "after_day_2",
+    "conditions": {
+      "mindaycount": 2
+    }
+  },
+  {
+    "name": "after_day_4",
+    "conditions": {
+      "mindaycount": 4
+    }
+  },
+  {
+    "name": "after_day_7",
+    "conditions": {
+      "mindaycount": 7
     }
   }
 ]

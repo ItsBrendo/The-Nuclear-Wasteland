@@ -1,4 +1,4 @@
-# Mods in 1.0 (153)
+# Mods in 1.0 (156)
 
 Installed automatically from `manifest.json` when the pack is imported.
 
@@ -22,6 +22,7 @@ Installed automatically from `manifest.json` when the pack is imported.
 - Better Tag NBT Tips (`Better Tags-1.20.1-1.4.jar`)
 - Biome Music[Forge/Fabric] (`biomemusic-1.20.1-3.5.jar`)
 - Biomes O' Plenty (`BiomesOPlenty-1.20.1-18.0.0.592.jar`)
+- BisectHosting Server Integration Menu [FORGE] (`BHMenu-Forge-1.20.1-2.4.4.jar`)
 - Bookshelf (`Bookshelf-Forge-1.20.1-20.2.15.jar`)
 - Bot's Lib (`bots_lib-4.1.1.jar`)
 - Botarium (`botarium-forge-1.20.1-2.3.4.jar`)
@@ -39,6 +40,7 @@ Installed automatically from `manifest.json` when the pack is imported.
 - Configured Defaults (`ConfiguredDefaults-v8.0.4-1.20.1-Forge.jar`)
 - Controlling (`Controlling-forge-1.20.1-12.0.2.jar`)
 - CoroUtil (`coroutil-forge-1.20.1-1.3.7.jar`)
+- Corrosive Rain (`corrosiverain-forge-1.20.1-1.0.0.jar`)
 - Corpse (`corpse-forge-1.20.1-1.0.23.jar`)
 - Corpse x Curios API Compat (`corpsecurioscompat-1.20.1-Forge-3.1.3.jar`)
 - CraterLib (`CraterLib-Forge-1.20-3.1.1.jar`)
@@ -98,6 +100,7 @@ Installed automatically from `manifest.json` when the pack is imported.
 - Monster Plus (`MonsterPlus-Forge1.20.1-v1.1.6.1.jar`)
 - MoreJS (`morejs-forge-1.20.1-0.10.1.jar`)
 - Mouse Tweaks (`MouseTweaks-forge-mc1.20.1-2.25.1.jar`)
+- Munch (`munch-forge-1.0.6-mc1.20.1.jar`)
 - Mutant Monsters (`MutantMonsters-v8.0.8-1.20.1-Forge.jar`)
 - My Server Is Compatible (`MyServerIsCompatible-1.20-1.0.jar`)
 - Mystical Agriculture (`MysticalAgriculture-1.20.1-7.0.24.jar`)
@@ -123,7 +126,6 @@ Installed automatically from `manifest.json` when the pack is imported.
 - Resourceful Config (`resourcefulconfig-forge-1.20.1-2.1.3.jar`)
 - Resourceful Lib (`resourcefullib-forge-1.20.1-2.1.29.jar`)
 - Rhino (`rhino-forge-2001.2.3-build.10.jar`)
-- Ruins (Structure Spawning System) (`ruins-1.20.1.2.jar`)
 - Searchables (`Searchables-forge-1.20.1-1.0.3.jar`)
 - Server Performance - Smooth Chunk Save[Forge/Fabric] (`smoothchunk-1.20.1-4.1.jar`)
 - ServerCore (`servercore-forge-1.5.2+1.20.1.jar`)
@@ -132,6 +134,7 @@ Installed automatically from `manifest.json` when the pack is imported.
 - Sleeping Bags (`sleeping-bags-forge-1.20.1-1.0.9.jar`)
 - Sophisticated Backpacks (`sophisticatedbackpacks-1.20.1-3.24.38.1738.jar`)
 - Sophisticated Core (`sophisticatedcore-1.20.1-1.3.34.1844.jar`)
+- Sound Physics Remastered (`sound-physics-remastered-forge-1.20.1-1.4.10.jar`)
 - spark (`spark-1.10.53-forge.jar`)
 - TerraBlender (Forge) (`TerraBlender-forge-1.20.1-3.0.1.10.jar`)
 - The Aether (`aether-1.20.1-1.5.2-neoforge.jar`)

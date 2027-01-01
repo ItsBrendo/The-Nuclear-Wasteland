@@ -55,8 +55,32 @@ ItemEvents.tooltip(event => {
     Text.red('This item can not be crafted or seen in the JEI.'),
   ]);
 
+  // Food that takes off a little of the dose, see config/NuclearCraft/radiation.toml
+  event.add([
+    'minecraft:chicken',
+    'minecraft:beef',
+    'minecraft:porkchop',
+    'minecraft:rotten_flesh',
+    'minecraft:spider_eye',
+    'rats:contaminated_food',
+    'minecraft:golden_carrot',
+    'minecraft:golden_apple',
+    'minecraft:enchanted_golden_apple',
+    'pamhc2foodcore:freshmilkitem',
+    'pamhc2foodextended:vegemiteontoastitem'
+  ], [
+    Text.gold('Removes a little radiation when eaten')
+  ]);
+
   // Add lore to radaway
   event.add('nuclearcraft:radaway', [
+    Text.gold('Removes half of a lethal radiation dose'),
     Text.yellow('Please use the recipe from NuclearCraft (Create does not support this item)')
+  ]);
+
+  // See server_scripts/rad_x.js
+  event.add('nuclearcraft:rad_x', [
+    Text.gold('Take it before you go near something hot: lets in half as much radiation for 5 minutes, with or without a suit'),
+    Text.yellow('It does not remove radiation. RadAway does that.')
   ]);
 });

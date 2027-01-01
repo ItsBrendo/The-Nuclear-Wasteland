@@ -1,0 +1,26 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:list_pool_element",
+        "projection": "rigid",
+        "elements": [
+          {
+            "element_type": "minecraft:single_pool_element",
+            "location": "tnw:story/silo_dry",
+            "projection": "rigid",
+            "processors": "minecraft:empty"
+          },
+          {
+            "element_type": "minecraft:single_pool_element",
+            "location": "tnw:story/silo",
+            "projection": "rigid",
+            "processors": "minecraft:empty"
+          }
+        ]
+      }
+    }
+  ]
+}

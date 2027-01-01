@@ -245,3 +245,60 @@ PlayerEvents.tick(event => {
     player.potionEffects.add('minecraft:fire_resistance', 60, 0, false, false);
   }
 });
+
+
+// Wasteland Radiation dose. The lethal dose is 500,000,000.
+const $PlayerRadiationProvider = Java.loadClass('igentuman.nc.radiation.data.PlayerRadiationProvider');
+const HEV_SUIT = {
+  head: 'nuclearcraft:hev_helmet',
+  chest: 'nuclearcraft:hev_chest',
+  legs: 'nuclearcraft:hev_pants',
+  feet: 'nuclearcraft:hev_boots'
+};
+const HEV_CLEANSE_PER_SECOND = 100000;
+const DEATH_DOSE = 499000000;
+
+PlayerEvents.tick(event => {
+  let player = event.player;
+  if (player.level.isClientSide() || player.age % 20 !== 0 || !player.isAlive()) return;
+  let dose = player.getCapability($PlayerRadiationProvider.PLAYER_RADIATION).orElse(null);
+  if (!dose) return;
+
+  // NuclearCraft kills from a background thread, which can break the Corpse mod.
+  // Do it here just before that happens.
+  if (dose.getRadiation() >= DEATH_DOSE && !player.isCreative() && !player.isSpectator()) {
+    player.server.runCommandSilent(`damage ${player.uuid} 10000 nuclearcraft:radiation`);
+    return;
+  }
+
+  // A full HEV suit slowly cleans the wearer, charged or not
+  for (let slot in HEV_SUIT) {
+    if (player.getItemBySlot(slot).id != HEV_SUIT[slot]) return;
+  }
+  dose.setRadiation(Math.max(0, dose.getRadiation() - HEV_CLEANSE_PER_SECOND));
+});
+
+
+// Dying is not a cure. NuclearCraft resets the dose on death, so give most of it back:
+// three quarters, but capped just below the first symptoms (110,000,000), so nobody respawns sick.
+const DOSE_KEPT_ON_DEATH = 0.75;
+const MAX_DOSE_AFTER_DEATH = 100000000;
+
+EntityEvents.death('minecraft:player', event => {
+  let player = event.entity;
+  let dose = player.getCapability($PlayerRadiationProvider.PLAYER_RADIATION).orElse(null);
+  if (!dose) return;
+  let kept = Math.floor(Math.min(dose.getRadiation() * DOSE_KEPT_ON_DEATH, MAX_DOSE_AFTER_DEATH));
+  player.server.persistentData.putLong(`dose_after_death_${player.uuid}`, kept);
+});
+
+PlayerEvents.respawned(event => {
+  let player = event.player;
+  let key = `dose_after_death_${player.uuid}`;
+  let data = player.server.persistentData;
+  if (!data.contains(key)) return;
+  let dose = player.getCapability($PlayerRadiationProvider.PLAYER_RADIATION).orElse(null);
+  if (!dose) return;
+  dose.setRadiation(data.getLong(key));
+  data.remove(key);
+});

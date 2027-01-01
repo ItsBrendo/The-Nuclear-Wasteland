@@ -1,7 +1,7 @@
 [
   {
     "mob": ["minecraft:stray", "monsterplus:glow_skeleton", "minecraft:zombie", "minecraft:enderman", "deeperdarker:shattered", "minecraft:blaze", "minecraft:magma_cube", "minecraft:hoglin", "mutantmonsters:mutant_enderman", "mutantmonsters:mutant_enderman_continuous"],
-    "remove": ["minecraft:glowstone_dust", "minecraft:glow_ink_sac", "minecraft:spectral_arrow", "minecraft:arrow", "minecraft:bow", "minecraft:arrow_of_slowness", "minecraft:ender_pearl", "deeperdarker:sculk_bone", "minecraft:blaze_rod", "minecraft:magma_cream", "minecrat:porkchop"]
+    "remove": ["minecraft:glowstone_dust", "minecraft:glow_ink_sac", "minecraft:spectral_arrow", "minecraft:arrow", "minecraft:bow", "minecraft:arrow_of_slowness", "minecraft:ender_pearl", "deeperdarker:sculk_bone", "minecraft:blaze_rod", "minecraft:magma_cream", "minecraft:porkchop"]
   },
   {
     "mob": "minecraft:wither_skeleton",

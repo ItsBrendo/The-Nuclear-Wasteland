@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "has_chest": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "tnw:any_chest"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,767 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "still_standing"
+	group: "5DAEC0C0868F587B"
+	hide_quest_details_until_startable: true
+	icon: "minecraft:spyglass"
+	id: "22849A0A01DA4FFC"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"46CDABF18A89C54F"
+				"3B8ACA2CBBFDE89F"
+			]
+			description: [
+				"&eFind anything big that is still standing.&r"
+				""
+				"The fog hides everything further than about a hundred blocks, so look for shapes that are too tall and too straight for a hill. There are eight kinds."
+				""
+				"Every landmark you find on this page gives you a map to the nearest one nobody has seen yet."
+			]
+			icon: "minecraft:spyglass"
+			id: "6461331EAEE82618"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/loot give {p} loot tnw:maps/landmark"
+					icon: "minecraft:filled_map"
+					id: "6587641F95B66F4C"
+					title: "Map to the nearest landmark you have not seen"
+					type: "command"
+				}
+				{
+					count: 4
+					id: "1713BB93632E5CE5"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "18C820DBB6FBEAED"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				icon: "minecraft:spyglass"
+				id: "1FA12616230400CA"
+				title: "Reach any landmark"
+				type: "custom"
+			}]
+			title: "Something on the Horizon"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6461331EAEE82618"]
+			description: [
+				"&eFind the broken highway.&r"
+				""
+				"Everybody left the city at once, so nobody left the city. The cars are still in their lanes. Look in the back seats, and mind the edge: the road ends before you think it does."
+			]
+			icon: "minecraft:gray_concrete"
+			id: "2E3A1874089D0AAC"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/loot give {p} loot tnw:maps/landmark"
+					icon: "minecraft:filled_map"
+					id: "758A7A93631E7F55"
+					title: "Map to the nearest landmark you have not seen"
+					type: "command"
+				}
+				{
+					count: 18
+					id: "4649691EFF2009B8"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "3BBB0CCBAF21EDDF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				icon: "minecraft:gray_concrete"
+				id: "55D34AB776A400BD"
+				title: "Reach the broken highway"
+				type: "custom"
+			}]
+			title: "Traffic Report"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6461331EAEE82618"]
+			description: [
+				"&eFind the smiling water tower.&r"
+				""
+				"Somebody painted a face on it to cheer the place up. The acid has been working on the roof. The water inside was never tested again."
+			]
+			icon: "minecraft:yellow_terracotta"
+			id: "37A3B49CEDF284D6"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/loot give {p} loot tnw:maps/landmark"
+					icon: "minecraft:filled_map"
+					id: "7C3B95FBC81677C3"
+					title: "Map to the nearest landmark you have not seen"
+					type: "command"
+				}
+				{
+					count: 4
+					id: "32F42DF8EAC083DF"
+					item: "pamhc2foodcore:freshwateritem"
+					type: "item"
+				}
+				{
+					id: "1062A1D5125D5595"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				icon: "minecraft:yellow_terracotta"
+				id: "79A75DE11306628A"
+				title: "Reach the smiling water tower"
+				type: "custom"
+			}]
+			title: "Smile, Please"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6461331EAEE82618"]
+			description: [
+				"&eFind the power pylons.&r"
+				""
+				"One stands, one lies down. They carried power from Unit 3 to a town called Pleasant. The sign says danger of death, and then it says expired."
+			]
+			icon: "minecraft:chain"
+			id: "221A3A912C9C4B71"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/loot give {p} loot tnw:maps/landmark"
+					icon: "minecraft:filled_map"
+					id: "626FE29B63D99B67"
+					title: "Map to the nearest landmark you have not seen"
+					type: "command"
+				}
+				{
+					count: 8
+					id: "4C3D81D7BC9C2CA8"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					id: "11C190EF18FA04EA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				icon: "minecraft:chain"
+				id: "1D564E5B3707CE96"
+				title: "Reach the power pylons"
+				type: "custom"
+			}]
+			title: "The Last Kilowatt"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6461331EAEE82618"]
+			description: [
+				"&eFind the ferris wheel.&r"
+				""
+				"Two coins a ride. It has not turned since the afternoon the bombs fell. When there is wind it tries."
+			]
+			icon: "minecraft:orange_concrete"
+			id: "6D7C9D972E57BB26"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/loot give {p} loot tnw:maps/landmark"
+					icon: "minecraft:filled_map"
+					id: "38C7DCDBB2E66D3F"
+					title: "Map to the nearest landmark you have not seen"
+					type: "command"
+				}
+				{
+					id: "3F35C77A811E9B88"
+					item: "minecraft:cake"
+					type: "item"
+				}
+				{
+					id: "550794880CAC95DE"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				icon: "minecraft:orange_concrete"
+				id: "767140D3C5F80666"
+				title: "Reach the ferris wheel"
+				type: "custom"
+			}]
+			title: "No Refunds"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6461331EAEE82618"]
+			description: [
+				"&eFind the crashed airliner.&r"
+				""
+				"It was in the air when it happened. The luggage is still in the hold, packed for two weeks somewhere warm."
+			]
+			icon: "minecraft:white_concrete"
+			id: "4F05A431B785024A"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/loot give {p} loot tnw:maps/landmark"
+					icon: "minecraft:filled_map"
+					id: "2AA218B4B8400772"
+					title: "Map to the nearest landmark you have not seen"
+					type: "command"
+				}
+				{
+					count: 4
+					id: "653389DFE38B5640"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3300A81E072455AC"
+					item: "minecraft:string"
+					type: "item"
+				}
+				{
+					id: "2E4B341AEBF525BC"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				icon: "minecraft:white_concrete"
+				id: "6B654F8D31A3B058"
+				title: "Reach the crashed airliner"
+				type: "custom"
+			}]
+			title: "Flight Delayed"
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6461331EAEE82618"]
+			description: [
+				"&eFind the stranded cargo ship.&r"
+				""
+				"There is no water anywhere near it. The sea went away for a minute, and then it did not come back to the same place."
+			]
+			icon: "minecraft:orange_shulker_box"
+			id: "20AF57A3BF0E2483"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/loot give {p} loot tnw:maps/landmark"
+					icon: "minecraft:filled_map"
+					id: "1846DB14500EE4F0"
+					title: "Map to the nearest landmark you have not seen"
+					type: "command"
+				}
+				{
+					count: 4
+					id: "3A1490EB9DFD4B3B"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "4456A992525149D2"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				icon: "minecraft:orange_shulker_box"
+				id: "5A386D52A13BF8BC"
+				title: "Reach the stranded cargo ship"
+				type: "custom"
+			}]
+			title: "Wrong Side of the Sea"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6461331EAEE82618"]
+			description: [
+				"&eFind the dead town.&r"
+				""
+				"Population 4,812, corrected to 0. The evacuation buses were due at half past four. That was twenty minutes too late."
+				""
+				"Some of the people never left. Go in daylight."
+			]
+			icon: "minecraft:bell"
+			id: "247AC3E16F39B48B"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/loot give {p} loot tnw:maps/landmark"
+					icon: "minecraft:filled_map"
+					id: "57F8F1107393021A"
+					title: "Map to the nearest landmark you have not seen"
+					type: "command"
+				}
+				{
+					count: 4
+					id: "439BA947D3EA6F17"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "60939DFFE2B037C3"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				icon: "minecraft:bell"
+				id: "300A3B0501B0A60D"
+				title: "Reach the dead town"
+				type: "custom"
+			}]
+			title: "Welcome to Pleasant"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6461331EAEE82618"]
+			description: [
+				"&eFind the cooling tower.&r"
+				""
+				"It is still hot, so listen to your badge and do not swim. Without a suit you have a few minutes. Every light on the highway used to come from here."
+			]
+			icon: "minecraft:lime_stained_glass"
+			id: "3AA4A1A6926E7DA1"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/loot give {p} loot tnw:maps/landmark"
+					icon: "minecraft:filled_map"
+					id: "34CA63F7657677C1"
+					title: "Map to the nearest landmark you have not seen"
+					type: "command"
+				}
+				{
+					count: 2
+					id: "2E325916227F9BCB"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "1A5EC9E53A85465D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				icon: "minecraft:lime_stained_glass"
+				id: "61560AC284685D7E"
+				title: "Reach the cooling tower"
+				type: "custom"
+			}]
+			title: "Unit 3"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["247AC3E16F39B48B"]
+			description: [
+				"&eWalk through 4 different kinds of buildings in a dead town.&r"
+				""
+				"The diner, the petrol station, the chapel, the shop, the flats, the houses. Read the signs. Somebody is still looking for a dog called Biscuit."
+			]
+			icon: "minecraft:oak_door"
+			id: "13A066E517042D65"
+			rewards: [
+				{
+					count: 2
+					id: "47C0893498AFF975"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2F0010C10E7731AF"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "7C7F020BCD69DCD9"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				icon: "minecraft:oak_door"
+				id: "604F0516820932A9"
+				title: "Buildings visited"
+				type: "custom"
+			}]
+			title: "Main Street"
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"2E3A1874089D0AAC"
+				"37A3B49CEDF284D6"
+				"221A3A912C9C4B71"
+				"6D7C9D972E57BB26"
+				"4F05A431B785024A"
+				"20AF57A3BF0E2483"
+				"247AC3E16F39B48B"
+				"3AA4A1A6926E7DA1"
+			]
+			description: [
+				"&eFind all eight landmarks.&r"
+				""
+				"Nobody else alive has been to all of them. You could draw the map now. You are the map now."
+			]
+			hide_dependency_lines: true
+			icon: "minecraft:filled_map"
+			id: "7C669965BF68DB3D"
+			rewards: [
+				{
+					count: 2
+					id: "2C142EB5F9995855"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "2A5A441C23E9CC4F"
+					item: "minecraft:recovery_compass"
+					type: "item"
+				}
+				{
+					id: "664A75F303232D4B"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				icon: "minecraft:filled_map"
+				id: "104C7752D025A887"
+				title: "Landmarks found"
+				type: "custom"
+			}]
+			title: "I Have Seen It All"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6461331EAEE82618"]
+			description: [
+				"&eFind 5 different small ruins.&r"
+				""
+				"A phone box with no dial tone. A shopping cart a long way from any shop. Every one of them was in the middle of something."
+			]
+			icon: "minecraft:rail"
+			id: "3D1E8B5D6D09A417"
+			rewards: [
+				{
+					count: 4
+					id: "2F5791F0236F9AC7"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "6FB751B9FF4C9151"
+					item: "minecraft:torch"
+					type: "item"
+				}
+				{
+					id: "67C1F302B28EEAE0"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				icon: "minecraft:rail"
+				id: "4FB200B903491F66"
+				title: "Different small ruins found"
+				type: "custom"
+			}]
+			title: "Roadside Attractions"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3D1E8B5D6D09A417"]
+			description: [
+				"&eFind 12 different small ruins.&r"
+				""
+				"A living room without a house around it. A tank that ran out of road. A bus whose sign says the next stop is home."
+			]
+			icon: "minecraft:compass"
+			id: "659666012DB978EB"
+			rewards: [
+				{
+					count: 8
+					id: "2F14B1E01641FDF6"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "7FB2A1E7E5CE1D33"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "6EFC5AD71EA41D2D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				icon: "minecraft:compass"
+				id: "2329FF7AA79E2D44"
+				title: "Different small ruins found"
+				type: "custom"
+			}]
+			title: "Lost Property"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["659666012DB978EB"]
+			description: [
+				"&eFind 20 different small ruins.&r"
+				""
+				"There are forty of them. Half is enough to know what kind of place this was."
+			]
+			icon: "minecraft:painting"
+			id: "147776B7F44262D0"
+			rewards: [
+				{
+					count: 2
+					id: "10F4717993F4EDC9"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "51B0ECD2DBB452AC"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "1F3FF744813FFD79"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				icon: "minecraft:painting"
+				id: "530844AB00DA2A27"
+				title: "Different small ruins found"
+				type: "custom"
+			}]
+			title: "Curator"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3D1E8B5D6D09A417"]
+			description: [
+				"&eFind the phone box.&r"
+				""
+				"Pick it up if you want. Everybody does. It is the only phone box in the wasteland that still has all its glass."
+			]
+			icon: "minecraft:red_concrete"
+			id: "7C3D6A92D466F391"
+			rewards: [
+				{
+					count: 8
+					id: "7A56F853BECA01BE"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					id: "400008BC66E8D14B"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				icon: "minecraft:red_concrete"
+				id: "2AA7C9A2502BD49B"
+				title: "Reach a phone box"
+				type: "custom"
+			}]
+			title: "Dial Tone: None"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3D1E8B5D6D09A417"]
+			description: [
+				"&eFind the school bus.&r"
+				""
+				"It was ten past four, so it was on the way back. The door is open and there is nobody in it. Try to believe that they got out."
+			]
+			icon: "minecraft:yellow_concrete"
+			id: "3061D8287E5C5C1F"
+			rewards: [
+				{
+					count: 4
+					id: "3205880571AC5CB0"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "35267138DDF22802"
+					item: "minecraft:writable_book"
+					type: "item"
+				}
+				{
+					id: "5A3284E63861553D"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				icon: "minecraft:yellow_concrete"
+				id: "751DAF5F7A4D262A"
+				title: "Reach a school bus"
+				type: "custom"
+			}]
+			title: "Next Stop: Home"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3D1E8B5D6D09A417"
+				"20EBC0BFFDAFBB69"
+			]
+			description: [
+				"&eFind a hatch in the ground and climb down.&r"
+				""
+				"One bed, one chest and a very tidy shelf. Whoever dug this knew that something was coming. It is a good place to sit out a storm, so remember where it is."
+			]
+			icon: "minecraft:iron_trapdoor"
+			id: "1D6532E2B5679352"
+			rewards: [
+				{
+					id: "3D77EAAD3DD35A73"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1E82812208219184"
+					item: "minecraft:torch"
+					type: "item"
+				}
+				{
+					id: "4603A7411F0636BF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				icon: "minecraft:iron_trapdoor"
+				id: "4ADCA7189F0ADDD5"
+				title: "Climb down through a hatch"
+				type: "custom"
+			}]
+			title: "Somebody Planned Ahead"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"3D1E8B5D6D09A417"
+				"454BD292CCAAE872"
+			]
+			description: [
+				"&eFind the bomb that did not explode.&r"
+				""
+				"Your badge hears it before you see it. Look from a few steps away and do not stay. Dig up all of the green casing and the ticking stops for good."
+			]
+			icon: "minecraft:tnt"
+			id: "6A35D6AD7BB03A61"
+			rewards: [
+				{
+					count: 2
+					id: "21D63306ACBEF84A"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "499DC98B2068B557"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				icon: "minecraft:tnt"
+				id: "6132E2B4F072B3AB"
+				title: "Reach the bomb"
+				type: "custom"
+			}]
+			title: "It Never Went Off"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"6461331EAEE82618"
+				"702E9F11A3CD73E8"
+			]
+			description: [
+				"&eFind a graveyard.&r"
+				""
+				"These people died of ordinary things. After dark the ghosts come up, and they are not here to talk. Go at noon."
+			]
+			icon: "minecraft:mossy_cobblestone"
+			id: "6A438EF101B5C239"
+			rewards: [
+				{
+					id: "327E4F939A7BD469"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "3274FCBA48312EA6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				icon: "minecraft:mossy_cobblestone"
+				id: "15730CEEF1A1E829"
+				title: "Reach a graveyard"
+				type: "custom"
+			}]
+			title: "Older Than the Bombs"
+			x: 0.0d
+			y: 3.0d
+		}
+	]
+	subtitle: ["What is left of everybody else."]
+	title: "Still Standing"
+}

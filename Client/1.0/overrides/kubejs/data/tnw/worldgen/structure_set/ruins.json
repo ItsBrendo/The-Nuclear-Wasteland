@@ -1,0 +1,26 @@
+{
+  "structures": [
+    {
+      "structure": "tnw:ruins",
+      "weight": 55
+    },
+    {
+      "structure": "tnw:ruins_3",
+      "weight": 2
+    },
+    {
+      "structure": "tnw:ruins_6",
+      "weight": 2
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 15,
+    "separation": 7,
+    "salt": 405220117,
+    "exclusion_zone": {
+      "other_set": "tnw:landmarks",
+      "chunk_count": 3
+    }
+  }
+}

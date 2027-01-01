@@ -2,13 +2,19 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "exodus_protocol"
-	group: ""
+	group: "22783FF3D7602C03"
+	hide_quest_details_until_startable: true
 	id: "24B4727734CB8AF5"
-	order_index: 5
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["Buried beneath the dust and wreckage lies a table of impossible design. The last tool mankind used to reach beyond the sky."]
+			dependencies: ["19C58D219020C9AE"]
+			description: [
+				"&eBuild a NASA Workbench.&r"
+				""
+				"Nobody flies by hand. The workbench needs the Guidance Computer out of Hale's silo, and Hale kept it on him. One is enough for every rocket you will ever build."
+			]
 			id: "5502889C7558FFDE"
 			rewards: [
 				{
@@ -34,7 +40,11 @@
 		}
 		{
 			dependencies: ["5502889C7558FFDE"]
-			description: ["To fly beyond the clouds, first you must shape the shell that will defy them."]
+			description: [
+				"&eMake every part of the first rocket.&r"
+				""
+				"To fly beyond the clouds, first you must shape the shell that will defy them."
+			]
 			id: "170D500C23352915"
 			rewards: [
 				{
@@ -85,7 +95,11 @@
 		}
 		{
 			dependencies: ["170D500C23352915"]
-			description: ["The shell is complete. Now give it fuel, and aim it at the stars."]
+			description: [
+				"&ePut the first rocket together.&r"
+				""
+				"The shell is complete. Now give it fuel, and aim it at the stars."
+			]
 			id: "19D62393A4F19924"
 			rewards: [
 				{
@@ -115,7 +129,11 @@
 		}
 		{
 			dependencies: ["19D62393A4F19924"]
-			description: ["A rocket needs solid ground beneath it, and there is little of that left. Lay nine launch pads in a three by three square, out in the open, with nothing but fog above."]
+			description: [
+				"&eMake a launch pad.&r"
+				""
+				"A rocket needs solid ground beneath it, and there is little of that left. One launch pad unfolds into a three by three square. Lay it out in the open, with nothing but fog above."
+			]
 			id: "57996403646F4F4D"
 			rewards: [
 				{
@@ -130,21 +148,25 @@
 					xp: 75
 				}
 			]
-			tasks: [
-				{
-					count: 9L
-					id: "1B2BA285C92D9A0E"
-					item: { Count: 9, id: "ad_astra:launch_pad" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "1B2BA285C92D9A0E"
+				item: "ad_astra:launch_pad"
+				type: "item"
+			}]
 			title: "Somewhere to Stand"
 			x: 7.5d
 			y: -1.5d
 		}
 		{
-			dependencies: ["19D62393A4F19924"]
-			description: ["The old world ran on oil and it burned for it. Refine what is left into something that burns hotter. Grime Balls from the Otherside can be melted down into oil."]
+			dependencies: [
+				"19D62393A4F19924"
+				"29AD362EE02FC65D"
+			]
+			description: [
+				"&eBuild a Fuel Refinery.&r"
+				""
+				"Melt Grime Balls from the Otherside into oil in a Magma Crucible, then refine the oil into fuel. Thirty of them fuel one launch."
+			]
 			id: "764BC467280F9C2A"
 			rewards: [
 				{
@@ -159,20 +181,22 @@
 					xp: 100
 				}
 			]
-			tasks: [
-				{
-					id: "5360069447229E31"
-					item: "ad_astra:fuel_refinery"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "5360069447229E31"
+				item: "ad_astra:fuel_refinery"
+				type: "item"
+			}]
 			title: "Liquid Fire"
 			x: 7.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["19D62393A4F19924"]
-			description: ["There is no air up there, poisoned or otherwise. Build an Oxygen Loader, fill your suit before you leave, and check the seals twice."]
+			description: [
+				"&eBuild an Oxygen Loader and make a Space Suit.&r"
+				""
+				"There is no air up there, poisoned or otherwise. Build an Oxygen Loader and fill your suit before you leave. A full suit lasts about 12 minutes. Fill a few Gas Tanks too, and right click one to refill your suit."
+			]
 			id: "7FD5ABE6D0C14FB6"
 			rewards: [
 				{
@@ -224,7 +248,11 @@
 				"764BC467280F9C2A"
 				"7FD5ABE6D0C14FB6"
 			]
-			description: ["Below you, the wasteland shrinks to a yellow smear. For the first time since the blast, the sky is clear. Pack another launch pad and enough fuel for the trip home."]
+			description: [
+				"&eFly to the Moon.&r"
+				""
+				"Below you, the wasteland shrinks to a yellow smear. For the first time since the blast, the sky is clear. Pack another launch pad and three buckets of fuel for the trip home."
+			]
 			id: "5B47548382DC17BB"
 			rewards: [
 				{
@@ -239,21 +267,23 @@
 					xp: 300
 				}
 			]
-			tasks: [
-				{
-					dimension: "ad_astra:moon"
-					id: "722F5DB1853E63B8"
-					title: "Land on the Moon"
-					type: "dimension"
-				}
-			]
+			tasks: [{
+				dimension: "ad_astra:moon"
+				id: "722F5DB1853E63B8"
+				title: "Land on the Moon"
+				type: "dimension"
+			}]
 			title: "One Small Step"
 			x: 10.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["5B47548382DC17BB"]
-			description: ["The dust here hides a metal Earth never had. Mine Desh and smelt it down. It is the only thing strong enough to carry you further."]
+			description: [
+				"&eSmelt 16 Desh.&r"
+				""
+				"The dust here hides a metal Earth never had. Mine Desh and smelt it down. It is the only thing strong enough to carry you further."
+			]
 			id: "31BF57CCBB320A60"
 			rewards: [
 				{
@@ -268,21 +298,23 @@
 					xp: 150
 				}
 			]
-			tasks: [
-				{
-					count: 16L
-					id: "1772C059536ACD08"
-					item: { Count: 16, id: "ad_astra:desh_ingot" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 16L
+				id: "1772C059536ACD08"
+				item: { Count: 16, id: "ad_astra:desh_ingot" }
+				type: "item"
+			}]
 			title: "Moon Metal"
 			x: 12.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["31BF57CCBB320A60"]
-			description: ["A sealed room, a humming machine, and a breath you did not have to carry with you. The first shelter humanity has built since the end."]
+			description: [
+				"&eBuild an Oxygen Distributor.&r"
+				""
+				"A sealed room, a humming machine, and a breath you did not have to carry with you. The first shelter humanity has built since the end."
+			]
 			id: "15526E240B03E7B0"
 			optional: true
 			rewards: [
@@ -298,20 +330,25 @@
 					xp: 200
 				}
 			]
-			tasks: [
-				{
-					id: "5C9022D9BA1227B6"
-					item: "ad_astra:oxygen_distributor"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "5C9022D9BA1227B6"
+				item: "ad_astra:oxygen_distributor"
+				type: "item"
+			}]
 			title: "Breathing Room"
 			x: 12.5d
 			y: 2.0d
 		}
 		{
-			dependencies: ["31BF57CCBB320A60"]
-			description: ["Your first rocket was a leap. This one is a journey. Rebuild it in Desh and point it at the red light on the horizon."]
+			dependencies: [
+				"31BF57CCBB320A60"
+				"6A26847741816166"
+			]
+			description: [
+				"&eBuild the second rocket.&r"
+				""
+				"Your first rocket was a leap. This one is a journey. Wren went on to Glacio, and Mars is the first stop on the way."
+			]
 			id: "78060CCD4529AF10"
 			rewards: [
 				{
@@ -326,20 +363,22 @@
 					xp: 300
 				}
 			]
-			tasks: [
-				{
-					id: "31C108380586F6AE"
-					item: "ad_astra:tier_2_rocket"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "31C108380586F6AE"
+				item: "ad_astra:tier_2_rocket"
+				type: "item"
+			}]
 			title: "The Long Burn"
 			x: 15.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["78060CCD4529AF10"]
-			description: ["Another dead world, but this one died on its own. Nobody did this to Mars."]
+			description: [
+				"&eFly to Mars.&r"
+				""
+				"Another dead world, but this one died on its own. Nobody did this to Mars."
+			]
 			id: "516D7E000FB5E0CE"
 			rewards: [
 				{
@@ -353,21 +392,23 @@
 					xp: 400
 				}
 			]
-			tasks: [
-				{
-					dimension: "ad_astra:mars"
-					id: "79C8A278ED40AEEC"
-					title: "Land on Mars"
-					type: "dimension"
-				}
-			]
+			tasks: [{
+				dimension: "ad_astra:mars"
+				id: "79C8A278ED40AEEC"
+				title: "Land on Mars"
+				type: "dimension"
+			}]
 			title: "Red Silence"
 			x: 17.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["516D7E000FB5E0CE"]
-			description: ["Ostrum runs deep under the rust. Dig for it, smelt it, and keep moving."]
+			description: [
+				"&eSmelt 16 Ostrum.&r"
+				""
+				"Ostrum runs deep under the rust. Dig for it, smelt it, and keep moving."
+			]
 			id: "3961912137957501"
 			rewards: [
 				{
@@ -382,21 +423,23 @@
 					xp: 200
 				}
 			]
-			tasks: [
-				{
-					count: 16L
-					id: "56DA9ADCF6D43F1B"
-					item: { Count: 16, id: "ad_astra:ostrum_ingot" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 16L
+				id: "56DA9ADCF6D43F1B"
+				item: { Count: 16, id: "ad_astra:ostrum_ingot" }
+				type: "item"
+			}]
 			title: "Blood of Mars"
 			x: 20.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["3961912137957501"]
-			description: ["The inner planets are closer to the fire than Earth ever was. Your third rocket has to survive what the wasteland never threw at you."]
+			description: [
+				"&eBuild the third rocket and the Netherite Space Suit.&r"
+				""
+				"The inner planets are closer to the fire than Earth ever was. &eYour Space Suit burns away there in seconds.&r Build the Netherite Space Suit from Ostrum and netherite armour before you fly."
+			]
 			id: "59A31754B49F9B94"
 			rewards: [
 				{
@@ -417,6 +460,26 @@
 					item: "ad_astra:tier_3_rocket"
 					type: "item"
 				}
+				{
+					id: "4D1C7A90E35B2F01"
+					item: "ad_astra:netherite_space_helmet"
+					type: "item"
+				}
+				{
+					id: "4D1C7A90E35B2F02"
+					item: "ad_astra:netherite_space_suit"
+					type: "item"
+				}
+				{
+					id: "4D1C7A90E35B2F03"
+					item: "ad_astra:netherite_space_pants"
+					type: "item"
+				}
+				{
+					id: "4D1C7A90E35B2F04"
+					item: "ad_astra:netherite_space_boots"
+					type: "item"
+				}
 			]
 			title: "Into the Furnace"
 			x: 22.5d
@@ -424,7 +487,11 @@
 		}
 		{
 			dependencies: ["59A31754B49F9B94"]
-			description: ["No fog, no rain, no shade. Only the sun, filling half the sky."]
+			description: [
+				"&eFly to Mercury.&r"
+				""
+				"No fog, no rain, no shade. Only the sun, filling half the sky."
+			]
 			id: "388FE9A09A8EA7C1"
 			optional: true
 			rewards: [
@@ -440,21 +507,23 @@
 					xp: 300
 				}
 			]
-			tasks: [
-				{
-					dimension: "ad_astra:mercury"
-					id: "14A9CD40709BA696"
-					title: "Land on Mercury"
-					type: "dimension"
-				}
-			]
+			tasks: [{
+				dimension: "ad_astra:mercury"
+				id: "14A9CD40709BA696"
+				title: "Land on Mercury"
+				type: "dimension"
+			}]
 			title: "Scorched Messenger"
 			x: 22.5d
 			y: 2.0d
 		}
 		{
 			dependencies: ["59A31754B49F9B94"]
-			description: ["Yellow clouds. Burning rain. For a moment you wonder if you ever left home."]
+			description: [
+				"&eFly to Venus.&r"
+				""
+				"Yellow clouds. Burning rain. For a moment you wonder if you ever left home."
+			]
 			id: "101FD0DD60EE19C6"
 			rewards: [
 				{
@@ -468,21 +537,23 @@
 					xp: 500
 				}
 			]
-			tasks: [
-				{
-					dimension: "ad_astra:venus"
-					id: "323DA1883AF4E9A1"
-					title: "Land on Venus"
-					type: "dimension"
-				}
-			]
+			tasks: [{
+				dimension: "ad_astra:venus"
+				id: "323DA1883AF4E9A1"
+				title: "Land on Venus"
+				type: "dimension"
+			}]
 			title: "Acid Skies"
 			x: 25.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["101FD0DD60EE19C6"]
-			description: ["Calorite forms only where nothing should be able to last. Neither should you, yet here you are."]
+			description: [
+				"&eSmelt 16 Calorite.&r"
+				""
+				"Calorite forms only where nothing should be able to last. Neither should you, yet here you are."
+			]
 			id: "1694E85733A12F0A"
 			rewards: [
 				{
@@ -497,21 +568,23 @@
 					xp: 250
 				}
 			]
-			tasks: [
-				{
-					count: 16L
-					id: "755E244010822571"
-					item: { Count: 16, id: "ad_astra:calorite_ingot" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 16L
+				id: "755E244010822571"
+				item: { Count: 16, id: "ad_astra:calorite_ingot" }
+				type: "item"
+			}]
 			title: "Heart of Venus"
 			x: 27.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["1694E85733A12F0A"]
-			description: ["This is the ship that does not need to come back."]
+			description: [
+				"&eBuild the last rocket.&r"
+				""
+				"This is the ship that does not need to come back."
+			]
 			id: "1D7827C7EF0AA705"
 			rewards: [
 				{
@@ -526,20 +599,22 @@
 					xp: 500
 				}
 			]
-			tasks: [
-				{
-					id: "55567296122058E0"
-					item: "ad_astra:tier_4_rocket"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "55567296122058E0"
+				item: "ad_astra:tier_4_rocket"
+				type: "item"
+			}]
 			title: "The Last Rocket"
 			x: 30.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["1D7827C7EF0AA705"]
-			description: ["Another star. Snow under your boots, clean and white, with no fog above it. You were underground when the world ended. You are standing in the open as a new one starts."]
+			description: [
+				"&eFly to Glacio.&r"
+				""
+				"Another star. Snow under your boots, clean and white, with no fog above it. You were underground when the world ended. You are standing in the open as a new one starts."
+			]
 			id: "19BCE2E002B7EAEA"
 			rewards: [
 				{
@@ -553,20 +628,24 @@
 					xp: 1000
 				}
 			]
-			tasks: [
-				{
-					dimension: "ad_astra:glacio"
-					id: "58489EC355A099CD"
-					title: "Reach Glacio"
-					type: "dimension"
-				}
-			]
+			tasks: [{
+				dimension: "ad_astra:glacio"
+				id: "58489EC355A099CD"
+				title: "Reach Glacio"
+				type: "dimension"
+			}]
 			title: "A Place to Begin Again"
 			x: 32.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["19BCE2E002B7EAEA"]
+			description: [
+				"&eLook back at the way you came.&r"
+				""
+				"The mine, the mast, the shelter, the silo, the Moon, and four worlds after it. Nobody else has ever gone this far to say hello."
+			]
+			icon: "minecraft:spyglass"
 			id: "1CB545C415EA2ABF"
 			rewards: [
 				{
@@ -581,17 +660,17 @@
 					xp: 500
 				}
 			]
-			tasks: [
-				{
-					id: "14C5E32D40D0B9C8"
-					title: "Complete Chapter"
-					type: "checkmark"
-				}
-			]
-			title: "Chapter Complete"
+			subtitle: "Next: back to Wren"
+			tasks: [{
+				id: "14C5E32D40D0B9C8"
+				title: "It was worth it"
+				type: "checkmark"
+			}]
+			title: "Nowhere Left to Run"
 			x: 35.0d
 			y: 0.0d
 		}
 	]
+	subtitle: ["The way up."]
 	title: "Exodus Protocol"
 }

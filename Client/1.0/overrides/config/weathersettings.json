@@ -1,7 +1,7 @@
 {
   "skipWeatherOnSleep": {
     "desc:": "Whether to skip weather after sleeping: default:false",
-    "skipWeatherOnSleep": true
+    "skipWeatherOnSleep": false
   },
   "clearWeatherCommand": {
     "desc:": "Command for clean weather",
@@ -20,7 +20,7 @@
         },
         "thunder": {
           "command": "weather thunder",
-          "weight": 100,
+          "weight": 0,
           "duration": 200,
           "clearDuration": 3600
         }

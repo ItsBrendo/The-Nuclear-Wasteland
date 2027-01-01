@@ -3,11 +3,11 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "forging_the_future"
-	group: ""
+	group: "609FEB73B7C8FF7F"
 	hide_quest_details_until_startable: true
 	icon: "mekanism:energized_smelter"
 	id: "3EC290315A7F0A26"
-	order_index: 1
+	order_index: 12
 	quest_links: [ ]
 	quests: [
 		{
@@ -15,7 +15,11 @@
 				"5169C721247FEA53"
 				"2BDDED64A551238B"
 			]
-			description: ["This isn’t just a machine—it’s the core of everything to come. The Metallurgic Infuser will open paths to refined alloys, circuits, and a future beyond fire and stone. Without it, your progress ends here."]
+			description: [
+				"&eBuild a Metallurgic Infuser.&r"
+				""
+				"This isn't just a machine, it's the core of everything to come. The Metallurgic Infuser will open paths to refined alloys, circuits, and a future beyond fire and stone. Without it, your progress ends here."
+			]
 			id: "681850369FCAEEFE"
 			rewards: [
 				{
@@ -45,7 +49,11 @@
 				"5169C721247FEA53"
 				"5BC3577AB909F06C"
 			]
-			description: ["No machine functions without a brain. The Basic Control Circuit is your first. Learn it well—you’ll be crafting hundreds before you’re through."]
+			description: [
+				"&eMake a Basic Control Circuit.&r"
+				""
+				"No machine functions without a brain. The Basic Control Circuit is your first. Learn it well, you'll be crafting hundreds before you're through."
+			]
 			id: "6D6B9FA39EDFD14C"
 			rewards: [
 				{
@@ -75,7 +83,11 @@
 				"3F982E52FABA31B0"
 				"241D5E73B3F476F7"
 			]
-			description: ["Infuse iron with redstone to create a stable, flexible alloy. It’s the base of everything advanced."]
+			description: [
+				"&eMake an Infused Alloy.&r"
+				""
+				"Infuse iron with redstone to create a stable, flexible alloy. It's the base of everything advanced."
+			]
 			id: "4B8F898574A09CF2"
 			rewards: [
 				{
@@ -102,7 +114,11 @@
 		}
 		{
 			dependencies: ["5BC3577AB909F06C"]
-			description: ["With power comes potential—and destruction. The Crusher lets you turn gravel to sand, leaves to fuel, and metal to dust. Welcome to proper processing."]
+			description: [
+				"&eBuild a Crusher.&r"
+				""
+				"With power comes potential, and destruction. The Crusher lets you turn gravel to sand, leaves to fuel, and metal to dust. Welcome to proper processing."
+			]
 			id: "4AE02AC921B7C9FB"
 			rewards: [
 				{
@@ -129,7 +145,11 @@
 		}
 		{
 			dependencies: ["6D6B9FA39EDFD14C"]
-			description: ["A flexible core of stored energy. The Energy Tablet is used in countless machines—compact, reliable, and just the beginning."]
+			description: [
+				"&eCharge an Energy Tablet to 100,000 FE.&r"
+				""
+				"A flexible core of stored energy. The Energy Tablet is used in countless machines, compact, reliable, and just the beginning. Charge it to at least 100,000 FE, a quarter full: put it in the power slot of a Heat Generator that is burning coal and wait about a minute. It takes about a dozen coal."
+			]
 			id: "241D5E73B3F476F7"
 			rewards: [
 				{
@@ -146,9 +166,10 @@
 			]
 			size: 1.0d
 			tasks: [{
+				icon: "mekanism:energy_tablet"
 				id: "215F795E258B5119"
-				item: "mekanism:energy_tablet"
-				type: "item"
+				title: "Energy Tablet with at least 100,000 FE"
+				type: "custom"
 			}]
 			title: "Power in Your Hands"
 			x: -9.5d
@@ -156,7 +177,13 @@
 		}
 		{
 			dependencies: ["4B8F898574A09CF2"]
-			description: ["The world may be still, but the skies still stir. The Wind Generator offers clean, quiet power—if you can build high enough."]
+			description: [
+				"&eBuild a Wind Generator.&r"
+				""
+				"The world may be still, but the skies still stir. The Wind Generator needs no fuel and turns day and night, in any weather."
+				""
+				"Give it open sky. Near the ground it runs two basic machines. The higher you build, the more it makes, up to eight at the top of the world."
+			]
 			id: "109B0052B68256CB"
 			rewards: [
 				{
@@ -183,7 +210,13 @@
 		}
 		{
 			dependencies: ["109B0052B68256CB"]
-			description: ["With Crusher-made sand turned into glass, it’s time to look upward. Build a Solar Generator and harness the sky itself."]
+			description: [
+				"&eBuild a Solar Generator.&r"
+				""
+				"With Crusher-made sand turned into glass, it's time to look upward. Build a Solar Generator and harness the sky itself."
+				""
+				"It almost runs one basic machine in daylight, makes very little in a storm and nothing at night. Store the day in an Energy Cube."
+			]
 			id: "37CEE49EA1F62019"
 			rewards: [
 				{
@@ -210,7 +243,11 @@
 		}
 		{
 			dependencies: ["37CEE49EA1F62019"]
-			description: ["Your old panels flickered at dusk—this one hums through the fog. The Advanced Solar Generator doesn’t just survive the wasteland—it thrives in it."]
+			description: [
+				"&eBuild an Advanced Solar Generator.&r"
+				""
+				"Six times the power of the small one, enough for five basic machines. It still sleeps at night, so keep an Energy Cube next to it."
+			]
 			id: "5307441A34C50114"
 			rewards: [
 				{
@@ -237,7 +274,13 @@
 		}
 		{
 			dependencies: ["681850369FCAEEFE"]
-			description: ["Before you get steel, you need Enriched Iron. Infuse your raw iron and watch it evolve."]
+			description: [
+				"&eMake Enriched Iron.&r"
+				""
+				"Before you get steel, you need Enriched Iron. Put iron ingots and coal in the Metallurgic Infuser and watch the iron evolve."
+				""
+				"The coal in the Infuser is an ingredient, one for each ingot. It does not run the machine. Power does, and that comes from a generator standing against it, with its own coal."
+			]
 			id: "1F5981FB9950ED02"
 			rewards: [
 				{
@@ -264,7 +307,11 @@
 		}
 		{
 			dependencies: ["109B0052B68256CB"]
-			description: ["Power is useless if it can’t move. These basic cables carry energy where you need it—efficient, expandable, and critical to any setup."]
+			description: [
+				"&eMake a Universal Cable.&r"
+				""
+				"Power is useless if it can't move. These basic cables carry energy where you need it, efficient, expandable, and critical to any setup."
+			]
 			id: "76AAACF49FD45B3E"
 			rewards: [
 				{
@@ -291,7 +338,11 @@
 		}
 		{
 			dependencies: ["02EA9AE0BA6B3AD4"]
-			description: ["It’s not enough to store—now you can move items automatically. Route drops, feed machines, and build early automation networks."]
+			description: [
+				"&eMake a Logistical Transporter.&r"
+				""
+				"It's not enough to store, now you can move items automatically. Route drops, feed machines, and build early automation networks."
+			]
 			id: "45A3B89B94F00340"
 			rewards: [
 				{
@@ -318,7 +369,11 @@
 		}
 		{
 			dependencies: ["76AAACF49FD45B3E"]
-			description: ["Fluids need just as much control as power or items. Mechanical Pipes let you automate liquid transfer—vital for fuel, water, or chemicals."]
+			description: [
+				"&eMake a Mechanical Pipe.&r"
+				""
+				"Fluids need just as much control as power or items. Mechanical Pipes let you automate liquid transfer, vital for fuel, water, or chemicals."
+			]
 			id: "02EA9AE0BA6B3AD4"
 			rewards: [
 				{
@@ -345,7 +400,11 @@
 		}
 		{
 			dependencies: ["1F5981FB9950ED02"]
-			description: ["Smelt Enriched Iron to produce Steel Dust, then fire it. Steel is your gateway to serious machinery."]
+			description: [
+				"&eMake a steel ingot.&r"
+				""
+				"Infuse Enriched Iron with coal a second time to get Steel Dust, then fire it in a furnace. Steel is your gateway to serious machinery."
+			]
 			id: "2E9E279C5AB267EF"
 			rewards: [
 				{
@@ -372,7 +431,11 @@
 		}
 		{
 			dependencies: ["2E9E279C5AB267EF"]
-			description: ["This is the skeleton of every advanced machine. Steel, glass, and circuits—simple parts that hold powerful potential."]
+			description: [
+				"&eMake a Steel Casing.&r"
+				""
+				"This is the skeleton of every advanced machine. Steel, glass, and circuits, simple parts that hold powerful potential."
+			]
 			id: "5BC3577AB909F06C"
 			rewards: [
 				{
@@ -399,7 +462,11 @@
 		}
 		{
 			dependencies: ["5BC3577AB909F06C"]
-			description: ["Why waste wood? The Precision Sawmill turns logs into extra planks—and sometimes even sawdust. It’s precise, efficient, and a staple of smart industry."]
+			description: [
+				"&eBuild a Precision Sawmill.&r"
+				""
+				"Why waste wood? The Precision Sawmill turns logs into extra planks, and sometimes even sawdust. It's precise, efficient, and a staple of smart industry."
+			]
 			id: "18C971D3FC6416C3"
 			rewards: [
 				{
@@ -425,14 +492,21 @@
 			y: -12.0d
 		}
 		{
-			dependencies: ["76AAACF49FD45B3E"]
-			description: ["Generation is just the start—now you need somewhere to store that energy. The Basic Energy Cube acts as a power bank for your growing grid."]
+			dependencies: [
+				"76AAACF49FD45B3E"
+				"2A4ADDD515875240"
+			]
+			description: [
+				"&eUpgrade to an Advanced Energy Cube.&r"
+				""
+				"Four times the storage of the Basic one. Right-click a side with a Configurator to choose where the power goes in and out."
+			]
 			id: "58365B0596F4E0B7"
 			rewards: [
 				{
-					count: 16
+					count: 8
 					id: "57BFBFFA46C60365"
-					item: "minecraft:redstone"
+					item: "mekanism:alloy_infused"
 					type: "item"
 				}
 				{
@@ -444,7 +518,7 @@
 			size: 1.0d
 			tasks: [{
 				id: "58F58CC6FADB85FC"
-				item: "mekanism:basic_energy_cube"
+				item: "mekanism:advanced_energy_cube"
 				type: "item"
 			}]
 			title: "Power Reserve"
@@ -453,7 +527,11 @@
 		}
 		{
 			dependencies: ["5BC3577AB909F06C"]
-			description: ["It begins here. The Enrichment Chamber doubles your ores and opens the gateway to every Mekanism upgrade. No steel casing, no progress."]
+			description: [
+				"&eBuild an Enrichment Chamber.&r"
+				""
+				"It begins here. The Enrichment Chamber doubles your ores and opens the gateway to every Mekanism upgrade. No steel casing, no progress."
+			]
 			id: "2161834C762EA74D"
 			rewards: [
 				{
@@ -480,7 +558,11 @@
 		}
 		{
 			dependencies: ["5BC3577AB909F06C"]
-			description: ["Faster, cleaner, and upgradeable. The Energized Smelter puts your old furnace to shame and fits neatly into any automation chain."]
+			description: [
+				"&eBuild an Energized Smelter.&r"
+				""
+				"Faster, cleaner, and upgradeable. The Energized Smelter puts your old furnace to shame and fits neatly into any automation chain."
+			]
 			id: "190B9F094049D21C"
 			rewards: [
 				{
@@ -506,7 +588,17 @@
 			y: -15.0d
 		}
 		{
-			description: ["Simple, reliable, and warm—your first generator uses heat to produce power. It won’t take you far, but it will light the path to real technology."]
+			dependencies: [
+				"3F982E52FABA31B0"
+				"380811863626D77F"
+			]
+			description: [
+				"&eBuild a Heat Generator.&r"
+				""
+				"It burns coal, or warms itself on lava next to it. Power comes out of its front, so put a machine right against that side. You need no cables yet."
+				""
+				"It is strong but hungry: one coal makes about two infused ingots. A &eCoal Generator&r is slower and far thriftier. One coal makes eight, and it feeds machines on every side. All it takes is a furnace, iron and two blocks of coal."
+			]
 			id: "2BDDED64A551238B"
 			rewards: [
 				{
@@ -532,7 +624,11 @@
 		}
 		{
 			dependencies: ["2BDDED64A551238B"]
-			description: ["Your generators are running, but your power still drains quickly. Craft a Basic Energy Cube to store surplus energy and keep the lights on."]
+			description: [
+				"&eBuild a Basic Energy Cube.&r"
+				""
+				"A generator only helps while it is burning. A Basic Energy Cube keeps what it makes, so the machines run through the night."
+			]
 			id: "2A4ADDD515875240"
 			rewards: [
 				{
@@ -552,20 +648,29 @@
 				item: "mekanism:basic_energy_cube"
 				type: "item"
 			}]
-			title: "Stored Power"
+			title: "Keep the Lights On"
 			x: -21.5d
 			y: -12.0d
 		}
 		{
 			dependencies: [
-				"3FDB63EB060A2B12"
 				"58365B0596F4E0B7"
+				"2161834C762EA74D"
+				"190B9F094049D21C"
+				"4AE02AC921B7C9FB"
+				"45A3B89B94F00340"
 			]
-			description: ["You have completed all currently available quests for this chapter. It is recommended you start the \"&oFragments Of Control&r\" chapter next."]
+			description: [
+				"&eLook at your base from outside at night.&r"
+				""
+				"There is a light on in the wasteland, and you made it. Next to it are the three chapters that build on this one: Half-Life for the suit, Fragments of Control for storage and Critical Mass for much more power."
+			]
+			hide_dependency_lines: true
+			icon: "minecraft:redstone_lamp"
 			id: "15D7A78277A4CEEC"
 			rewards: [
 				{
-					count: 16
+					count: 8
 					id: "3D815C9AB010EE88"
 					item: "mekanism:ingot_steel"
 					type: "item"
@@ -582,16 +687,204 @@
 					xp: 200
 				}
 			]
-			subtitle: "More quests being added each update!"
 			tasks: [{
 				id: "1D40882ADA71E102"
-				title: "Complete Chapter"
+				title: "It is mine"
 				type: "checkmark"
 			}]
-			title: "Chapter Complete"
+			title: "The Lights Are On"
 			x: 0.5d
 			y: -13.5d
 		}
+		{
+			dependencies: ["6D6B9FA39EDFD14C"]
+			description: [
+				"&eMake a Configurator.&r"
+				""
+				"Right-click a machine with it to choose which side takes items in and which side gives them out. Hold Shift and scroll to change its mode. Half of all machine problems end here."
+			]
+			id: "3047FB24AB0DA63B"
+			rewards: [
+				{
+					count: 16
+					id: "17DD16C3CF077813"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "7720CE0D1429DAD9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "5D72360A66323FD8"
+				item: "mekanism:configurator"
+				type: "item"
+			}]
+			title: "Which Side Is Which"
+			x: -11.5d
+			y: -15.0d
+		}
+		{
+			dependencies: [
+				"2161834C762EA74D"
+				"0439393F8054830A"
+			]
+			description: [
+				"&eMake an Advanced and an Elite Control Circuit.&r"
+				""
+				"Better machines need better circuits. Infused Alloy makes the first, and diamonds in the Metallurgic Infuser make the alloy for the second."
+			]
+			id: "29A83FDC4DB56013"
+			rewards: [
+				{
+					count: 8
+					id: "66C0DC258E3D9910"
+					item: "mekanism:alloy_infused"
+					type: "item"
+				}
+				{
+					id: "49EB369CEEBCBF8F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "70C9A5905FF32210"
+					item: "mekanism:advanced_control_circuit"
+					type: "item"
+				}
+				{
+					id: "1D6FAC0FF729F943"
+					item: "mekanism:elite_control_circuit"
+					type: "item"
+				}
+			]
+			title: "Better Brains"
+			x: -14.5d
+			y: -16.5d
+		}
+		{
+			dependencies: ["29A83FDC4DB56013"]
+			description: [
+				"&eBuild a Purification Chamber.&r"
+				""
+				"One raw ore becomes three ingots, if you feed the chamber oxygen. An Electrolytic Separator makes oxygen out of water."
+			]
+			id: "203CFFB3D0E549DB"
+			rewards: [
+				{
+					count: 16
+					id: "5B16B744AD4B0C5D"
+					item: "minecraft:raw_iron"
+					type: "item"
+				}
+				{
+					id: "17773C01968468E5"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "21E5DA18606C0B80"
+					item: "mekanism:purification_chamber"
+					type: "item"
+				}
+				{
+					id: "3D76B03EA43D82E6"
+					item: "mekanism:electrolytic_separator"
+					type: "item"
+				}
+			]
+			title: "Three for One"
+			x: -12.5d
+			y: -16.5d
+		}
+		{
+			dependencies: ["203CFFB3D0E549DB"]
+			description: [
+				"&eBuild a Digital Miner.&r"
+				""
+				"You were a miner once. This one digs exactly what you tell it to, through solid rock, and never asks what is making that noise."
+			]
+			id: "43EF4FB7145FCF23"
+			rewards: [
+				{
+					count: 4
+					id: "1302636A64E1904C"
+					item: "mekanism:alloy_reinforced"
+					type: "item"
+				}
+				{
+					id: "3928621B739034E1"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				id: "2BC3B9CBF8531D83"
+				item: "mekanism:digital_miner"
+				type: "item"
+			}]
+			title: "The Miner Who Never Sleeps"
+			x: -10.5d
+			y: -16.5d
+		}
+		{
+			dependencies: [
+				"43EF4FB7145FCF23"
+				"21C7443421E3B67C"
+			]
+			description: [
+				"&eBuild all four pieces of the MekaSuit.&r"
+				""
+				"The end of the armour question. Modules do the work, power does the rest."
+			]
+			id: "4CB1E38671400F6F"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "55F6003EB4E76E94"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "1EBBE7FF4BAD725D"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					id: "102741EAFDEE263D"
+					item: "mekanism:mekasuit_helmet"
+					type: "item"
+				}
+				{
+					id: "6510221347D2A61A"
+					item: "mekanism:mekasuit_bodyarmor"
+					type: "item"
+				}
+				{
+					id: "528A7716F8B0F72A"
+					item: "mekanism:mekasuit_pants"
+					type: "item"
+				}
+				{
+					id: "11516765FB34BF6D"
+					item: "mekanism:mekasuit_boots"
+					type: "item"
+				}
+			]
+			title: "Walking Reactor"
+			x: -8.5d
+			y: -16.5d
+		}
 	]
+	subtitle: ["Mekanism: from one coal fire to a base that runs itself."]
 	title: "Forging The Future"
 }

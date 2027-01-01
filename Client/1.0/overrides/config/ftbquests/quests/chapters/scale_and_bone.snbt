@@ -1,0 +1,392 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "scale_and_bone"
+	group: "6DB9B04297A857A7"
+	hide_quest_details_until_startable: true
+	icon: "iceandfire:dragonbone"
+	id: "3332D2091AAEC4BD"
+	order_index: 18
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0439393F8054830A"]
+			description: [
+				"&eFind 2 Fire Lilies.&r"
+				""
+				"Fire Lilies grow where something very hot has slept. Black stone, piles of gold and no birds for a kilometre are worse signs."
+				""
+				"Dragons nest far from where you started. Look at least a thousand blocks out."
+			]
+			id: "1DC6ECA2C030A430"
+			rewards: [
+				{
+					id: "7A087BC806E32A8F"
+					item: "minecraft:bucket"
+					type: "item"
+				}
+				{
+					id: "647E8DB63E2D2AED"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 2L
+				id: "157127EA216FB08D"
+				item: { Count: 2, id: "iceandfire:fire_lily" }
+				type: "item"
+			}]
+			title: "Scorched Earth"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1DC6ECA2C030A430"]
+			description: [
+				"&eSmelt 16 silver.&r"
+				""
+				"Dragons do not care about iron. Silver is what the old stories used, and the ground here is full of it."
+			]
+			id: "54F86203CABC1BD5"
+			rewards: [
+				{
+					count: 8
+					id: "39E4CBE470CC5393"
+					item: "thermal:silver_ingot"
+					type: "item"
+				}
+				{
+					id: "2F8A7010EB2311AF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "18AB5161C6585EE1"
+				item: { Count: 16, id: "thermal:silver_ingot" }
+				type: "item"
+			}]
+			title: "Silver Lining"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["54F86203CABC1BD5"]
+			description: [
+				"&ePack 8 golden apples, a bow and a Brewing Stand.&r"
+				""
+				"Netherite if you have it, diamond if you do not, and a bow either way. Brew Fire Resistance. A sleeping dragon is a gift, and you only get to open it once."
+			]
+			id: "1D12458E926ABE08"
+			rewards: [
+				{
+					count: 4
+					id: "4466975E118F97B8"
+					item: "minecraft:magma_cream"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "7EAA3014B3431EEB"
+					item: "minecraft:spectral_arrow"
+					type: "item"
+				}
+				{
+					id: "7C6A37D0D3999428"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "69FDD9AE1DD11154"
+					item: { Count: 8, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					id: "30A51C0C4C16E8B5"
+					item: "minecraft:bow"
+					type: "item"
+				}
+				{
+					id: "383106390A6E7154"
+					item: "minecraft:brewing_stand"
+					type: "item"
+				}
+			]
+			title: "Fireproof"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D12458E926ABE08"]
+			description: [
+				"&eKill a Fire Dragon.&r"
+				""
+				"Kill a Fire Dragon. Young ones are only terrible. Old ones have five hundred health and no patience."
+			]
+			icon: "iceandfire:dragon_skull_fire"
+			id: "1BEBF33D36B01A3C"
+			rewards: [
+				{
+					id: "19CFDC735A3D45A1"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "606D1BBAA17C63C6"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "796F61102F71729F"
+					type: "xp"
+					xp: 750
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				entity: "iceandfire:fire_dragon"
+				id: "759119F88BFFBC52"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Dragonslayer"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1BEBF33D36B01A3C"]
+			description: [
+				"&eTake 8 bones and a bottle of blood from the dragon.&r"
+				""
+				"Use an empty hand on the body for bones and scales, and a Glass Bottle for its blood. Be patient. There is a lot of dragon."
+			]
+			id: "28AA5CABEB863E04"
+			rewards: [
+				{
+					count: 8
+					id: "2C4F9B87C0D0C9E3"
+					item: "minecraft:glass_bottle"
+					type: "item"
+				}
+				{
+					id: "229A603EFE4B247C"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "5E06876E605920B1"
+					item: { Count: 8, id: "iceandfire:dragonbone" }
+					type: "item"
+				}
+				{
+					id: "59121E9F3D5901B2"
+					item: "iceandfire:fire_dragon_blood"
+					type: "item"
+				}
+			]
+			title: "Waste Nothing"
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["28AA5CABEB863E04"]
+			description: [
+				"&eMake a Flamed Dragonbone Sword.&r"
+				""
+				"A Dragonbone Sword dipped in the blood of the thing that owned the bone. There is some poetry in that. There is also fire."
+			]
+			id: "7312E29784EA5AD8"
+			rewards: [
+				{
+					id: "2A5F65311FB5F52E"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:sharpness"
+								lvl: 4s
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "60D03CB727B49DE4"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "55D350CF10C3744B"
+				item: "iceandfire:dragonbone_sword_fire"
+				type: "item"
+			}]
+			title: "Bone Blade"
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7312E29784EA5AD8"]
+			description: [
+				"&eForge Fire Dragonsteel.&r"
+				""
+				"Bricks made of scale, a core made of heart and a live dragon to breathe on it. It makes the best steel left in the world."
+			]
+			id: "5273813CB4773486"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "16282235C5C9B905"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "47D0E1810182C363"
+					type: "xp"
+					xp: 750
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "1F4ECBA8176DC2A3"
+				item: "iceandfire:dragonsteel_fire_ingot"
+				type: "item"
+			}]
+			title: "Dragonforge"
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1BEBF33D36B01A3C"]
+			description: [
+				"&eGet a red dragon egg.&r"
+				""
+				"A Fire Dragon sometimes leaves an egg to the one who killed it. More often it leaves a rotten one."
+				""
+				"A red egg can be turned into a blue one with Packed Ice or an amethyst one with Lightning Rods."
+			]
+			id: "6441FA23843AE649"
+			rewards: [
+				{
+					count: 8
+					id: "57AA43AA8053B43C"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "2003EF86A6979102"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "2C26A11BE22E8A60"
+				item: "iceandfire:dragonegg_red"
+				type: "item"
+			}]
+			title: "Finders Keepers"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6441FA23843AE649"]
+			description: [
+				"&eHatch the egg. Make 4 Dragon Meal and a Dragon Horn.&r"
+				""
+				"Put a red egg on burning Netherrack, stay close and keep the fire lit. It takes a few minutes. You will need Dragon Meal, and you will need a lot of it."
+			]
+			id: "4C0270C7B77E58EB"
+			rewards: [
+				{
+					count: 8
+					id: "17C5D309A5DDC691"
+					item: "iceandfire:dragon_meal"
+					type: "item"
+				}
+				{
+					id: "11C7AD1AD61F3600"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "2BA95217E96D20A1"
+					item: { Count: 4, id: "iceandfire:dragon_meal" }
+					type: "item"
+				}
+				{
+					id: "5C9B65DDAB8D6922"
+					item: "iceandfire:dragon_horn"
+					type: "item"
+				}
+			]
+			title: "It Thinks You Are Its Mother"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4C0270C7B77E58EB"]
+			description: [
+				"&eMake a Dragon Staff and fly your dragon.&r"
+				""
+				"Feed it, wait and stay alive until it is big enough to carry you. Make it a Dragon Staff so it knows when to stay. Then look at the wasteland from its back."
+			]
+			icon: "minecraft:saddle"
+			id: "5D5557C07BB2DFA9"
+			rewards: [
+				{
+					id: "5852E85B681C85A6"
+					item: "iceandfire:dragonarmor_iron_body"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "1DA2D6A666115F64"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "28EC279A5F9A87B0"
+					type: "xp"
+					xp: 750
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1D2379D6B2662C2F"
+					item: "iceandfire:dragon_stick"
+					type: "item"
+				}
+				{
+					id: "5DCD2827335908D6"
+					title: "I flew it"
+					type: "checkmark"
+				}
+			]
+			title: "Above All This"
+			x: 12.0d
+			y: 1.5d
+		}
+	]
+	subtitle: ["Something bigger woke up too."]
+	title: "Scale and Bone"
+}

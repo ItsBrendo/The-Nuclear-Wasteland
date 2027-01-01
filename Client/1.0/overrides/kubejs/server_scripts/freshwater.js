@@ -17,17 +17,25 @@ ServerEvents.recipes(event => {
   event.remove({output: 'pamhc2foodextended:gingersodaitem'});
   event.remove({output: 'pamhc2foodcore:fruitpunchitem'});
 
-  // Furnace and campfire for Fresh Water (strict NBT, 30s)
+  // A full wooden bucket in any condition. Item.of(...).weakNBT() adds Damage:0,
+  // which only matches a bucket that has never been emptied, so write it out.
+  let bucketOf = fluid => ({
+    type: 'forge:partial_nbt',
+    item: 'woodenbucket:wooden_bucket',
+    nbt: `{Fluid:{Amount:1000,FluidName:"${fluid}"}}`
+  });
+
+  // Furnace and campfire for Fresh Water (30s)
   event.smelting('pamhc2foodcore:freshwateritem',
-    Item.of('woodenbucket:wooden_bucket', '{Damage:0,Fluid:{Amount:1000,FluidName:"minecraft:water"}}').strongNBT().toJson()
+    bucketOf('minecraft:water')
   ).xp(1.0).cookingTime(600);
   event.campfireCooking('pamhc2foodcore:freshwateritem',
-    Item.of('woodenbucket:wooden_bucket', '{Damage:0,Fluid:{Amount:1000,FluidName:"minecraft:water"}}').strongNBT().toJson()
+    bucketOf('minecraft:water')
   ).xp(1.0).cookingTime(600);
 
-  // Fresh Milk (wooden bucket) (strict NBT, needs paper)
+  // Fresh Milk (wooden bucket) (needs paper)
   event.shapeless('pamhc2foodcore:freshmilkitem', [
-    Item.of('woodenbucket:wooden_bucket', '{Damage:0,Fluid:{Amount:1000,FluidName:"minecraft:milk"},BucketContent:"minecraft:milk"}').strongNBT().toJson(),
+    bucketOf('minecraft:milk'),
     'minecraft:paper'
   ]);
 

@@ -1,0 +1,77 @@
+{
+  "type": "minecraft:disk",
+  "config": {
+    "state_provider": {
+      "fallback": {
+        "type": "minecraft:noise_provider",
+        "seed": 4242,
+        "noise": {
+          "firstOctave": -3,
+          "amplitudes": [
+            1.0,
+            0.6
+          ]
+        },
+        "scale": 1.0,
+        "states": [
+          {
+            "Name": "biomesoplenty:black_sand"
+          },
+          {
+            "Name": "minecraft:gray_concrete_powder"
+          },
+          {
+            "Name": "biomesoplenty:black_sand"
+          },
+          {
+            "Name": "minecraft:coarse_dirt"
+          }
+        ]
+      },
+      "rules": []
+    },
+    "target": {
+      "type": "minecraft:all_of",
+      "predicates": [
+        {
+          "type": "minecraft:matching_block_tag",
+          "tag": "tnw:wasteland_ground"
+        },
+        {
+          "type": "minecraft:not",
+          "predicate": {
+            "type": "minecraft:solid",
+            "offset": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "type": "minecraft:not",
+          "predicate": {
+            "type": "minecraft:matching_fluids",
+            "offset": [
+              0,
+              1,
+              0
+            ],
+            "fluids": [
+              "minecraft:water",
+              "minecraft:flowing_water"
+            ]
+          }
+        }
+      ]
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 4,
+        "max_inclusive": 8
+      }
+    },
+    "half_height": 4
+  }
+}

@@ -1,0 +1,344 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "half_life"
+	group: "5DAEC0C0868F587B"
+	hide_quest_details_until_startable: true
+	icon: "nuclearcraft:hazmat_mask"
+	id: "76187899378B211D"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["702E9F11A3CD73E8"]
+			description: [
+				"&eRead this before you go outside again.&r"
+				""
+				"The fog is only the part you can see. Every minute on the surface adds to your radiation dose, and nothing in your pack will tell you. Weakness and hunger come first, after most of an hour. Stay out for a few hours without treatment and the dose will kill you."
+				""
+				"Raw meat, golden food and Vegemite on Toast each take a little off. RadAway takes off half of a lethal dose. Leaving the Overworld stops the dose rising."
+			]
+			id: "1594DD4F8670B371"
+			rewards: [
+				{
+					id: "5C4726197A08B9C7"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6328079EDA1B5586"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "7B2D9D76386084AA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [{
+				id: "168F78198A0ABA9A"
+				title: "I understand the risk"
+				type: "checkmark"
+			}]
+			title: "The Invisible Enemy"
+			x: -6.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1594DD4F8670B371"]
+			description: [
+				"&ePress 16 Light Shielding.&r"
+				""
+				"Lead stops what lungs and leather cannot. Press iron, graphite and lead into Light Shielding. A full suit needs sixteen."
+				""
+				"&6Graphite&r is not an ore. You make it from coal. Put coal through a Manufactory to get Coal Dust, put the dust through again to get Graphite Dust, then smelt that in a furnace."
+				""
+				"One coal makes one graphite, and a full suit takes 24. You need the Manufactory for the plastic too, so build it first."
+			]
+			id: "51D2A7BA57AF4973"
+			rewards: [
+				{
+					count: 8
+					id: "563C6D297FD9F26F"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "5D65CCB9E63693DF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "2E55E8F06FD2E8DE"
+				item: { Count: 16, id: "nuclearcraft:light" }
+				type: "item"
+			}]
+			title: "Dead Weight"
+			x: -4.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1594DD4F8670B371"]
+			description: [
+				"&eBuild a Manufactory and give it power.&r"
+				""
+				"Old factories made plastic by the tonne. You only need enough for one suit."
+				""
+				"The plastic is made from &6Sugar Cane&r. Break Desert Grass and Dead Grass to find some, then plant it next to water to grow more."
+				""
+				"It won't grow on Dried Salt. Dig up Dirt underground and plant it on that, or use Sand. The Manufactory turns Cobblestone into Sand."
+			]
+			id: "123EF131105BA524"
+			rewards: [
+				{
+					count: 4
+					id: "7713B58889FA709E"
+					item: "minecraft:sugar_cane"
+					type: "item"
+				}
+				{
+					id: "775C147F7E177F62"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				id: "288BB60926E06BF8"
+				item: "nuclearcraft:manufactory"
+				type: "item"
+			}]
+			title: "Grind It Down"
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["123EF131105BA524"]
+			description: [
+				"&eMake 8 Bioplastic from sugar cane.&r"
+				""
+				"Two Sugar Cane make one Bioplastic, so you need 16. Break Desert Grass and Dead Grass if you still need cane to plant."
+			]
+			id: "4BFE7E7883ABE8D5"
+			rewards: [
+				{
+					count: 4
+					id: "5B551C2C4A87A16A"
+					item: "minecraft:string"
+					type: "item"
+				}
+				{
+					id: "5F1A10C8E011F53B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "1278D10FE0A6835F"
+				item: { Count: 8, id: "nuclearcraft:bioplastic" }
+				type: "item"
+			}]
+			title: "Living Plastic"
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4BFE7E7883ABE8D5"]
+			description: [
+				"&eBuild a Dosimeter.&r"
+				""
+				"You cannot fight what you cannot measure. Spider Pigs carry raw porkchops at night. Grind one into Gelatin in the Manufactory, then build a Dosimeter and watch the number climb."
+			]
+			id: "16B2D43A7AC1D748"
+			rewards: [
+				{
+					count: 4
+					id: "134E2B7A128E0939"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "3398E688402B22AE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "2D9646F1158CC686"
+				item: "nuclearcraft:dosimeter"
+				type: "item"
+			}]
+			title: "Know Your Dose"
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"51D2A7BA57AF4973"
+				"4BFE7E7883ABE8D5"
+			]
+			description: [
+				"&eMake the whole hazmat suit and wear it.&r"
+				""
+				"Leather, wool, plastic and lead. It is hot, heavy and ugly, and it keeps out about 70% of the radiation. Wear all four pieces."
+			]
+			id: "21C7443421E3B67C"
+			rewards: [
+				{
+					id: "16412728D3D7C704"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "4181CAB7A0D60898"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "708940BDC9FD3756"
+					item: "nuclearcraft:hazmat_mask"
+					type: "item"
+				}
+				{
+					id: "771D2465C4F2E207"
+					item: "nuclearcraft:hazmat_chest"
+					type: "item"
+				}
+				{
+					id: "2B1C66241CD98DB0"
+					item: "nuclearcraft:hazmat_pants"
+					type: "item"
+				}
+				{
+					id: "5993AFF66A79186A"
+					item: "nuclearcraft:hazmat_boots"
+					type: "item"
+				}
+			]
+			title: "Sealed In"
+			x: -0.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4BFE7E7883ABE8D5"]
+			description: [
+				"&eMake 4 RadAway of your own.&r"
+				""
+				"The suit slows the dose. RadAway removes it. Glowing Mushrooms, which Mooshrooms drop, and ethanol make the fluid in a Fluid Enricher, then a Fluid Infuser puts it into Bioplastic."
+			]
+			id: "51B68DEBE2C66EF6"
+			rewards: [
+				{
+					count: 2
+					id: "1F40D32DD4A21FAA"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "66A7FC98AB1A3285"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "4EA1C244E4DCB514"
+				item: { Count: 4, id: "nuclearcraft:radaway" }
+				type: "item"
+			}]
+			title: "Flush It Out"
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["21C7443421E3B67C"]
+			description: [
+				"&eBuild the HEV Suit.&r"
+				""
+				"The last suit you will need on this planet. A full HEV Suit blocks the radiation and slowly cleans out the dose you already carry. Charge it, and falls and fire stop mattering too."
+			]
+			id: "6EBE9B4F6452344F"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "2BFC6A49871912FB"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "57B2BA62FF5C35E0"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "3FDB795966A68CD8"
+					item: "nuclearcraft:hev_helmet"
+					type: "item"
+				}
+				{
+					id: "46D9BFCCF46A3608"
+					item: "nuclearcraft:hev_chest"
+					type: "item"
+				}
+				{
+					id: "41EC3C166AECED8A"
+					item: "nuclearcraft:hev_pants"
+					type: "item"
+				}
+				{
+					id: "346125F5F92D5179"
+					item: "nuclearcraft:hev_boots"
+					type: "item"
+				}
+			]
+			title: "Hazardous Environment"
+			x: 1.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"21C7443421E3B67C"
+				"51B68DEBE2C66EF6"
+			]
+			description: [
+				"&eClose the medicine cabinet.&r"
+				""
+				"The suit slows the dose, RadAway takes it off and the dosimeter tells you the truth. You know more about this than the people who dropped the bombs did."
+			]
+			icon: "nuclearcraft:radaway"
+			id: "6E0CE76E882253CA"
+			rewards: [
+				{
+					count: 2
+					id: "67B815BE4C2C55E2"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					id: "769BF108AD2F3926"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "5409D18456A37775"
+				title: "I know what kills me"
+				type: "checkmark"
+			}]
+			title: "Half as Dangerous"
+			x: 1.5d
+			y: -4.0d
+		}
+	]
+	subtitle: ["You cannot see it. It can see you."]
+	title: "Half-Life"
+}

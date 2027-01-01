@@ -4,18 +4,21 @@
 ===
 Discord: [https://discord.gg/Aypc8qc7Cb](https://discord.gg/Aypc8qc7Cb)
 CurseForge Link: [https://www.curseforge.com/minecraft/modpacks/the-nuclear-wasteland](https://www.curseforge.com/minecraft/modpacks/the-nuclear-wasteland)
-Host your own server: [https://evolvifyhosting.com/minecraft.php](https://evolvifyhosting.com/minecraft.php)
-Use code "TNW 20" for 20% off your first month!
+Rent a server with BisectHosting (partner link, it supports the pack): [https://url-shortener.curseforge.com/lkZBi](https://url-shortener.curseforge.com/lkZBi)
 ===
 #Day 1
-#I came to consciousness face-down in the dirt.\nNo memory of before. No idea how long I was out.\n \nThe sky was the color of ash.\nThe air smelled of burning metal and something worse.\nMouth tasting of copper. Lungs burning with every breath.\n \nI needed to move.\nStanding still out here means dying.
+#I came to consciousness face-down in the dirt.\nNo memory of before. No idea how long I was out.\n \nThe tunnel had come down behind me.\nThe only way left was up.\n \nThe sky was the wrong color when I got there.\nThe air smelled of burning metal and something worse.\nMouth tasting of copper. Lungs burning with every breath.\n \nI needed to move.\nStanding still out here means dying.
 ===
 #Survive the First Day
+Dig up out of the mine through the loose dirt
+Open your inventory, click the book button at the top left and claim the free torches and food
+Get under a roof when it rains, the rain kills in 90 seconds
+Stay out of the water, it is poisoned
 Find something to eat
-Find clean water, avoid glowing or weird pools
 Gather wood and stone
 Craft some basic tools
 Find or build shelter before nightfall
+Cover the red pools underground with a block, blood kills in seconds
 Get prepared for what lurks in the dark
 ===
 #Day 2
@@ -28,3 +31,14 @@ Craft a Stone Sword and basic armour
 Explore nearby ruins for loot and supplies
 Find or craft a bed to set your spawn point
 Craft a Chest to store your items safely
+===
+#Day 3
+#Woke up weak. Hungry an hour after eating.\nThe water, the dust, the fog itself.\nIt all adds up.\n \nThe old bunker signs called it a dose.\nYou do not feel it until it is most of the way to killing you.\n \nStanding still means dying. So does staying outside too long.
+===
+#Hold Off the Radiation
+Get RadAway or a suit within 90 minutes, or the poison will not stop
+Eat raw meat, golden food or Vegemite on Toast to take a little off the dose
+Save RadAway for when the weakness starts
+Craft a Dosimeter to see the number
+Build a full Hazmat Suit to block most of it
+Open the quest book and work through Half-Life

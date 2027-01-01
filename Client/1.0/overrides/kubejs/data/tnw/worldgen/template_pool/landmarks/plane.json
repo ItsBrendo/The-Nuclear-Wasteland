@@ -1,0 +1,15 @@
+{
+  "name": "tnw:landmarks/plane",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "tnw:landmarks/plane",
+        "projection": "rigid",
+        "processors": "tnw:keep_water"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:map",
+          "functions": [
+            {
+              "function": "minecraft:exploration_map",
+              "destination": "tnw:landmarks",
+              "decoration": "red_x",
+              "zoom": 2,
+              "search_radius": 20,
+              "skip_existing_chunks": true
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "text": "Map to a Landmark",
+                "italic": false,
+                "color": "gold"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

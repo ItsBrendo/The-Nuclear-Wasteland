@@ -3,18 +3,26 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "below_the_silence"
-	group: ""
+	group: "6DB9B04297A857A7"
 	hide_quest_details_until_startable: true
 	id: "74A8351B1FED58B8"
-	order_index: 4
+	order_index: 16
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["Near the depths of the wasteland, dark seams of strange ore cling to the stone. Resistant to time and decay, these fragments—Ancient Debris—can be refined into scrap. Combine it with gold to forge an ingot worthy of legends."]
+			dependencies: ["0439393F8054830A"]
+			description: [
+				"&eForge a netherite ingot.&r"
+				""
+				"Ancient Debris hides near the bottom of the world, and there is very little of it. Smelt it to scrap and add gold."
+				""
+				"Somebody also left some scrap in the hidden room of an Ancient City."
+				""
+				"Piglins in the Overcast Columns, a part of the Otherside, sometimes carry a finished ingot."
+			]
 			id: "799ECA59655E3539"
 			rewards: [
 				{
-					count: 2
 					id: "140D5E034248385A"
 					item: "minecraft:golden_apple"
 					type: "item"
@@ -31,16 +39,20 @@
 				type: "item"
 			}]
 			title: "Buried Time"
-			x: -4.5d
-			y: -2.5d
+			x: -0.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["799ECA59655E3539"]
-			description: ["With this equipment, you’re ready for the dark beneath. The echoes from below grow louder—an ancient city waits, and with it, something that was never meant to wake. Steel yourself; the real fight begins soon."]
+			description: [
+				"&eMake a full set of netherite armour and a sword.&r"
+				""
+				"You do not need this to go down there. You will wish you had it."
+			]
 			id: "5115D6F2C46B302C"
 			rewards: [
 				{
-					count: 4
+					count: 2
 					id: "318563A3FD3351EF"
 					item: "minecraft:golden_apple"
 					type: "item"
@@ -108,19 +120,33 @@
 					type: "item"
 				}
 			]
-			title: "Dreadforged  "
-			x: -2.5d
-			y: -2.5d
+			title: "Dreadforged"
+			x: 1.5d
+			y: -5.0d
 		}
 		{
-			dependencies: ["5115D6F2C46B302C"]
-			description: ["Beneath the world lies a city of silence and darkness. A relic of what came before... or something worse? You've found it. What now?"]
+			dependencies: ["0439393F8054830A"]
+			description: [
+				"&eFind an Ancient City.&r"
+				""
+				"Deep under the wasteland is a city that nobody built. Throw an Eye of Ender: it flies towards the nearest one."
+				""
+				"Its middle is radioactive and its floor listens. Walk on wool, crouch, and do not wake what lives there until you mean to."
+				""
+				"Under the great frame is a door with no handle, and a room behind it. Somebody died in there with full pockets."
+			]
 			id: "5028AF3BD9751637"
 			rewards: [
 				{
 					count: 8
 					id: "52C641A55CDF161E"
 					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1CDE8E38B72E5F0F"
+					item: "nuclearcraft:radaway"
 					type: "item"
 				}
 				{
@@ -141,7 +167,13 @@
 		}
 		{
 			dependencies: ["5028AF3BD9751637"]
-			description: ["In the depths of the ancient city, a monstrous guardian stirs—drawn to sound, relentless in silence. Defeating it is no small feat, but those who prevail may uncover its blackened heart, a relic pulsing with forgotten power. This... is only the beginning."]
+			description: [
+				"&eTake a Heart of the Deep from a Warden.&r"
+				""
+				"Four shrieks and the Warden climbs out of the floor. It is blind, but its scream goes through walls and shields. Fight it with room to run."
+				""
+				"What it leaves behind has not stopped beating."
+			]
 			id: "0F2B4CA965EB848C"
 			rewards: [
 				{
@@ -160,15 +192,18 @@
 				item: "deeperdarker:heart_of_the_deep"
 				type: "item"
 			}]
+			title: "Something Is Still Beating"
 			x: 1.5d
 			y: -2.5d
 		}
 		{
 			dependencies: ["0F2B4CA965EB848C"]
 			description: [
-				"The Warden’s Heart pulses even after death—its purpose unclear, its pull undeniable. Somewhere within the ancient city's ruins, deep structures respond to its presence. Use it wisely... and the path to the Otherside may open."
-				"{@pagebreak}"
-				"Find a Portal Frame in the Ancient City (it's massive and near the centre) and activate it by right clicking with the Heart of the Deep... Make sure to clear any sculk that has spread on the frame... The portal will then light up. HINT: The Nether and The End are replaced with this dimension."
+				"&eOpen the portal and walk into the Otherside.&r"
+				""
+				"The huge frame in the middle of the city is a door. Stand inside it and right-click the bottom edge with the Heart. If nothing happens, break the sculk that has grown over the frame."
+				""
+				"The Nether and the End do not exist here. What you would look for there is on the other side of this."
 			]
 			id: "5F9FD9D630F62045"
 			rewards: [
@@ -184,7 +219,6 @@
 					xp: 200
 				}
 			]
-			subtitle: "Stuck? Goto next page for the guide."
 			tasks: [{
 				dimension: "deeperdarker:otherside"
 				id: "4F0769D98CA1F84A"
@@ -197,6 +231,11 @@
 		}
 		{
 			dependencies: ["5F9FD9D630F62045"]
+			description: [
+				"&eCollect 64 Grime Balls.&r"
+				""
+				"It covers the ground of the Otherside. It stinks, it sticks, and it is the last oil in the world. Rockets burn it."
+			]
 			id: "29AD362EE02FC65D"
 			rewards: [
 				{
@@ -217,20 +256,27 @@
 				item: "deeperdarker:grime_ball"
 				type: "item"
 			}]
+			title: "Black Harvest"
 			x: 5.5d
 			y: -2.5d
 		}
 		{
 			dependencies: [
-				"3FDB63EB060A2B12"
 				"29AD362EE02FC65D"
+				"13F0D9E1B590AC88"
 			]
-			description: ["You have completed all currently available quests for this chapter. It is recommended you start the \"&oForging The Future&r\" chapter next."]
+			description: [
+				"&eCome home again.&r"
+				""
+				"It is quieter up here than you remember. Something in your ears is not."
+			]
+			icon: "minecraft:oak_door"
 			id: "14F5C4012AE7E7E5"
 			rewards: [
 				{
+					count: 2
 					id: "586DCA0052B772EE"
-					item: "minecraft:netherite_ingot"
+					item: "minecraft:netherite_scrap"
 					type: "item"
 				}
 				{
@@ -239,16 +285,168 @@
 					xp: 300
 				}
 			]
-			subtitle: "More quests being added each update!"
+			subtitle: "Next: Exodus Protocol"
 			tasks: [{
 				id: "71EED0CE17DDC6B7"
-				title: "Complete Chapter"
+				title: "I came back"
 				type: "checkmark"
 			}]
-			title: "Chapter Complete"
+			title: "Back Through the Noise"
 			x: 7.5d
 			y: -2.5d
 		}
+		{
+			dependencies: ["5F9FD9D630F62045"]
+			description: [
+				"&eStay in the Otherside for five minutes.&r"
+				""
+				"After that it starts to work on you: hunger first, then weakness, then worse, every few minutes until you leave. Only a full set of Warden armour stops it."
+			]
+			icon: "minecraft:sculk_sensor"
+			id: "13F0D9E1B590AC88"
+			rewards: [
+				{
+					count: 2
+					id: "610E8697C4325325"
+					item: "nuclearcraft:radaway"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7BB18A09CD929E22"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "75B7C2DA4111E7EA"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				icon: "minecraft:sculk_sensor"
+				id: "1CEBC80E0F4DF642"
+				title: "Five minutes on the other side"
+				type: "custom"
+			}]
+			title: "It Does Not Want You Here"
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"5F9FD9D630F62045"
+				"5115D6F2C46B302C"
+			]
+			description: [
+				"&eMake a full set of Warden armour.&r"
+				""
+				"Each netherite piece takes a Warden Upgrade and a Reinforced Echo Shard. The shard is a Warden Carapace, an Echo Shard and four phantom membranes. Upgrades and carapaces lie in the chests of Ancient Cities, and Wardens carry carapaces too."
+			]
+			id: "4F69A7E166285BE8"
+			rewards: [
+				{
+					id: "651B4C38C0E8F516"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "6A3A58D6C60E6F54"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					id: "5E644B20BF169B5B"
+					item: "deeperdarker:warden_helmet"
+					type: "item"
+				}
+				{
+					id: "297A43E4B4EAF494"
+					item: "deeperdarker:warden_chestplate"
+					type: "item"
+				}
+				{
+					id: "35B9D5AAD66E0292"
+					item: "deeperdarker:warden_leggings"
+					type: "item"
+				}
+				{
+					id: "12D6AA2BD886C1F5"
+					item: "deeperdarker:warden_boots"
+					type: "item"
+				}
+			]
+			title: "Dressed for the Dark"
+			x: 5.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["13F0D9E1B590AC88"]
+			description: [
+				"&eKill 10 Piglins in the Overcast Columns.&r"
+				""
+				"They came through some other door, a long time ago. Wear one piece of gold and they leave you alone, until you hit the first one. About one in nine carries a netherite ingot."
+			]
+			id: "514D2C598E0A0E37"
+			rewards: [
+				{
+					count: 8
+					id: "1681D57B75FD83A3"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					id: "269CF94C5D4800E7"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				entity: "minecraft:piglin"
+				id: "28AEABAB4A43233D"
+				title: "Kill 10 Piglins"
+				type: "kill"
+				value: 10L
+			}]
+			title: "They Remember Gold"
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5F9FD9D630F62045"]
+			description: [
+				"&eCollect 8 Glowing Roots or Glowing Flowers.&r"
+				""
+				"Crushed, they make the glowstone for the other portal, the one that goes up."
+			]
+			icon: "deeperdarker:glowing_flowers"
+			id: "2B37B36BA6426A81"
+			rewards: [
+				{
+					count: 8
+					id: "7C6C4D4D89A14451"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "69A9CC3E7C130643"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				icon: "deeperdarker:glowing_flowers"
+				id: "5175F212DD2096E1"
+				title: "Glowing Roots or Glowing Flowers"
+				type: "custom"
+			}]
+			title: "Bring Back Some Light"
+			x: 3.5d
+			y: -1.0d
+		}
 	]
+	subtitle: ["The city under the world, and the door in it."]
 	title: "Below The Silence"
 }
