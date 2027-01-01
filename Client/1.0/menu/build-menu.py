@@ -135,9 +135,11 @@ layout("title_screen_layout.txt", "title_screen", [
 ], scale=2.0)
 
 # ---- Every other screen opened from the menu. Inside a world these stay see-through, as in vanilla.
+# Not the server list (JoinMultiplayerScreen): FancyMenu 3.9.0 takes the background away while the
+# game still handles the click, so a double-click on a LAN game crashed.
 MENUS = [MC + s for s in """worldselection.SelectWorldScreen worldselection.CreateWorldScreen worldselection.EditWorldScreen
 worldselection.EditGameRulesScreen worldselection.ExperimentsScreen worldselection.ConfirmExperimentalFeaturesScreen
-multiplayer.JoinMultiplayerScreen multiplayer.SafetyScreen multiplayer.WarningScreen DirectJoinServerScreen EditServerScreen
+multiplayer.SafetyScreen multiplayer.WarningScreen DirectJoinServerScreen EditServerScreen
 OptionsScreen AccessibilityOptionsScreen ChatOptionsScreen LanguageSelectScreen MouseSettingsScreen OnlineOptionsScreen
 SkinCustomizationScreen SoundOptionsScreen VideoSettingsScreen controls.ControlsScreen controls.KeyBindsScreen packs.PackSelectionScreen
 CreditsAndAttributionScreen telemetry.TelemetryInfoScreen ConfirmScreen ConfirmLinkScreen BackupConfirmScreen AlertScreen ErrorScreen
