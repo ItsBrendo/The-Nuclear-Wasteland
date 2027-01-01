@@ -89,6 +89,8 @@
 				"Old factories made plastic by the tonne. You only need enough for one suit."
 				""
 				"The plastic is made from &6Sugar Cane&r. Break Desert Grass and Dead Grass to find some, then plant it next to water to grow more."
+				""
+				"It won't grow on Dried Salt. Dig up Dirt underground and plant it on that, or use Sand. The Manufactory turns Cobblestone into Sand."
 			]
 			id: "123EF131105BA524"
 			rewards: [
