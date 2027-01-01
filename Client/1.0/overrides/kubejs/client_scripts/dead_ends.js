@@ -2,10 +2,10 @@
 // Their creatures, biomes or dimensions don't exist here. The rest got recipes in server_scripts/dead_ends.js.
 JEIEvents.hideItems(event => {
   event.hide([
-    // Ice and Fire: only dragons, ghosts, liches and gorgons live in the wasteland
-    /^iceandfire:(?!pixie_dust|pixie_jar_empty|frost_troll|troll_leather_frost|troll_tusk|banner_pattern_troll).*(amphithere|cockatrice|cyclops|deathworm|hippocampus|hippogryph|hydra|myrmex|pixie|siren|stymphalian|troll_).*/,
+    // Ice and Fire: only dragons, ghosts, liches, gorgons and metal birds live in the wasteland
+    /^iceandfire:(?!pixie_dust|pixie_jar_empty|frost_troll|troll_leather_frost|troll_tusk|banner_pattern_troll).*(amphithere|cockatrice|cyclops|deathworm|hippocampus|hippogryph|hydra|myrmex|pixie|siren|troll_).*/,
     /^iceandfire:(?!sea_serpent_fang)(sea_?serpent|tide_|dread_queen|dread_portal|dread_spawner|dreadwood|spawn_egg_sea).*/,
-    /^iceandfire:banner_pattern_(bird|eye|fae|mermaid|weezer)$/,
+    /^iceandfire:banner_pattern_(eye|fae|mermaid|weezer)$/,
     /^iceandfire:(weezer_blue_album|sapphire_ore)$/,
     // Biomes O' Plenty Nether, End and cave biomes
     /^biomesoplenty:(blackstone_(bulb|spines)|brimstone_(bud|cluster|fumarole)|eyebulb|hair|pus_bubble|huge_clover_petal)$/,
@@ -15,8 +15,8 @@ JEIEvents.hideItems(event => {
     // Vanilla Nether, End, swamp and desert finds
     /^minecraft:(chorus_plant|piglin_head|sniffer_egg|turtle_egg|frogspawn|suspicious_sand|suspicious_gravel|end_portal_frame)$/,
     /^minecraft:(piglin|globe)_banner_pattern$/,
-    // Drops of the mutants that are switched off
-    /^mutantmonsters:(creeper_shard|creeper_minion_tracker|hulk_hammer)$/,
+    // Drops of the mutant that is switched off
+    /^mutantmonsters:(creeper_shard|creeper_minion_tracker)$/,
     // No recipe and no source in these versions of the mods
     /^ad_astra:(encased_)?(etrium_.*|etrionic_core)$/,
     /^ad_astra:photovoltaic_vesnium_cell$/,

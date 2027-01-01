@@ -5,7 +5,7 @@
     "result": "deny"
   },
   {
-    "mob": ["mutantmonsters:mutant_creeper", "mutantmonsters:mutant_zombie"],
+    "mob": "mutantmonsters:mutant_creeper",
     "when": "onjoin",
     "result": "deny"
   },
@@ -40,6 +40,13 @@
     "result": "allow",
     "speedmultiply": 1,
     "helditem": ["minecraft:bone"]
+  },
+  {
+    "mob": "mutantmonsters:mutant_zombie",
+    "when": "onjoin",
+    "result": "allow",
+    "healthmultiply": 0.80,
+    "damagemultiply": 0.60
   },
   {
     "mob": "minecraft:warden",

@@ -222,7 +222,7 @@
 		#Range: > 10
 		"Max Stymphalian Bird Flight Height" = 80
 		#True if stymphalian birds can drop items registered in the ore dictionary to ingotCopper, ingotBronze, nuggetCopper, nuggetBronze.
-		"Stymphalian Birds drop ore dict items" = true
+		"Stymphalian Birds drop ore dict items" = false
 		#True if stymphalian birds are allowed to target and attack animals
 		"Stymphalian Birds Target Animals" = false
 		#1 out of this number chance per chunk for generation

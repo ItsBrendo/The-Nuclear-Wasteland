@@ -18,7 +18,9 @@ const SIGHT_DAYS = [
 ]
 const SIGHT_MOBS = [
   'minecraft:husk', 'minecraft:zombie_villager', 'minecraft:stray', 'monsterplus:glow_skeleton',
-  'minecraft:cave_spider', 'minecraft:spider'
+  'minecraft:cave_spider', 'minecraft:spider',
+  // From late_mobs.js. The giant spider only sees 12 blocks by itself.
+  'nuclearcraft:feral_ghoul', 'mutantmonsters:mutant_zombie', 'iceandfire:dread_scuttler'
 ]
 // Only add monsters that attack players on sight anyway. Spider pigs are calm until somebody
 // hits them, and can be tamed. The first version of this file made them hunt players, and gave

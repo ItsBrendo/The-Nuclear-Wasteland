@@ -20,5 +20,10 @@ EntityEvents.checkSpawn(event => {
   // The waves have no time of day either: under the open sky they wait for the night.
   // getMaxLocalRawBrightness counts how dark the sky is, so 8 and up means daylight.
   const daylight = level.getMaxLocalRawBrightness(entity.blockPosition()) > 7
-  if (tooClose || daylight || level.getBrightness(SpawnLight.BLOCK, entity.blockPosition()) > 0) entity.setSpawnCancelled(true)
+  if (tooClose || daylight || level.getBrightness(SpawnLight.BLOCK, entity.blockPosition()) > 0) {
+    entity.setSpawnCancelled(true)
+    return
+  }
+  // From day 10 on, something worse sometimes takes its place (late_mobs.js).
+  if (lateInstead(level, entity, x, y, z)) entity.setSpawnCancelled(true)
 })
