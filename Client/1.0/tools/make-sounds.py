@@ -122,3 +122,64 @@ f = 170 + 60 * low(noise(d), 3) * 20
 x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * (0.4 + low(np.abs(noise(d)), 12) * 1.2)
 x = sum(band(x, c * 0.97, c * 1.03) for c in (430, 1130, 1790, 2610)) * env(d, (0, 0), (0.4, 1), (2.2, 0.7), (2.6, 0), (3.2, 0))
 save('fog_metal', echo(x, 2.5, 0.7, 200, 3500), 0.7)
+
+# --- caves (cave_sounds.js and cave_in.js) ---
+
+# A pickaxe on the other side of the rock: a dull thump, a thin ring, and the tunnel around it.
+for n, pitch in enumerate((1.0, 0.94, 1.07), 1):
+    d = 0.5
+    q = times(d)
+    thump = band(noise(d), 110, 420) * np.exp(-q * 38)
+    ring = sum(np.sin(2 * np.pi * f * pitch * q) * g for f, g in ((910, 1), (1470, 0.6), (2230, 0.3))) * np.exp(-q * 30)
+    chip = band(noise(d), 900, 2600) * np.exp(-q * 70)
+    save(f'cave_pick{n}', echo(low(thump * 1.6 + ring * 0.35 + chip * 0.7, 1700), 1.4, 0.6, 120, 1500), 0.9)
+
+# The roof before it gives way: a deep groan with cracks that come faster and faster.
+for n in (1, 2):
+    d = 3.4
+    q = times(d)
+    f = np.interp(q, [0, 1.6, d], [46, 38, 58]) * (1 + low(noise(d), 9) * 3)
+    groan = sum(np.sin(2 * np.pi * np.cumsum(f) / SR * k) / k for k in range(1, 9)) * env(d, (0, 0), (0.5, 0.7), (2.8, 1), (d, 0.5))
+    rumble = band(noise(d), 35, 190) * env(d, (0, 0.2), (2.4, 1), (d, 1.4)) * 1.5
+    x = band(groan, 40, 700) * 0.9 + rumble
+    at = 0.15
+    while at < d - 0.2:
+        c = band(noise(0.16), rng.uniform(500, 900), rng.uniform(2200, 4200)) * np.exp(-times(0.16) * 45)
+        i = int(at * SR)
+        x[i:i + len(c)] += c * rng.uniform(1.5, 4)
+        at += rng.uniform(0.25, 0.6) * (1.1 - at / d)
+    save(f'cave_groan{n}', echo(x, 1.6, 0.4, 60, 2500), 0.95)
+
+# And when it comes down.
+d = 2.6
+x = band(noise(d), 45, 900) * env(d, (0, 0), (0.05, 1), (0.5, 0.7), (d, 0)) * 1.3
+for i in range(60):
+    c = band(noise(0.12), 200, rng.uniform(900, 3500)) * np.exp(-times(0.12) * 40)
+    j = int(min(rng.exponential(0.45), d - 0.2) * SR)
+    x[j:j + len(c)] += c * rng.uniform(0.5, 2.5)
+save('cave_fall', echo(x, 2.2, 0.45, 60, 3000), 0.95)
+
+# The warnings before that: stone splitting overhead, then pebbles that run down the wall.
+def pebbles(d, count, first):
+    x = np.zeros(int(d * SR))
+    for _ in range(count):
+        c = band(noise(0.07), rng.uniform(900, 1800), rng.uniform(3000, 6000)) * np.exp(-times(0.07) * 75)
+        j = int(min(first + rng.exponential(d / 4), d - 0.1) * SR)
+        x[j:j + len(c)] += c * rng.uniform(0.1, 0.6)
+    return x
+
+
+for n in (1, 2, 3):
+    d = 2.4
+    x = pebbles(d, 26, 0.5)
+    at = 0.05
+    for k in range(rng.integers(4, 7)):
+        t = times(0.3)
+        c = band(noise(0.3), 250, 3200) * np.exp(-t * 32) + np.sin(2 * np.pi * rng.uniform(60, 95) * t) * np.exp(-t * 16) * 0.8
+        x[int(at * SR):int(at * SR) + len(c)] += c * (3 if k == 0 else rng.uniform(0.8, 2))
+        at += rng.uniform(0.04, 0.16)
+    save(f'cave_crack{n}', echo(x, 1.8, 0.5, 90, 3000), 0.95)
+
+d = 2.5
+x = pebbles(d, 40, 0) * env(d, (0, 1), (d, 0.2)) + band(noise(d), 40, 160) * env(d, (0, 0.5), (1.2, 0), (d, 0)) * 0.5
+save('cave_settle', echo(x, 1.6, 0.5, 90, 3500), 0.8)
