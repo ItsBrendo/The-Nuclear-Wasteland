@@ -325,7 +325,7 @@
 		{
 			dependencies: [
 				"3566050F408251E6"
-				"3FDB63EB060A2B12"
+				"0439393F8054830A"
 			]
 			description: [
 				"&eKill 500 Husks.&r"
@@ -449,7 +449,7 @@
 		{
 			dependencies: [
 				"72118866BBCC8215"
-				"3FDB63EB060A2B12"
+				"0439393F8054830A"
 			]
 			description: [
 				"&eKill 500 Cave Spiders.&r"
@@ -573,7 +573,7 @@
 		{
 			dependencies: [
 				"2B4C83883DA285E3"
-				"3FDB63EB060A2B12"
+				"0439393F8054830A"
 			]
 			description: [
 				"&eKill 500 Strays.&r"

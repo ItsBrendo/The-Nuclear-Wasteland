@@ -186,6 +186,7 @@
 				""
 				"Milk is not toxic, but it is thick and full of sediment. Strain a milk bucket through paper to make it safe for cooking."
 			]
+			hide_dependent_lines: true
 			id: "1871F1D9FCCEEB65"
 			rewards: [
 				{
@@ -287,6 +288,7 @@
 				""
 				"When the blast struck, it tore the land apart and flung its bones across the surface. Clay now rests in strange places, on the hills, not in the rivers. Tread carefully. The water below is poison."
 			]
+			hide_dependent_lines: true
 			id: "0759811B7F6B7DDD"
 			rewards: [
 				{
@@ -382,6 +384,7 @@
 				""
 				"Any dirt on the surface was scorched clean off. What dirt remains was buried deep, protected by the earth itself. Dig down, carefully. Dirt means life, and life is rare."
 			]
+			hide_dependent_lines: true
 			id: "68777802DB22D9CF"
 			rewards: [
 				{
@@ -506,6 +509,7 @@
 				""
 				"Copper is common, but crucial. Harvest it, smelt it, and prepare to wire the future."
 			]
+			hide_dependent_lines: true
 			id: "380811863626D77F"
 			rewards: [
 				{
@@ -627,8 +631,11 @@
 				"&eMake a full set of diamond armour and a diamond paxel.&r"
 				""
 				"Diamond gear represents a pinnacle of survival. Durable, sharp, and gleaming in the dust, it's more than protection; it's a statement. Few remain strong enough to wear it."
+				""
+				"Nothing in the book waits for this one. Take your time."
 			]
 			id: "3FDB63EB060A2B12"
+			optional: true
 			rewards: [
 				{
 					count: 2
@@ -705,8 +712,8 @@
 				}
 			]
 			title: "Vaulted Strength"
-			x: 1.5d
-			y: -4.5d
+			x: -0.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["5169C721247FEA53"]
@@ -715,6 +722,7 @@
 				""
 				"It will not stop a bullet or a bite, but circuits, golden food and the way to better things all need it."
 			]
+			hide_dependent_lines: true
 			id: "4C46551936396221"
 			rewards: [
 				{
@@ -770,7 +778,7 @@
 		}
 		{
 			dependencies: [
-				"3FDB63EB060A2B12"
+				"0439393F8054830A"
 				"4C46551936396221"
 				"380811863626D77F"
 				"1871F1D9FCCEEB65"
@@ -788,7 +796,6 @@
 				""
 				"Do them in any order. Come back to the story when you feel ready for it."
 			]
-			hide_dependency_lines: true
 			icon: "minecraft:campfire"
 			id: "10DF61485BABE811"
 			rewards: [
@@ -814,8 +821,9 @@
 				title: "I am still here"
 				type: "checkmark"
 			}]
+			subtitle: "Finish this page first"
 			title: "Still Breathing"
-			x: 3.5d
+			x: 1.5d
 			y: -4.5d
 		}
 	]
