@@ -100,7 +100,7 @@
 			description: [
 				"&eFollow the map to the radio mast.&r"
 				""
-				"If it stands in water, build a &eScrap Raft&r: three iron ingots on top of three barrels. The water is poisoned, and it eats a wooden boat in about 90 seconds."
+				"If it stands in water, build a &eScrap Raft&r: three iron ingots on top of three barrels. The water is poisoned, and it eats a wooden boat in about 5 seconds."
 			]
 			icon: "minecraft:lightning_rod"
 			id: "5FF95B93E348F6D4"
