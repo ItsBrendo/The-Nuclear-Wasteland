@@ -1,5 +1,5 @@
 // The Energy Tablet quests need a charged tablet: at least a quarter full, which a
-// Heat Generator on coal does in about a minute. More charge counts too.
+// Heat Generator on coal does in about a minute. More charge counts too. It takes about a dozen coal.
 // Mekanism stores Joules: 250,000 J is 100,000 FE, out of 400,000 FE.
 // One charge finishes both quests. The amount was Brendan's choice, 2026-12-30.
 const TABLET_JOULES = 250000

@@ -148,7 +148,7 @@
 			description: [
 				"&eCharge an Energy Tablet to 100,000 FE.&r"
 				""
-				"A flexible core of stored energy. The Energy Tablet is used in countless machines, compact, reliable, and just the beginning. Charge it to at least 100,000 FE, a quarter full: put it in the power slot of a Heat Generator that is burning coal and wait about a minute."
+				"A flexible core of stored energy. The Energy Tablet is used in countless machines, compact, reliable, and just the beginning. Charge it to at least 100,000 FE, a quarter full: put it in the power slot of a Heat Generator that is burning coal and wait about a minute. It takes about a dozen coal."
 			]
 			id: "241D5E73B3F476F7"
 			rewards: [
@@ -180,7 +180,9 @@
 			description: [
 				"&eBuild a Wind Generator.&r"
 				""
-				"The world may be still, but the skies still stir. The Wind Generator offers clean, quiet power, if you can build high enough."
+				"The world may be still, but the skies still stir. The Wind Generator needs no fuel and turns day and night, in any weather."
+				""
+				"Give it open sky. Near the ground it runs two basic machines. The higher you build, the more it makes, up to eight at the top of the world."
 			]
 			id: "109B0052B68256CB"
 			rewards: [
@@ -212,6 +214,8 @@
 				"&eBuild a Solar Generator.&r"
 				""
 				"With Crusher-made sand turned into glass, it's time to look upward. Build a Solar Generator and harness the sky itself."
+				""
+				"It almost runs one basic machine in daylight, makes very little in a storm and nothing at night. Store the day in an Energy Cube."
 			]
 			id: "37CEE49EA1F62019"
 			rewards: [
@@ -242,7 +246,7 @@
 			description: [
 				"&eBuild an Advanced Solar Generator.&r"
 				""
-				"Your old panels flickered at dusk, this one hums through the fog. The Advanced Solar Generator doesn't just survive the wasteland, it thrives in it."
+				"Six times the power of the small one, enough for five basic machines. It still sleeps at night, so keep an Energy Cube next to it."
 			]
 			id: "5307441A34C50114"
 			rewards: [
@@ -274,6 +278,8 @@
 				"&eMake Enriched Iron.&r"
 				""
 				"Before you get steel, you need Enriched Iron. Put iron ingots and coal in the Metallurgic Infuser and watch the iron evolve."
+				""
+				"The coal in the Infuser is an ingredient, one for each ingot. It does not run the machine. Power does, and that comes from a generator standing against it, with its own coal."
 			]
 			id: "1F5981FB9950ED02"
 			rewards: [
@@ -589,7 +595,9 @@
 			description: [
 				"&eBuild a Heat Generator.&r"
 				""
-				"It burns coal, or warms itself on lava next to it. It will not take you far, but everything in Mekanism starts here."
+				"It burns coal, or warms itself on lava next to it. Power comes out of its front, so put a machine right against that side. You need no cables yet."
+				""
+				"It is strong but hungry: one coal makes about two infused ingots. A &eCoal Generator&r is slower and far thriftier. One coal makes eight, and it feeds machines on every side. All it takes is a furnace, iron and two blocks of coal."
 			]
 			id: "2BDDED64A551238B"
 			rewards: [

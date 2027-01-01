@@ -168,7 +168,7 @@
 			description: [
 				"&eBring an Energy Tablet to power the mast. It needs a charge of at least 100,000 FE.&r"
 				""
-				"That is a quarter of a full tablet. Put it in the power slot of a Heat Generator that is burning coal and wait about a minute."
+				"That is a quarter of a full tablet. Put it in the power slot of a Heat Generator that is burning coal and wait about a minute. It takes about a dozen coal."
 				""
 				"Whoever is calling cannot hear you yet."
 			]
