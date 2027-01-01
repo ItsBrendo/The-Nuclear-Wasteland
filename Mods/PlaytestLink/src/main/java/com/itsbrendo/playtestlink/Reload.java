@@ -41,6 +41,8 @@ final class Reload {
     }
 
     private static void quests(MinecraftServer server, ErrorLog errors) {
+        // FTB Quests reads the players' progress back from the last save, so without this the minutes since then are lost.
+        if (!server.saveEverything(true, false, true)) errors.add("ftbquests", "The world could not be saved before the quests were read again");
         CommandSourceStack source = server.createCommandSourceStack().withSuppressedOutput();
         if (server.getCommands().performPrefixedCommand(source, "ftbquests reload") == 0) errors.add("ftbquests", "FTB Quests didn't reload");
     }
