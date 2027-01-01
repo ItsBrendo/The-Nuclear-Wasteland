@@ -122,3 +122,39 @@ f = 170 + 60 * low(noise(d), 3) * 20
 x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * (0.4 + low(np.abs(noise(d)), 12) * 1.2)
 x = sum(band(x, c * 0.97, c * 1.03) for c in (430, 1130, 1790, 2610)) * env(d, (0, 0), (0.4, 1), (2.2, 0.7), (2.6, 0), (3.2, 0))
 save('fog_metal', echo(x, 2.5, 0.7, 200, 3500), 0.7)
+
+# --- caves (cave_sounds.js and cave_in.js) ---
+
+# A pickaxe on the other side of the rock: a dull thump, a thin ring, and the tunnel around it.
+for n, pitch in enumerate((1.0, 0.94, 1.07), 1):
+    d = 0.5
+    q = times(d)
+    thump = band(noise(d), 110, 420) * np.exp(-q * 38)
+    ring = sum(np.sin(2 * np.pi * f * pitch * q) * g for f, g in ((910, 1), (1470, 0.6), (2230, 0.3))) * np.exp(-q * 30)
+    chip = band(noise(d), 900, 2600) * np.exp(-q * 70)
+    save(f'cave_pick{n}', echo(low(thump * 1.6 + ring * 0.35 + chip * 0.7, 1700), 1.4, 0.6, 120, 1500), 0.9)
+
+# The roof before it gives way: a deep groan with cracks that come faster and faster.
+for n in (1, 2):
+    d = 3.4
+    q = times(d)
+    f = np.interp(q, [0, 1.6, d], [46, 38, 58]) * (1 + low(noise(d), 9) * 3)
+    groan = sum(np.sin(2 * np.pi * np.cumsum(f) / SR * k) / k for k in range(1, 9)) * env(d, (0, 0), (0.5, 0.7), (2.8, 1), (d, 0.5))
+    rumble = band(noise(d), 35, 190) * env(d, (0, 0.2), (2.4, 1), (d, 1.4)) * 1.5
+    x = band(groan, 40, 700) * 0.9 + rumble
+    at = 0.15
+    while at < d - 0.2:
+        c = band(noise(0.16), rng.uniform(500, 900), rng.uniform(2200, 4200)) * np.exp(-times(0.16) * 45)
+        i = int(at * SR)
+        x[i:i + len(c)] += c * rng.uniform(1.5, 4)
+        at += rng.uniform(0.25, 0.6) * (1.1 - at / d)
+    save(f'cave_groan{n}', echo(x, 1.6, 0.4, 60, 2500), 0.95)
+
+# And when it comes down.
+d = 2.6
+x = band(noise(d), 45, 900) * env(d, (0, 0), (0.05, 1), (0.5, 0.7), (d, 0)) * 1.3
+for i in range(60):
+    c = band(noise(0.12), 200, rng.uniform(900, 3500)) * np.exp(-times(0.12) * 40)
+    j = int(min(rng.exponential(0.45), d - 0.2) * SR)
+    x[j:j + len(c)] += c * rng.uniform(0.5, 2.5)
+save('cave_fall', echo(x, 2.2, 0.45, 60, 3000), 0.95)
