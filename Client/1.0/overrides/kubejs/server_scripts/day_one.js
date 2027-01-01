@@ -1,3 +1,5 @@
+// priority: 100
+// Loads before the scripts that add to HINTS. Without this the order depends on the disk.
 // First-day help: tells each player about a danger the first time they meet it,
 // and lets the first gathering quest take any kind of log.
 const HINT_NAME = '§e[Survival]§r '
