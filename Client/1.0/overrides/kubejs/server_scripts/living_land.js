@@ -348,8 +348,12 @@ FTBQuestsEvents.completed(event => {
 PlayerEvents.loggedIn(event => {
   const { player, server } = event
   if (player.persistentData.getInt('tnw_land_offer') != 0) return
-  const quests = FTBQuests.getServerDataFromPlayer(player)
-  if (quests && quests.isCompleted(LAND_QUEST)) landDue[player.username] = server.tickCount + LAND_ASK_AFTER
+  // Not right away: at a first login the quest book may not know the player yet.
+  const uuid = player.uuid
+  server.scheduleInTicks(40, () => {
+    const target = server.playerList.getPlayer(uuid)
+    if (target && questFinished(target, LAND_QUEST)) landDue[target.username] = server.tickCount + LAND_ASK_AFTER
+  })
 })
 
 PlayerEvents.tick(event => {
