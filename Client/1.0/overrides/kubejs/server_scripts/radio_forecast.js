@@ -104,6 +104,19 @@ function radioFriends(player) {
   })
 }
 
+// A plain click only repeats the last message, so the radio says itself how to tune it: once in
+// the chat when somebody gets one, and above the hotbar on every plain click until they have tuned it.
+HINTS.radio = ['Your Field Radio has a weather forecast. Hold it, then §esneak and right-click§r.',
+  'Keep clicking for the other stations: danger near you, your friends, and dead air.']
+
+PlayerEvents.inventoryChanged('kubejs:field_radio', event => { hint(event.player, 'radio') })
+
+ItemEvents.rightClicked('kubejs:field_radio', event => {
+  const { player } = event
+  if (player.crouching || player.persistentData.getBoolean('tnw_radio_tuned')) return
+  if (!hint(player, 'radio')) player.setStatusMessage(Text.of('§eSneak + right-click§r for the weather forecast'))
+})
+
 ItemEvents.rightClicked('kubejs:field_radio', event => {
   const { player, server, level } = event
   if (!player.crouching || busy(player, 'forecast', 10)) return
@@ -112,6 +125,7 @@ ItemEvents.rightClicked('kubejs:field_radio', event => {
     player.tell(Text.of(FORECAST_NAME + '§7No signal here.'))
     return
   }
+  player.persistentData.putBoolean('tnw_radio_tuned', true)
   const data = server.persistentData, name = player.username, now = server.tickCount
   const day = Math.floor(level.dayTime() / 24000), time = level.dayTime() % 24000
   const old = radioAt[name]
@@ -122,7 +136,7 @@ ItemEvents.rightClicked('kubejs:field_radio', event => {
   const lines = station == 0 ? radioForecast(player, data, day, time) : station == 1 ? radioDanger(player, data) :
     station == 2 ? radioFriends(player) : [RADIO_DEAD_AIR[Math.floor(Math.random() * RADIO_DEAD_AIR.length)]]
   lines.forEach(line => { if (line) player.tell(Text.of('§6[' + title + ']§r ' + line)) })
-  player.setStatusMessage(Text.of('§7Station ' + (station + 1) + ' of 4. Click again for the next.'))
+  player.setStatusMessage(Text.of('§7Station ' + (station + 1) + ' of 4. Sneak + right-click again for the next.'))
 })
 
 ItemEvents.rightClicked('kubejs:weather_card', event => {

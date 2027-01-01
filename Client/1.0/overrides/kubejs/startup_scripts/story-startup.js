@@ -1,7 +1,8 @@
 // Story items and blocks for 1.1: Dead Air, The Silo and Wren.
 StartupEvents.registry('item', event => {
   event.create('field_radio').displayName('Field Radio').maxStackSize(1)
-    .tooltip('§7Right-click to hear the last message again')
+    .tooltip('§eSneak + right-click: weather forecast').tooltip('§7Keep clicking for the other stations.')
+    .tooltip('§7Right-click: the last message again')
 
   const tapes = {
     tape_1: ['Tape One: The Mast', 'From the radio mast'],
