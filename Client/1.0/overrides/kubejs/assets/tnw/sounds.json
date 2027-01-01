@@ -9,5 +9,7 @@
   "fog_metal": { "subtitle": "subtitles.tnw.fog_metal", "sounds": ["tnw:fog_metal"] },
   "cave_pick": { "subtitle": "subtitles.tnw.cave_pick", "sounds": ["tnw:cave_pick1", "tnw:cave_pick2", "tnw:cave_pick3"] },
   "cave_groan": { "subtitle": "subtitles.tnw.cave_groan", "sounds": ["tnw:cave_groan1", "tnw:cave_groan2"] },
+  "cave_crack": { "subtitle": "subtitles.tnw.cave_crack", "sounds": ["tnw:cave_crack1", "tnw:cave_crack2", "tnw:cave_crack3"] },
+  "cave_settle": { "subtitle": "subtitles.tnw.cave_settle", "sounds": ["tnw:cave_settle"] },
   "cave_fall": { "subtitle": "subtitles.tnw.cave_fall", "sounds": ["tnw:cave_fall"] }
 }

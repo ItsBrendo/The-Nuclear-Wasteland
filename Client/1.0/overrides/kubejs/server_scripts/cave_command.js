@@ -1,4 +1,4 @@
-// For testing: operators can type /tnw_cave fall, or /tnw_cave sound <steps|knocks|breath|whisper|metal|miner>.
+// For testing: operators can type /tnw_cave crack (then keep digging, or stop), /tnw_cave fall, or /tnw_cave sound <steps|knocks|breath|whisper|metal|miner>.
 // The caves do not need this file, so it can be deleted.
 ServerEvents.commandRegistry(event => {
   const { commands: Commands } = event
@@ -19,7 +19,12 @@ ServerEvents.commandRegistry(event => {
   event.register(Commands.literal('tnw_cave').requires(source => source.hasPermission(2)).then(sound)
     .then(Commands.literal('fall').executes(context => {
       const ok = startCaveIn(context.source.player)
-      if (!ok) context.source.sendSystemMessage(Text.of('Nothing falls here. Timber is near, or this is not a tunnel in plain rock.'))
+      if (!ok) context.source.sendSystemMessage(Text.of('Nothing falls here. Stand in a tunnel in plain rock, away from anything built.'))
+      return ok ? 1 : 0
+    }))
+    .then(Commands.literal('crack').executes(context => {
+      const ok = crackRoof(context.source.player, 1)
+      if (!ok) context.source.sendSystemMessage(Text.of('Nothing cracks here. Stand in a tunnel in plain rock, away from anything built.'))
       return ok ? 1 : 0
     }))
     .then(Commands.literal('info').executes(context => {
