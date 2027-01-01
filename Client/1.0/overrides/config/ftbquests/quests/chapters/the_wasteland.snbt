@@ -627,8 +627,11 @@
 				"&eMake a full set of diamond armour and a diamond paxel.&r"
 				""
 				"Diamond gear represents a pinnacle of survival. Durable, sharp, and gleaming in the dust, it's more than protection; it's a statement. Few remain strong enough to wear it."
+				""
+				"Nothing in the book waits for this one. Take your time."
 			]
 			id: "3FDB63EB060A2B12"
+			optional: true
 			rewards: [
 				{
 					count: 2
@@ -705,8 +708,8 @@
 				}
 			]
 			title: "Vaulted Strength"
-			x: 1.5d
-			y: -4.5d
+			x: -0.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["5169C721247FEA53"]
@@ -770,7 +773,7 @@
 		}
 		{
 			dependencies: [
-				"3FDB63EB060A2B12"
+				"0439393F8054830A"
 				"4C46551936396221"
 				"380811863626D77F"
 				"1871F1D9FCCEEB65"
@@ -815,7 +818,7 @@
 				type: "checkmark"
 			}]
 			title: "Still Breathing"
-			x: 3.5d
+			x: 1.5d
 			y: -4.5d
 		}
 	]

@@ -10,7 +10,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["3FDB63EB060A2B12"]
+			dependencies: ["0439393F8054830A"]
 			description: [
 				"&eForge a netherite ingot.&r"
 				""
@@ -123,7 +123,7 @@
 			y: -5.0d
 		}
 		{
-			dependencies: ["3FDB63EB060A2B12"]
+			dependencies: ["0439393F8054830A"]
 			description: [
 				"&eFind an Ancient City.&r"
 				""
